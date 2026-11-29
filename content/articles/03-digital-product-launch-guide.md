@@ -63,4 +63,4 @@
 
 如果你想直接參考一套已經做好的完整範例（連銷售頁文案、社群貼文模板都幫你寫好了），歡迎直接把我的工具包帶回去拆解套用：
 
-👉 **[立即查看《AI 一人創作者變現工具包》（$12 USD）](https://YOUR-LINK-HERE)**
+👉 **[立即查看《AI 一人創作者變現工具包》（$12 USD）](https://chengyuchen-sideproject.github.io/creator-100usd/#pricing)**

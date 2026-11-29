@@ -77,4 +77,4 @@
 
 如果你懶得自己慢慢調校這些指令，我已經把上面 5 個工作流對應的 **20 組完整 Prompt**、**30 個開頭鉤子**、以及 **Notion 內容排程模板** 全部打包好了，直接複製貼上就能馬上開工。
 
-👉 **[點這裡取得《AI 一人創作者變現工具包》（$12 USD）](https://YOUR-LINK-HERE)**
+👉 **[點這裡取得《AI 一人創作者變現工具包》（$12 USD）](https://chengyuchen-sideproject.github.io/creator-100usd/#pricing)**
