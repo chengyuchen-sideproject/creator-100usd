@@ -27,7 +27,11 @@ def main():
     state = load_state()
     published = set(state.get("devto", []))
 
-    for md_file in sorted(ARTICLES_DIR.glob("*.md")):
+    # Prioritize English articles on Dev.to for maximum global developer reach
+    en_files = sorted(ARTICLES_DIR.glob("*-en-*.md"))
+    other_files = [f for f in sorted(ARTICLES_DIR.glob("*.md")) if f not in en_files]
+
+    for md_file in en_files + other_files:
         if md_file.name in published:
             continue
 
