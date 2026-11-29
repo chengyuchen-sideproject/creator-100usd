@@ -49,6 +49,14 @@ jobs:
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
         run: python automation/publish_threads.py
 
+      - name: Publish to Bluesky
+        continue-on-error: true
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+        run: python automation/publish_bluesky.py
+
       - name: Commit updated published_state.json
         run: |
           git config user.name "github-actions[bot]"
