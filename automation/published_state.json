@@ -5,7 +5,9 @@
     "05-en-de-ai-writing-workflow.md"
   ],
   "x": [],
-  "threads": [],
+  "threads": [
+    "post-01"
+  ],
   "bluesky": [
     "post-02"
   ]
