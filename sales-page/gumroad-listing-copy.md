@@ -1,52 +1,41 @@
-# Gumroad / Portaly 商品上架文案（直接複製貼上）
+# Gumroad 商品頁雙語文案（v2.0 Bilingual — 建議直接複製更新到 Gumroad）
 
-## 商品名稱（Title）
-**AI 一人創作者變現工具包｜20 組實戰 Prompt + 30 個爆款鉤子 + Notion 排程系統**
+## Title（商品名稱）
+**AI Solo Creator $100/Mo Toolkit (EN + 繁體中文) — 20 Prompts, 30 Hooks, Notion CSVs & GitHub Actions Auto-Publisher**
 
-## 副標題（Subtitle）
-不需要 10 萬粉絲！每週 4 小時「一魚五吃」內容工作流，幫你把每月 $100 美金 AI 訂閱費穩定賺回來。
-
-## 定價設定建議
-- **早鳥價**：`$12 USD`（Portaly 可設 `NT$390`）
-- **原價標示**：`$24 USD`（Portaly 可設 `NT$790`）
-- **免費引流版（可另建一個 $0 商品）**：只放 Prompt #1, #7, #10 與前 5 個鉤子，收集 Email 後寄送 $3 折扣碼。
+## Price
+**`$12 USD`**
 
 ---
 
-## 商品介紹（Description，直接貼進 Gumroad / Portaly）
+## Description（中英雙語介紹，直接貼進 Gumroad）
 
-你是不是每個月都在幫 ChatGPT、Claude、Gemini 繳訂閱費，卻還沒靠這些工具賺回第一塊錢？
+### 🇬🇧 English — Make Your $100/Month AI Subscriptions Pay for Themselves
 
-大多數人想做自媒體副業失敗，不是因為不夠努力，而是卡在 3 件事：
-1. **不知道寫什麼**，每天盯著空白畫面發呆。
-2. **用 AI 寫出來的東西太假**，滿滿「總而言之、值得注意的是」，發出去根本沒人看。
-3. **沒有變現系統**，就算偶爾寫出爆文，流量也全部白白流失。
+Spending $60–$100/month on ChatGPT, Claude, Gemini, or Cursor without making a dollar back?
 
-這份《AI 一人創作者變現工具包》就是為了幫你跳過三個月的摸索期，**這個週末就能開始產出、上架並收款**。
+You don't need 100,000 followers to fix that. You just need **9 sales/month of a $12 digital toolkit** + a repeatable system that runs without burning you out.
 
-### 你將獲得 4 大實戰模組：
-- **模組 1｜20 組實戰 AI 創作與變現 Prompt 大全**
-  從選題挖掘、去 AI 味口語潤稿、一魚五吃改寫、45 秒短影音腳本到銷售頁文案，複製貼上就能用。
-- **模組 2｜30 個高點擊開頭鉤子模板庫（Viral Hooks）**
-  依反直覺、數字實證、痛點共鳴、清單教學、故事懸念分類，套用就能拉高前 3 秒停留率。
-- **模組 3｜每週 4 小時「一魚五吃」產出 SOP**
-  專為上班族設計：週末寫 1 篇長文 → 自動衍生 5 則 Threads 貼文＋2 支短影音＋1 封電子報。
-- **模組 4｜14 天 Notion / Excel 內容排程模板（CSV）**
-  一鍵匯入 Notion，內建完整的漏斗階段、平台分配與 CTA 範例。
+**What's inside v2.0 (Full English + Traditional Chinese Editions):**
+- **Module 1 — 20 Battle-Tested AI Prompts**: Pain-point mining, **De-AI Humanizer editing**, 1-to-5 content repurposing, 45s faceless video scripts, Gumroad PAS sales copy, and monthly funnel audits.
+- **Module 2 — 30 Proven Viral Opening Hooks**: Contrarian, numbers/proof, pain-point callouts, checklists, and story gaps.
+- **Module 3 — 4-Hour/Week Solo Creator SOP**: Turn 1 weekend article into 5 social posts + 2 short videos + 1 newsletter.
+- **Module 4 — 14-Day Notion / Excel Content Calendar (CSV)**: One-click importable templates (both EN & ZH).
+- **🎁 Bonus 1 — GitHub Actions + Python Auto-Publisher Kit ($0 Hosting)**: Ready-to-run scripts + daily cron workflow to auto-publish to **Dev.to, X (Twitter), and Threads**.
+- **🎁 Bonus 2 — 30-Day $100/Mo Revenue & Conversion Tracker (CSV)**: Track impressions, CTR, free downloads, and sales.
 
-### 適合誰？
-- 想靠內容創作把每月 $100 美金 AI 訂閱費賺回來的上班族與創作者
-- 零粉絲起步，想在 7 天內上架第一個數位產品的行動派
-- 想建立穩定個人品牌，但下班時間有限的人
+---
 
-### 不適合誰？
-- 期待「買完不用執行就能一夜暴富」的人
+### 🇹🇼 繁體中文 — 把每月 $100 美金 AI 訂閱費穩定賺回來
 
-### 常見問題
-**Q：支援哪些 AI 工具？**
-A：Gemini、ChatGPT、Claude 免費版與付費版皆完全適用。
+這份 **v2.0 中英雙語旗艦工具包**專為上班族、開發者與一人創作者打造，讓你跳過三個月摸索期，這個週末就能上架產品並啟動自動導流：
 
-**Q：購買後怎麼取得？**
-A：結帳完成後即可立即下載所有檔案（Markdown + CSV），終身使用並享 v1.x 免費更新。
+- **模組 1｜20 組實戰 AI 創作與變現 Prompt（中英雙語）**：選題、去 AI 味口語潤稿、一魚五吃改寫、短影音腳本、銷售頁文案。
+- **模組 2｜30 個高點擊開頭鉤子庫（中英雙語）**：5 大心理觸發句型，拉高前 3 秒停留率。
+- **模組 3｜每週 4 小時「一魚五吃」SOP（中英雙語）**：週末寫 1 篇長文，全平台維持日更。
+- **模組 4｜14 天 Notion / Excel 內容排程模板（中／英兩版 CSV）**：一鍵匯入即可開始執行。
+- **🎁 加贈 1｜GitHub Actions + Python 自動發文套件（$0 託管費）**：附完整原始碼，每日定時自動發文至 Dev.to、X 與 Threads！
+- **🎁 加贈 2｜30 天 $100 美金營收與轉換率追蹤表（CSV）**。
 
-👉 點擊「我要購買 / I want this!」，今天就開始打造你的每月 $100 美金內容資產！
+**Format**: Clean Markdown + CSV + Python/YAML scripts (ZIP). Works with free tiers of Gemini, ChatGPT, Claude & GitHub.
+👉 Click **I want this!** to download instantly and get all future v2.x updates for free.
