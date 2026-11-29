@@ -38,17 +38,16 @@ def main():
         body = body.replace("https://chengyuchen-sideproject.github.io/creator-100usd/#pricing", GUMROAD_URL)
 
         html_slug = md_file.stem + ".html"
-        canonical_url = f"{SITE_URL}articles/{html_slug}"
-
-        payload = {
-            "article": {
-                "title": title,
-                "published": True,
-                "body_markdown": body,
-                "tags": ["ai", "productivity", "solopreneur", "sideproject"],
-                "canonical_url": canonical_url,
-            }
+        article_data = {
+            "title": title,
+            "published": True,
+            "body_markdown": body,
+            "tags": ["ai", "productivity", "solopreneur", "sideproject"],
         }
+        if (ROOT / "docs" / "articles" / html_slug).exists():
+            article_data["canonical_url"] = f"{SITE_URL}articles/{html_slug}"
+
+        payload = {"article": article_data}
 
         resp = requests.post(
             "https://dev.to/api/articles",
