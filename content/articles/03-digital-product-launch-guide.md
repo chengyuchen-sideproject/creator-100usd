@@ -61,6 +61,6 @@
 
 從 $0 到 $12 最難；從 $12 到每月 $100，就只是把對的動作重複做而已。
 
-如果你想直接參考一套已經做好的完整範例（連銷售頁文案、社群貼文模板都幫你寫好了），歡迎直接把我的工具包帶回去拆解套用：
+如果你想直接參考一套做好的完整範例（中英雙語 Prompt、銷售頁文案、社群貼文模板＋GitHub Actions 自動發文套件都幫你寫好了），歡迎直接把我的工具包帶回去拆解套用：
 
-👉 **[立即查看《AI 一人創作者變現工具包》（$12 USD）](https://chengyuchen-sideproject.github.io/creator-100usd/#pricing)**
+👉 **[立即取得《AI 一人創作者變現工具包 v2.0》（$12 USD・Gumroad）](https://chengyu5.gumroad.com/l/xktnti)**

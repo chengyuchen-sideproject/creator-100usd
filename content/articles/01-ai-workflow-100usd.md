@@ -74,6 +74,7 @@ ChatGPT Plus $20、Claude Pro $20、Cursor 或其他生產力工具再加一加�
 
 **想直接跳過從零摸索的階段嗎？**
 
-我把這篇文章裡提到的完整系統——包含 **20 組實戰 AI 創作 Prompt、30 個高點擊開頭鉤子模板、每週 4 小時一魚五吃 SOP，以及可直接匯入 Notion 的 14 天內容排程表**——全部打包成《AI 一人創作者變現工具包》。
+我把這篇文章裡提到的完整系統升級成 **v2.0 中英雙語版**——包含 **中／英 20 組實戰 AI 創作 Prompt、30 個高點擊開頭鉤子、每週 4 小時一魚五吃 SOP、14 天 Notion 排程＋30 天營收追蹤表，以及加贈的 GitHub Actions 自動發文程式套件**——全部打包成《AI 一人創作者變現工具包》。
 
-👉 **[點這裡查看完整工具包內容（早鳥價 $12 USD）](https://chengyuchen-sideproject.github.io/creator-100usd/#pricing)**
+👉 **[點這裡立即取得完整雙語工具包（$12 USD・Gumroad）](https://chengyu5.gumroad.com/l/xktnti)**
+*(也可以先到[線上介紹頁與 $100 月收試算機](https://chengyuchen-sideproject.github.io/creator-100usd/)免費下載試用包！)*
