@@ -53,8 +53,10 @@ def main():
 
     target = next((item for item in ordered if item["id"] not in published), None)
     if not target:
-        print("[Bluesky] All queued posts already published.")
-        return
+        print("[Bluesky] Completed full 30-day cycle! Resetting queue for Evergreen loop.")
+        state["bluesky"] = []
+        published = set()
+        target = ordered[0]
 
     # 1. Create session
     sess_resp = requests.post(

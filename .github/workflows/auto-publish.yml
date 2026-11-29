@@ -41,6 +41,12 @@ jobs:
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
         run: python automation/publish_x.py
 
+      - name: Refresh Threads 60-day Token
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python automation/refresh_threads_token.py
+
       - name: Publish to Threads
         continue-on-error: true
         env:

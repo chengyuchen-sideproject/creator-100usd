@@ -7,22 +7,22 @@
   {
     "id": "post-02",
     "lang": "en",
-    "text": "Paying $100/mo for AI subscriptions? Make them pay for themselves.\n\nSimple math:\n• 1 practical $12 digital toolkit\n• 9 sales/month = $108/mo\n• No 100k followers needed.\n\nGrab the free starter prompts + full system here 👇\n{{SITE_URL}}"
+    "text": "Paying $100/mo for AI subscriptions? Make them pay for themselves.\n\nSimple math:\n• 1 practical $12 digital toolkit\n• 9 sales/month = $108/mo\n• No 100k followers needed.\n\nGrab the free starter prompts + full bilingual kit 👇\n{{SITE_URL}}"
   },
   {
     "id": "post-03",
     "lang": "zh-TW",
-    "text": "為什麼你用 AI 寫出來的文章一看就很假？\n\n發文前跑這句指令：\n「刪掉『總而言之、值得注意的是、在這個數位時代』，每段不超過 3 行，改用跟朋友聊天的口吻重寫。」\n\n我整理了 20 組這種實戰 Prompt 👇\n{{GUMROAD_URL}}"
+    "text": "為什麼你用 AI 寫出來的文章一看就很假？\n\n發文前跑這句指令：\n「刪掉『總而言之、值得注意的是、在這個數位時代』，每段不超過 3 行，改用跟朋友聊天的口吻重寫。」\n\n完整 20 組中英實戰 Prompt 👇\n{{GUMROAD_URL}}"
   },
   {
     "id": "post-04",
     "lang": "en",
-    "text": "Why most AI-written posts get 0 engagement:\nThey start with \"In today's digital landscape...\" and end with \"In conclusion...\".\n\nFix: Add a de-AI editing prompt before publishing. Keep paragraphs under 3 lines and swap adjectives for real numbers.\n\n20 battle-tested creator prompts 👇\n{{GUMROAD_URL}}"
+    "text": "Why most AI-written posts get 0 engagement:\nThey start with \"In today's digital landscape...\" and end with \"In conclusion...\".\n\nFix: Run a strict De-AI editing pass. Max 3 lines per paragraph, concrete numbers over adjectives.\n\n20 battle-tested creator prompts 👇\n{{GUMROAD_URL}}"
   },
   {
     "id": "post-05",
     "lang": "zh-TW",
-    "text": "上班族下班沒時間做自媒體？試試每週 4 小時「一魚五吃」工作流：\n\n• 週六 1.5h：寫 1 篇深度長文\n• 週六 1h：AI 拆成 5 則短文＋2 支短影音腳本\n• 週日 1h：螢幕錄影完成影片\n• 平日每天 5 分鐘：發布與互動\n\n完整 SOP 與 Notion 排程表 👇\n{{GUMROAD_URL}}"
+    "text": "上班族下班沒時間做自媒體？試試每週 4 小時「一魚五吃」工作流：\n\n• 週六 1.5h：寫 1 篇深度長文\n• 週六 1h：AI 拆成 5 則短文＋2 支短影音腳本\n• 週日 1h：螢幕錄影完成影片\n• 平日 5 分鐘：自動排程發布\n\n完整 SOP 與 Notion 排程表 👇\n{{GUMROAD_URL}}"
   },
   {
     "id": "post-06",
@@ -33,5 +33,120 @@
     "id": "post-07",
     "lang": "zh-TW",
     "text": "這 3 個開頭鉤子，是我測過點擊率最高的：\n\n1. 「大多數人用 [工具] 都用錯了，這才是為什麼你沒看到成果：」\n2. 「其實你根本不需要 [高門檻條件]，也能做到 [具體結果]。」\n3. 「我把踩過的坑濃縮成這 3 步驟，幫你省下 10 小時：」\n\n完整 30 個爆款鉤子庫 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-08",
+    "lang": "en",
+    "text": "I turned content distribution into CI/CD ($0/month hosting):\n\n• GitHub Pages = bilingual sales page & blog\n• GitHub Releases = free lead magnet ZIP\n• GitHub Actions cron = daily auto-posting to Dev.to, Bluesky & Threads\n• Gumroad = $12 global checkout\n\nFull automation starter kit included 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-09",
+    "lang": "zh-TW",
+    "text": "我把整個內容行銷當成 CI/CD 在跑（$0 伺服器費）：\n\n• GitHub Pages：中英雙語銷售頁\n• GitHub Actions：每天早上 9 點自動發 Dev.to、Bluesky、Threads\n• Gumroad：自動收 $12 美金＋交付 ZIP\n\n整套自動發文腳本我也打包進工具包裡了 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-10",
+    "lang": "en",
+    "text": "Stop writing a 200-page ebook nobody asked for.\n\nThe fastest $12 digital product to sell in 2026 is a time-saver:\n1. Your exact AI prompt library\n2. Your Notion/CSV templates\n3. A repeatable SOP\n\nShip in 48 hours, iterate in public.\n\nFree starter pack + $100/mo calculator 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-11",
+    "lang": "zh-TW",
+    "text": "別再花 3 個月寫一本沒人要看的 200 頁電子書了。\n\n最容易賣出的 $12 數位產品只有一個標準：「幫買家省下 5 到 10 小時摸索時間」。\n\nPrompt 庫、Notion 排程表、SOP 清單，週末 48 小時就能打包上架。\n\n免費試用包直接下載 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-12",
+    "lang": "en",
+    "text": "Best trick for human-sounding AI articles:\n\nDon't type from a blank page. Voice-dump your real thoughts for 4 minutes, then feed the transcript to AI to structure—with strict bans on cliché phrases.\n\n100% your brain, 10x faster execution.\n\nGet all 20 creator prompts 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-13",
+    "lang": "zh-TW",
+    "text": "想讓 AI 寫出有溫度的長文，最快的秘訣：\n\n不要對空白畫面打字！先用語音輸入把你的真實想法亂講 4 分鐘，再把逐字稿丟給 AI 整理結構＋跑一次「去 AI 味」指令。\n\n100% 是你的觀點，速度直接快 5 倍。\n\n完整 20 組指令包 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-14",
+    "lang": "en",
+    "text": "3-Stage Content Funnel for Solo Builders:\n\n• Top (Traffic): Contrarian takes & quick numbers\n• Middle (Trust): Step-by-step workflows & breakdowns\n• Bottom (Sales): Templates & toolkits that save hours\n\nBalance all 3 and even a small audience converts.\n\n14-day Notion calendar CSV + toolkit 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-15",
+    "lang": "zh-TW",
+    "text": "一人創作者的 3 層內容漏斗：\n\n• 流量型（Threads/短影音）：反直覺觀點與痛點共鳴\n• 信任型（長文）：拆解具體步驟與實測數據\n• 變現型（導購）：打包好的模板與省時工具包\n\n三種輪流發，小帳號也能穩定開單 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-16",
+    "lang": "en",
+    "text": "Getting your first $12 Gumroad notification hits completely differently than a paycheck.\n\nGoing from $0 to $12 is the hardest step. Going from $12 to $100/month is just repeating the right system.\n\nTry the interactive $100/mo calculator 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-17",
+    "lang": "zh-TW",
+    "text": "手機第一次跳出「You made a sale! $12.00」的通知時，你對副業的想法會徹底改觀。\n\n從 $0 到 $12 最難；從 $12 到每月 $100 美金，就只是把對的系統重複跑下去。\n\n用線上試算機算算你需要幾單 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-18",
+    "lang": "en",
+    "text": "5 high-CTR opening hooks you can steal today:\n\n1. Most people use [tool] wrong—here's why:\n2. You don't need 10k followers to hit $100/mo.\n3. $0 hosting, 4 hours/week: my exact creator stack.\n4. Why your AI posts get ignored (3-line fix).\n5. Weekend challenge: ship a $12 product in 48h.\n\nAll 30 hooks + bilingual kit 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-19",
+    "lang": "zh-TW",
+    "text": "這 4 個工具讓我以 $0 固定成本跑完整個內容變現系統：\n\n1. GitHub Pages（免費銷售頁＋部落格）\n2. GitHub Releases（免費託管試用包）\n3. GitHub Actions（每天自動發文）\n4. Gumroad（成交才抽成，全球收美金）\n\n完整實作包與程式碼 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-20",
+    "lang": "en",
+    "text": "Most people treat AI as entertainment. Builders treat AI as leverage.\n\nRule of thumb: Every time you pay for an AI subscription, ship at least 1 public asset that can earn it back.\n\nGrab the free starter prompts to begin today 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-21",
+    "lang": "zh-TW",
+    "text": "花錢訂 AI 的人很多，但把 AI 變成資產的人不到 5%。\n\n給自己一個簡單規則：每付一筆訂閱費，就用它產出一個能公開發表的作品或數位商品。\n\n先從每月賺回 $100 美金開始 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-22",
+    "lang": "en",
+    "text": "Faceless short videos work way better than people think.\n\nNo camera, no lighting setup—just a 45-second screen recording of your Notion template or terminal + clear captions + a strong 3-second hook.\n\nGet my 45s script prompt + 30 viral hooks 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-23",
+    "lang": "zh-TW",
+    "text": "不想露臉也能拍短影音！\n\n直接用電腦螢幕錄影展示你的 Notion 模板、AI 改寫前後對比，配 45 秒口播與大字字幕，15 分鐘就能剪完一支 Reels / Shorts。\n\n內含腳本 Prompt 與 30 個開頭鉤子 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-24",
+    "lang": "en",
+    "text": "Why a $0 freebie + $12 paid kit beats hard selling:\n\nLet readers test 15% of your best work for free. Zero risk, instant trust. The ones who love it will happily pay $12 for the full system + automation code.\n\nSee how it works live 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-25",
+    "lang": "zh-TW",
+    "text": "比起硬邦邦推銷，更聰明的賣法是「$0 免費試用包 → $12 完整版」。\n\n把最精華的 15% 免費送出讓大家零風險體驗，覺得好用的人自然會願意花不到兩杯咖啡的錢買完整版。\n\n免費試用包這裡直接領 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-26",
+    "lang": "en",
+    "text": "Track 4 numbers every month if you want to hit $100/mo:\n\n1. Posts published\n2. Sales page clicks\n3. Free starter downloads\n4. Paid $12 conversions\n\nFix the single biggest bottleneck each month—don't guess.\n\n30-day monetization tracker CSV included 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-27",
+    "lang": "zh-TW",
+    "text": "想穩定月收 $100 美金，每個月只要盯 4 個數字：\n\n1. 發文數\n2. 銷售頁點擊數\n3. 免費試用下載數\n4. $12 成交數\n\n找出漏斗卡關的那一層優化就好。工具包裡已附贈 30 天追蹤表 CSV 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-28",
+    "lang": "en",
+    "text": "Weekend 4-hour creator schedule:\n\n• Sat AM (1.5h): Write 1 deep article\n• Sat PM (1h): Repurpose into 5 posts + 2 scripts\n• Sun AM (1h): Record 2 quick clips\n• Mon–Fri (5m/day): Let GitHub Actions post & reply to comments\n\nFull Bilingual v2.0 Toolkit 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-29",
+    "lang": "zh-TW",
+    "text": "如果你這個週末想做一件最有回報的事：\n\n不要再多看 10 支教學影片了，直接把你最常用的工作流打包成 3 份檔案上架 Gumroad。\n\n想直接照抄完整範本與自動發文程式，點這裡 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-30",
+    "lang": "en",
+    "text": "Everything inside the v2.0 AI Solo Creator Toolkit ($12):\n\n✓ Full EN + Traditional Chinese editions\n✓ 20 battle-tested AI prompts\n✓ 30 proven viral opening hooks\n✓ 14-day Notion calendar + 30-day revenue tracker CSVs\n✓ Bonus: $0 GitHub Actions auto-publisher code\n\nGrab it here 👇\n{{GUMROAD_URL}}"
   }
 ]

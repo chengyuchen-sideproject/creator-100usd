@@ -30,9 +30,15 @@ def main():
     published = set(state.get("threads", []))
     queue = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))
 
-    for item in queue:
-        if item["id"] in published:
-            continue
+    # Prioritize Traditional Chinese posts on Threads first, then English
+    ordered = [q for q in queue if q.get("lang") == "zh-TW"] + [q for q in queue if q.get("lang") != "zh-TW"]
+    target = next((item for item in ordered if item["id"] not in published), None)
+    if not target:
+        print("[Threads] Completed full 30-day cycle! Resetting queue for Evergreen loop.")
+        state["threads"] = []
+        target = ordered[0]
+
+    for item in [target]:
         text = item["text"].replace("{{SITE_URL}}", SITE_URL).replace("{{GUMROAD_URL}}", GUMROAD_URL)
 
         # Step 1: Create media container

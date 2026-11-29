@@ -1,4 +1,14 @@
-# Creator $100/Month — AI 內容創作者變現系統
+# Creator $100/Month — AI Solo Creator Monetization & Auto-Publishing System
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-38bdf8?style=for-the-badge)](https://chengyuchen-sideproject.github.io/creator-100usd/?lang=en)
+[![Gumroad](https://img.shields.io/badge/Get_v2.0_Toolkit-$12_USD-34d399?style=for-the-badge)](https://chengyu5.gumroad.com/l/xktnti)
+[![Free Starter](https://img.shields.io/badge/Free_Starter_Pack-$0_ZIP-818cf8?style=for-the-badge)](https://github.com/chengyuchen-sideproject/creator-100usd/releases/latest/download/ai-creator-free-starter.zip)
+
+> **Make your $100/month AI subscriptions pay for themselves — $0 hosting, automated daily distribution.**
+>
+> A complete bilingual (**English + 繁體中文**) solo creator operating system combining a GitHub Pages sales hub, a $12 Gumroad digital toolkit (20 AI prompts, 30 viral hooks, Notion CSVs, revenue tracker), and a **$0-cost GitHub Actions + Python daily auto-publisher** for **Dev.to, Bluesky, and Threads** (with a 30-day Evergreen loop).
+
+---
 
 目標：**每月穩定創造 $100 USD（約 NT$3,200）以上收益**，直接賺回 AI 工具訂閱費，並建立可累積的數位資產。
 
