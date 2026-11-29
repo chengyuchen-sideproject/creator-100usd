@@ -49,6 +49,13 @@ jobs:
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
         run: python automation/publish_threads.py
 
+      - name: Publish to Hashnode
+        continue-on-error: true
+        env:
+          HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+        run: python automation/publish_hashnode.py
+
       - name: Publish to Bluesky
         continue-on-error: true
         env:
