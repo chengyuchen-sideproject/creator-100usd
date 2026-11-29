@@ -2,8 +2,11 @@ name: Auto Publish Content (Daily)
 
 on:
   schedule:
-    # 每天台灣時間早上 09:00 (UTC 01:00) 自動執行一次
+    # 每天 2 個黃金流量時段自動執行：
+    # 1) 台灣 09:00 (UTC 01:00) — 台灣通勤早高峰 + 美西晚間
+    # 2) 台灣 21:00 (UTC 13:00) — 台灣睡前滑手機高峰 + 美東早上 08:00 + 歐洲下午
     - cron: '0 1 * * *'
+    - cron: '0 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,7 +27,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r automation/requirements.txt
 
-      - name: Publish to Dev.to
+      - name: Publish to Dev.to (Morning slot only)
+        if: github.event.schedule == '0 1 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
