@@ -2,11 +2,13 @@
   "devto": [
     "01-ai-workflow-100usd.md",
     "04-en-ai-100usd-blueprint.md",
-    "05-en-de-ai-writing-workflow.md"
+    "05-en-de-ai-writing-workflow.md",
+    "06-en-github-actions-auto-publish.md"
   ],
   "x": [],
   "threads": [
-    "post-01"
+    "post-01",
+    "post-03"
   ],
   "bluesky": [
     "post-02"
