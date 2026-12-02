@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+import time
 from pathlib import Path
 import requests
 
@@ -41,11 +42,21 @@ def main():
 
     for item in [target]:
         text = item["text"].replace("{{SITE_URL}}", SITE_URL).replace("{{GUMROAD_URL}}", GUMROAD_URL)
+        image_url = item.get("image_url", "").strip()
+        if image_url:
+            image_url = image_url.replace("{{SITE_URL}}", SITE_URL)
 
-        # Step 1: Create media container
+        # Step 1: Create media container (TEXT or IMAGE meme)
+        payload = {"text": text, "access_token": token}
+        if image_url:
+            payload["media_type"] = "IMAGE"
+            payload["image_url"] = image_url
+        else:
+            payload["media_type"] = "TEXT"
+
         create_resp = requests.post(
             f"https://graph.threads.net/v1.0/{user_id}/threads",
-            data={"media_type": "TEXT", "text": text, "access_token": token},
+            data=payload,
             timeout=30,
         )
         if create_resp.status_code != 200:
@@ -57,6 +68,10 @@ def main():
                 )
             sys.exit(1)
         creation_id = create_resp.json().get("id")
+
+        # Give Meta a few seconds to fetch & process the image container before publishing
+        if image_url:
+            time.sleep(5)
 
         # Step 2: Publish container
         pub_resp = requests.post(
