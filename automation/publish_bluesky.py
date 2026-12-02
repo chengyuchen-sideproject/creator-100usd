@@ -63,8 +63,11 @@ def main():
     published = set(state.get("bluesky", []))
     queue = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))
 
-    # Prioritize English posts on Bluesky first, then Traditional Chinese
-    ordered = [q for q in queue if q.get("lang") == "en"] + [q for q in queue if q.get("lang") != "en"]
+    # Publish English-only posts on Bluesky to match its global developer/indie-hacker audience
+    ordered = [q for q in queue if q.get("lang") == "en"]
+    if not ordered:
+        print("[Bluesky] No English posts found in social_queue.json. Skipping.")
+        return
 
     target = next((item for item in ordered if item["id"] not in published), None)
     if not target:
