@@ -2,6 +2,7 @@ import datetime
 import json
 import os
 import re
+import sys
 from pathlib import Path
 import requests
 
@@ -18,6 +19,20 @@ def load_state():
 
 def save_state(state):
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def truncate_for_bluesky(text: str, limit: int = 300) -> str:
+    """Ensure post fits within Bluesky's 300-grapheme limit while preserving any trailing URL."""
+    if len(text) <= limit:
+        return text
+    url_match = re.search(r"https?://[^\s]+$", text.strip())
+    if url_match:
+        url = url_match.group(0)
+        prefix = text[: url_match.start()].rstrip()
+        allowed = limit - len(url) - 2  # space for "\n" and "…"
+        if allowed > 20:
+            return f"{prefix[:allowed].rstrip()}…\n{url}"
+    return text[: limit - 1].rstrip() + "…"
 
 
 def build_link_facets(text: str):
@@ -71,8 +86,11 @@ def main():
     did = sess["did"]
     jwt = sess["accessJwt"]
 
-    # 2. Create post with clickable link facets
-    text = target["text"].replace("{{SITE_URL}}", SITE_URL).replace("{{GUMROAD_URL}}", GUMROAD_URL)
+    # 2. Create post with clickable link facets (safe-truncated to 300 graphemes)
+    raw_text = target["text"].replace("{{SITE_URL}}", SITE_URL).replace("{{GUMROAD_URL}}", GUMROAD_URL)
+    text = truncate_for_bluesky(raw_text, limit=300)
+    if len(text) != len(raw_text):
+        print(f"[Bluesky] Truncated {target['id']} from {len(raw_text)} to {len(text)} chars to fit 300 limit.")
     now = datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
     record = {
         "$type": "app.bsky.feed.post",
@@ -97,6 +115,7 @@ def main():
         save_state(state)
     else:
         print(f"[Bluesky] Post failed ({post_resp.status_code}): {post_resp.text}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

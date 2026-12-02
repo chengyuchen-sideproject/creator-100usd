@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 from pathlib import Path
 import requests
 
@@ -49,7 +50,12 @@ def main():
         )
         if create_resp.status_code != 200:
             print(f"[Threads] Create container failed: {create_resp.text}")
-            return
+            if "5258005" in create_resp.text:
+                print(
+                    "[Threads] Action required: Meta error_subcode 5258005 (API access blocked). "
+                    "Check Meta Developer App status / Threads permissions and update THREADS_ACCESS_TOKEN secret."
+                )
+            sys.exit(1)
         creation_id = create_resp.json().get("id")
 
         # Step 2: Publish container
@@ -64,6 +70,7 @@ def main():
             save_state(state)
         else:
             print(f"[Threads] Publish failed: {pub_resp.text}")
+            sys.exit(1)
         return
 
     print("[Threads] All queued posts already published.")

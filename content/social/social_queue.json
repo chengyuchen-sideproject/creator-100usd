@@ -21,7 +21,7 @@
     "id": "post-04",
     "lang": "en",
     "type": "value-no-link",
-    "text": "Instant giveaway that a post was lazily AI-generated:\n\n❌ \"In today's fast-paced digital landscape...\"\n❌ \"It is worth noting that...\"\n❌ \"Game-changer\"\n❌ \"In conclusion...\"\n\nFix: Add a 2-line De-AI pass before publishing. Ban those phrases, cap paragraphs at 3 lines, and swap adjectives for real numbers.\n\nWhat's your #1 most hated AI cliché?"
+    "text": "Instant giveaway a post was lazily AI-written:\n\n❌ \"In today's fast-paced digital landscape...\"\n❌ \"It is worth noting...\"\n❌ \"Game-changer\"\n❌ \"In conclusion...\"\n\nFix: Ban those phrases, cap paragraphs at 3 lines & use real numbers.\n\nWhat's your #1 most hated AI cliché?"
   },
   {
     "id": "post-05",
@@ -45,7 +45,7 @@
     "id": "post-08",
     "lang": "en",
     "type": "conversion",
-    "text": "I replaced manual daily posting with a $0/month GitHub Actions pipeline:\n\n• GitHub Pages → Bilingual sales hub\n• GitHub Actions cron → Auto-posts 2x/day to Dev.to, Bluesky & Threads\n• Gumroad → $12 instant ZIP delivery\n\nFull Python scripts + 20 AI prompts + 30 hooks are inside my v2.0 kit 👇\n{{GUMROAD_URL}}"
+    "text": "I replaced manual daily posting with a $0/mo GitHub Actions pipeline:\n\n• GitHub Pages → Sales hub\n• GitHub Actions → Auto-posts 2x/day to Dev.to, Bluesky & Threads\n• Gumroad → $12 instant ZIP\n\nFull Python scripts + 20 AI prompts + 30 hooks 👇\n{{GUMROAD_URL}}"
   },
   {
     "id": "post-09",
@@ -93,7 +93,7 @@
     "id": "post-16",
     "lang": "en",
     "type": "conversion",
-    "text": "Steal these 3 opening hooks for your next post:\n\n1. \"Most people use [tool] wrong—here's why you're making $0:\"\n2. \"You don't need 10k followers to hit $100/mo. Here's the math:\"\n3. \"The laziest automation I built this year (runs at $0/mo):\"\n\nAll 30 hooks + 20 AI prompts + free starter pack 👇\n{{SITE_URL}}"
+    "text": "Steal these 3 hooks for your next post:\n\n1. \"Most people use [tool] wrong—that's why you make $0:\"\n2. \"You don't need 10k followers to hit $100/mo:\"\n3. \"The laziest $0/mo automation I built:\"\n\n30 hooks + 20 prompts + free starter 👇\n{{SITE_URL}}"
   },
   {
     "id": "post-17",
@@ -105,7 +105,7 @@
     "id": "post-18",
     "lang": "en",
     "type": "value-no-link",
-    "text": "Why every post in your feed shouldn't have a buy link:\n\nPlatforms throttle accounts that only drop links.\n\nBetter rhythm:\n• 2 pure-value posts (saveable tips, exact prompts)\n• 1 conversation starter (real question or hot take)\n• 1 direct offer post\n\nGive value in the feed. Convert in the bio & on post #4."
+    "text": "Why every post shouldn't have a buy link:\n\nPlatforms throttle link-only accounts.\n\nBetter rhythm:\n• 2 pure-value posts (saveable tips & prompts)\n• 1 conversation starter (question or hot take)\n• 1 offer post\n\nGive value in the feed. Convert in your bio & post #4."
   },
   {
     "id": "post-19",
@@ -141,7 +141,7 @@
     "id": "post-24",
     "lang": "en",
     "type": "value-no-link",
-    "text": "Faceless short videos are wildly underrated for solo developers.\n\nNo ring light, no awkward talking to a camera—just a clean 45-second screen recording of your terminal, Notion dashboard, or before/after AI prompt result with bold captions.\n\nTakes 15 minutes to edit and works across Shorts, Reels & TikTok."
+    "text": "Faceless short videos are underrated for solo devs.\n\nNo ring light or camera—just a 45s screen recording of your terminal, Notion board, or before/after AI prompt result with bold captions.\n\n15 mins to edit, works across Shorts, Reels & TikTok."
   },
   {
     "id": "post-25",
@@ -165,7 +165,7 @@
     "id": "post-28",
     "lang": "en",
     "type": "value-no-link",
-    "text": "Copy this prompt next time you're stuck on what to write:\n\n\"Act as a content strategist. My audience is [who]. List 10 painful problems they would pay $12 to solve today. For each, give: the pain in their words, their current mistake, and a high-CTR headline.\"\n\n10 seconds → 2 weeks of content ideas."
+    "text": "Copy this prompt when you're stuck on what to write:\n\n\"Act as a content strategist for [audience]. List 10 painful problems they'd pay $12 to solve today. Give: their exact words, common mistake, and a high-CTR headline.\"\n\n10 seconds → 2 weeks of ideas."
   },
   {
     "id": "post-29",
@@ -177,6 +177,6 @@
     "id": "post-30",
     "lang": "en",
     "type": "conversion",
-    "text": "Everything inside the v2.0 AI Solo Creator Toolkit ($12, EN + 繁體中文):\n\n✓ 20 battle-tested AI prompts\n✓ 30 proven viral opening hooks\n✓ 14-day Notion calendar + 30-day revenue tracker CSVs\n✓ Bonus: $0 GitHub Actions auto-publisher code (Dev.to, Bluesky, Threads)\n\nLaunch this weekend 👇\n{{GUMROAD_URL}}"
+    "text": "Inside the v2.0 AI Creator Toolkit ($12, EN + 中文):\n\n✓ 20 AI prompts\n✓ 30 viral opening hooks\n✓ Notion calendar + revenue tracker CSVs\n✓ Bonus: $0 GitHub Actions auto-publisher (Dev.to, Bluesky, Threads)\n\nLaunch this weekend 👇\n{{GUMROAD_URL}}"
   }
 ]

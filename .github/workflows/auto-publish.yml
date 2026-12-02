@@ -2,11 +2,11 @@ name: Auto Publish Content (Daily)
 
 on:
   schedule:
-    # 每天 2 個黃金流量時段自動執行：
-    # 1) 台灣 09:00 (UTC 01:00) — 台灣通勤早高峰 + 美西晚間
-    # 2) 台灣 21:00 (UTC 13:00) — 台灣睡前滑手機高峰 + 美東早上 08:00 + 歐洲下午
-    - cron: '0 1 * * *'
-    - cron: '0 13 * * *'
+    # 每天 2 個黃金流量時段自動執行（避開整點 00 分以降低 GitHub Actions cron 排隊延遲）：
+    # 1) 台灣 09:17 (UTC 01:17) — 台灣通勤早高峰 + 美西晚間
+    # 2) 台灣 21:17 (UTC 13:17) — 台灣睡前滑手機高峰 + 美東早上 + 歐洲下午
+    - cron: '17 1 * * *'
+    - cron: '17 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -28,22 +28,23 @@ jobs:
         run: pip install -r automation/requirements.txt
 
       - name: Publish to Dev.to (Morning slot only)
-        if: github.event.schedule == '0 1 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '17 1 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
         run: python automation/publish_devto.py
 
-      - name: Publish to X (Twitter)
-        continue-on-error: true
-        env:
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
-          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
-        run: python automation/publish_x.py
+      # X (Twitter) API disabled: Free tier credits depleted (402 Payment Required)
+      # - name: Publish to X (Twitter)
+      #   continue-on-error: true
+      #   env:
+      #     X_API_KEY: ${{ secrets.X_API_KEY }}
+      #     X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      #     X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+      #     X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+      #   run: python automation/publish_x.py
 
       - name: Refresh Threads 60-day Token
         continue-on-error: true
