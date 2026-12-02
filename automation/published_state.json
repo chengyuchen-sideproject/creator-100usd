@@ -19,7 +19,10 @@
   "threads": [
     "post-01",
     "post-03",
-    "post-05"
+    "post-05",
+    "post-hot-01",
+    "post-hot-02",
+    "post-hot-03"
   ],
   "bluesky": [
     "post-02",
