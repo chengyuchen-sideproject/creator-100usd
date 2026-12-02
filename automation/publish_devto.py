@@ -1,5 +1,6 @@
 import json
 import os
+import time
 from pathlib import Path
 import requests
 
@@ -29,6 +30,9 @@ def main():
 
     # Publish English-only articles on Dev.to for maximum global developer reach
     en_files = sorted(ARTICLES_DIR.glob("*-en-*.md"))
+
+    flush_all = os.getenv("FLUSH_ALL", "").strip().lower() in ("1", "true", "yes")
+    published_count = 0
 
     for md_file in en_files:
         if md_file.name in published:
@@ -62,13 +66,24 @@ def main():
             url = resp.json().get("url", "")
             print(f"[Dev.to] Published {md_file.name} -> {url}")
             state.setdefault("devto", []).append(md_file.name)
+            published.add(md_file.name)
             save_state(state)
+            published_count += 1
         else:
             print(f"[Dev.to] Failed ({resp.status_code}): {resp.text}")
-        # Publish 1 article per scheduled run
-        return
+            if resp.status_code == 429:
+                print("[Dev.to] Rate limited (429). Stopping flush for now.")
+                break
 
-    print("[Dev.to] All articles already published.")
+        if not flush_all:
+            # Normal scheduled run: publish 1 article per slot
+            return
+        time.sleep(10)
+
+    if published_count == 0:
+        print("[Dev.to] All articles already published.")
+    else:
+        print(f"[Dev.to] Flush complete: published {published_count} articles.")
 
 
 if __name__ == "__main__":

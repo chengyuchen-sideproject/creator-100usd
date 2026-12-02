@@ -10,6 +10,15 @@ on:
     - cron: '7 4 * * *'
     - cron: '7 12 * * *'
   workflow_dispatch:
+    inputs:
+      flush_devto:
+        description: 'Publish all pending English Dev.to articles in one run'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
 permissions:
   contents: write
@@ -34,6 +43,7 @@ jobs:
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+          FLUSH_ALL: ${{ github.event.inputs.flush_devto || 'false' }}
         run: python automation/publish_devto.py
 
       # X (Twitter) API disabled: Free tier credits depleted (402 Payment Required)
