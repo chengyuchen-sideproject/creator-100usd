@@ -4,7 +4,8 @@
     "04-en-ai-100usd-blueprint.md",
     "05-en-de-ai-writing-workflow.md",
     "06-en-github-actions-auto-publish.md",
-    "02-solo-creator-prompt-system.md"
+    "02-solo-creator-prompt-system.md",
+    "03-digital-product-launch-guide.md"
   ],
   "x": [],
   "threads": [
@@ -12,6 +13,7 @@
     "post-03"
   ],
   "bluesky": [
-    "post-02"
+    "post-02",
+    "post-04"
   ]
 }
