@@ -5,7 +5,9 @@
     "05-en-de-ai-writing-workflow.md",
     "06-en-github-actions-auto-publish.md",
     "02-solo-creator-prompt-system.md",
-    "03-digital-product-launch-guide.md"
+    "03-digital-product-launch-guide.md",
+    "06b-en-dec-2026-ai-pricing-hikes-make-it-pay.md",
+    "07-en-bluesky-atproto-python-autoposter.md"
   ],
   "x": [],
   "threads": [
@@ -14,6 +16,7 @@
   ],
   "bluesky": [
     "post-02",
-    "post-04"
+    "post-04",
+    "post-06"
   ]
 }
