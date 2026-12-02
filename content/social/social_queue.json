@@ -1,5 +1,18 @@
 [
   {
+    "id": "post-vibe-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ai-bill.jpg",
+    "text": "老闆說導入 AI 之後大家會更輕鬆\n結果現在我每天自己花錢訂閱三個 AI\n把原本一天的工作壓縮成兩小時做完\n\n然後剩下的六小時\n拿來做主管臨時塞過來的新工作\n\n謝謝科技進步\n讓我用自己的信用卡幫公司提效 🤡"
+  },
+  {
+    "id": "post-vibe-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "text": "十二月到了滑脆看到大家都在做年度回顧\n\n我的 2026 年度成就\n1. 沒離職\n2. 沒把老闆封鎖\n3. 信用卡帳單還在可控範圍\n\n年初說好要存第一桶金\n現在只存了一堆待看書單跟沒打開過的線上課\n算了活著就是一種勝利"
+  },
+  {
     "id": "post-hot-01",
     "lang": "zh-TW",
     "type": "trending-no-link",
