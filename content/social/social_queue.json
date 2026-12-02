@@ -48,18 +48,21 @@
     "id": "post-life-03",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-procrastinate.jpg",
     "text": "18:30 下班前\n今晚我要回家寫文章搞副業當自律超人\n\n20:00 吃飽飯\n先滑一下手機消化個十分鐘\n\n22:30\n算了明天再開始 🫠\n\n後來規定自己每天只做 15 分鐘\n反而真的動得起來"
   },
   {
     "id": "post-life-04",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-shower-idea.jpg",
     "text": "好奇大家靈感都啥時來\n\n我正經八百坐書桌前一個字都擠不出來\n結果洗澡洗到一半或擠捷運的時候\n想法跟解 bug 方向突然全部砸下來\n\n現在手機裡全是亂講的語音備忘錄 😂"
   },
   {
     "id": "post-life-05",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-auto-bliss.jpg",
     "text": "今天最爽的小事不是賺多少錢\n而是花了一小時把每天都要手動複製貼上的鳥事改成自動跑\n\n雖然一天只省五分鐘\n但那種以後再也不用管它的清爽感\n真的超療癒"
   },
   {
@@ -228,6 +231,7 @@
     "id": "post-27",
     "lang": "zh-TW",
     "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-first-dollar.jpg",
     "text": "好奇大家人生中在網路上賺到的\n第一筆不是薪水的錢是什麼\n\n不管是接小案、賣二手還是賣出一份 $12 模板\n手機第一次跳出收款通知的那個瞬間\n真的比發薪水還爽 👇"
   },
   {
