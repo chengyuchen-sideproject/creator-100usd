@@ -62,6 +62,16 @@ def main():
             json=payload,
             timeout=30,
         )
+        if resp.status_code == 429 and flush_all:
+            print("[Dev.to] Rate limited (429). Waiting 35s before retry...")
+            time.sleep(35)
+            resp = requests.post(
+                "https://dev.to/api/articles",
+                headers={"api-key": API_KEY, "Content-Type": "application/json"},
+                json=payload,
+                timeout=30,
+            )
+
         if resp.status_code in (200, 201):
             url = resp.json().get("url", "")
             print(f"[Dev.to] Published {md_file.name} -> {url}")
@@ -72,13 +82,13 @@ def main():
         else:
             print(f"[Dev.to] Failed ({resp.status_code}): {resp.text}")
             if resp.status_code == 429:
-                print("[Dev.to] Rate limited (429). Stopping flush for now.")
+                print("[Dev.to] Rate limited (429) again. Stopping flush for now.")
                 break
 
         if not flush_all:
             # Normal scheduled run: publish 1 article per slot
             return
-        time.sleep(10)
+        time.sleep(32)
 
     if published_count == 0:
         print("[Dev.to] All articles already published.")
