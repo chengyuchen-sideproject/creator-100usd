@@ -7,7 +7,13 @@
     "02-solo-creator-prompt-system.md",
     "03-digital-product-launch-guide.md",
     "06b-en-dec-2026-ai-pricing-hikes-make-it-pay.md",
-    "07-en-bluesky-atproto-python-autoposter.md"
+    "07-en-bluesky-atproto-python-autoposter.md",
+    "08-en-gumroad-12-dollar-pricing-math.md",
+    "09-en-content-repurposing-1-to-5-pipeline.md",
+    "10-en-voice-to-article-ai-workflow.md",
+    "11-en-github-pages-free-sales-funnel.md",
+    "12-en-30-day-evergreen-social-queue.md",
+    "13-en-5-developer-micro-products-weekend.md"
   ],
   "x": [],
   "threads": [
@@ -17,6 +23,7 @@
   "bluesky": [
     "post-02",
     "post-04",
-    "post-06"
+    "post-06",
+    "post-08"
   ]
 }
