@@ -1,5 +1,43 @@
 [
   {
+    "id": "post-dec03-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ai-bill.jpg",
+    "text": "OpenAI 把 ChatGPT 跟 Codex 併成共用額度真的超狠\n\n我早上只是叫背景 Agent 幫我重構兩個檔案\n去泡個咖啡回來\n這個月的聊天額度直接蒸發一半\n\n現在連問它今天晚餐吃什麼都要省著點問 😂"
+  },
+  {
+    "id": "post-dec03-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "left a coding agent running on a \"quick\" refactor while I grabbed coffee\n\ncame back and it ate half my shared ChatGPT + Codex quota for the month\n\nguess I'm writing my own for-loops like a caveman until January"
+  },
+  {
+    "id": "post-dec03-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-midnight-dev.jpg",
+    "text": "看這週 OpenAI 跟 SpaceX 一下說 Cursor 要斷供一下又火速和解\n\n突然覺得獨立開發者好卑微\n矽谷大佬吵個架\n我們半夜寫 side project 差點直接停電\n\n果然 Prompt 跟發文腳本還是全部存進自己 Git 裡最安心 🫠"
+  },
+  {
+    "id": "post-dec03-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "watching OpenAI and SpaceX almost cut off Cursor models then reverse it in the same week\n\nnothing builds character like waking up and checking if two billionaires broke your IDE\n\nkeeping all my prompts and scripts as plain Git files forever"
+  },
+  {
+    "id": "post-dec03-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "以前每月 $20 美金 AI 吃到飽真的回不去了\n現在 Cursor 第三方模型另外算 API\n隨便疊一疊每個月跟繳房租一樣痛\n\n後來乾脆把平常寫好的 Prompt 跟自動發文腳本包成一份 $12 小工具包\n一個月賣 9 份就讓 AI 自己付房租\n\n免費試用包跟計算機我都放這了 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec03-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "between tiered Cursor plans and shared agent quotas my AI bill basically became a second rent\n\nso I zipped up my prompts + $0 GitHub Actions auto-poster into a $12 kit\n9 sales/mo and the stack pays for itself\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
     "id": "post-vibe-01",
     "lang": "zh-TW",
     "type": "irony-no-link",
