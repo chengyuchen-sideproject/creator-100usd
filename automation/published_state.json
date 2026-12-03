@@ -13,7 +13,8 @@
     "10-en-voice-to-article-ai-workflow.md",
     "11-en-github-pages-free-sales-funnel.md",
     "12-en-30-day-evergreen-social-queue.md",
-    "13-en-5-developer-micro-products-weekend.md"
+    "13-en-5-developer-micro-products-weekend.md",
+    "14-en-shared-quotas-model-routing-solo-dev-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -24,12 +25,14 @@
     "post-hot-02",
     "post-hot-03",
     "post-vibe-01",
-    "post-vibe-02"
+    "post-vibe-02",
+    "post-dec03-zh-01"
   ],
   "bluesky": [
     "post-02",
     "post-04",
     "post-06",
-    "post-08"
+    "post-08",
+    "post-dec03-en-01"
   ]
 }
