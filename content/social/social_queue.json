@@ -1,5 +1,43 @@
 [
   {
+    "id": "post-dec04-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-saas-cancel-wave.jpg",
+    "text": "剛對完十二月帳單整個背脊發涼\n\n二十美金一個 AI\n十九美金一個排程工具\n二十九美金一個網頁產生器\n不知不覺被十幾個小額訂閱凌遲到每個月破六千塊\n\n這週直接氣到全部按取消\n乾脆週末開終端機自己寫腳本跑免費額度算了 😂"
+  },
+  {
+    "id": "post-dec04-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "checked my bank statement and realized my \"lean solo project\" is dying by a thousand $20 subscriptions\n\ncanceled 5 micro-SaaS tools this week and replaced them with 150 lines of Python on GitHub Actions\n\nturns out I didn't need a $29/mo dashboard to run a cron job"
+  },
+  {
+    "id": "post-dec04-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ultra-tier-css.jpg",
+    "text": "現在 AI 訂閱已經捲到每月一百、兩百美金一檔\n\n但我這週花最多超強 Agent 額度做的事\n是叫它幫我把一個按鈕往左移兩個 pixel\n跟把三行抱怨改成禮貌的週報\n\n有種請 NASA 火箭工程師來幫我鎖 IKEA 螺絲的感覺 🤡"
+  },
+  {
+    "id": "post-dec04-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "API token prices dropped 50-80% this year and somehow we're still paying for $100-$200/mo Ultra AI tiers\n\njust watched a frontier reasoning agent burn premium credits to move a CSS button 2 pixels to the left\n\npeak 2026 engineering"
+  },
+  {
+    "id": "post-dec04-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "年底看到超多獨立開發者在退訂各種 $19/月 的 AI 套殼小工具\n\n老實說大家不是不想花錢\n是不想再幫每個小功能多繳一份月租費\n\n我後來把自己的去 AI 味 Prompt 跟 $0 自動發文腳本直接包成 $12 買斷小工具包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機我都放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec04-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "nobody wants another $19/mo AI wrapper anymore\n\npeople will gladly pay $12 once to skip a weekend of reading API docs though\n\nzipped up my prompts + $0 GitHub Actions auto-poster—9 sales/mo pays my AI bill\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
     "id": "post-dec03-zh-01",
     "lang": "zh-TW",
     "type": "irony-no-link",
