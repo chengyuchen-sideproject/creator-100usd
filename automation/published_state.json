@@ -14,7 +14,8 @@
     "11-en-github-pages-free-sales-funnel.md",
     "12-en-30-day-evergreen-social-queue.md",
     "13-en-5-developer-micro-products-weekend.md",
-    "14-en-shared-quotas-model-routing-solo-dev-dec-2026.md"
+    "14-en-shared-quotas-model-routing-solo-dev-dec-2026.md",
+    "15-en-openai-spacex-cursor-reversal-dont-build-on-rented-land.md"
   ],
   "x": [],
   "threads": [
@@ -29,13 +30,15 @@
     "post-dec03-zh-01",
     "post-dec03-zh-02",
     "post-dec03-zh-03",
-    "post-life-01"
+    "post-life-01",
+    "post-life-02"
   ],
   "bluesky": [
     "post-02",
     "post-04",
     "post-06",
     "post-08",
-    "post-dec03-en-01"
+    "post-dec03-en-01",
+    "post-dec03-en-02"
   ]
 }
