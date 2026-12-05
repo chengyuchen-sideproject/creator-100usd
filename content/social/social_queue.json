@@ -1,5 +1,43 @@
 [
   {
+    "id": "post-dec05-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-byok-taxi-meter.jpg",
+    "text": "想說省錢把 AI 訂閱換成 BYOK 自己接 API 用多少算多少\n\n結果下午跑個終端機 Agent 幫我修一個小 bug\n眼睜睜看著右上角費用像計程車夜間加成一樣狂跳 14 美金\n\n嚇到直接把視窗關掉\n現在覺得一個月 $20 吃到飽根本做慈善 😂"
+  },
+  {
+    "id": "post-dec05-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "switched from a $20 AI plan to BYOK API so I could \"only pay for what I use\"\n\nwatched my terminal agent rack up $14 in one afternoon fixing a typo like a Tokyo taxi meter in rush hour\n\nguess I'm routing grunt work to cheap scripts and saving frontier tokens for real bugs"
+  },
+  {
+    "id": "post-dec05-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-sunday-sub-cleanup.jpg",
+    "text": "週末做了一次殘酷的訂閱大掃除\n規則超簡單 14 天沒打開過的工具全部直接退訂\n\n一清點才發現我訂了五個不同名字的 AI 工具\n結果裡面八成功能都是拿同一個大模型套殼\n\n全砍完只留一個主力 AI 加免費自動腳本\n瞬間覺得每個月幫自己加薪三千塊 🫠"
+  },
+  {
+    "id": "post-dec05-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "did the Sunday night subscription audit and realized 80% of my paid AI tools are just $20/mo wrappers around the same LLM I already pay for\n\ncanceled everything I hadn't opened in 14 days\n\nturns out a Git folder of prompts + free GitHub Actions beats 5 dashboards"
+  },
+  {
+    "id": "post-dec05-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "年底真的太多人在退訂 $19/月 的 AI 套殼小工具了\n\n老實說大家不是不想花錢買效率\n只是受夠每多一個小功能就要多背一條月租費\n\n我後來把平常在用的去 AI 味 Prompt 跟 $0 自動發文腳本直接包成 $12 買斷小包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec05-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "tired of paying $100/mo for AI coding tiers while making $0 back\n\nso I built a $12 one-time dev toolkit + $0 GitHub Actions auto-poster—9 sales/mo wipes out the bill\n\nfree starter pack + $100/mo calculator 👇\n{{SITE_URL}}"
+  },
+  {
     "id": "post-dec04-zh-01",
     "lang": "zh-TW",
     "type": "irony-no-link",
