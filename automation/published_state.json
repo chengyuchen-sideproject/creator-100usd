@@ -20,7 +20,8 @@
     "19-en-ai-fatigue-premium-curated-workflows-2026.md",
     "20-en-threads-vs-bluesky-solo-builders-late-2026.md",
     "21-en-cancel-your-200-dollar-saas-stack-late-2026.md",
-    "22-en-200-dollar-ai-tiers-vs-prompt-caching-math-2026.md"
+    "22-en-200-dollar-ai-tiers-vs-prompt-caching-math-2026.md",
+    "23-en-why-workflows-beat-ai-wrappers-zero-cost-mvp-2026.md"
   ],
   "x": [],
   "threads": [
@@ -41,7 +42,8 @@
     "post-life-04",
     "post-dec04-zh-01",
     "post-dec04-zh-02",
-    "post-dec05-zh-01"
+    "post-dec05-zh-01",
+    "post-dec05-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -54,6 +56,7 @@
     "post-10",
     "post-dec04-en-01",
     "post-dec04-en-02",
-    "post-dec05-en-01"
+    "post-dec05-en-01",
+    "post-dec05-en-02"
   ]
 }
