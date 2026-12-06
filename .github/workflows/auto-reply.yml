@@ -47,18 +47,20 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python automation/reply_bluesky.py
 
-      - name: Auto-reply on Threads (zh-TW, casual Taiwanese voice)
-        continue-on-error: true
-        env:
-          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: python automation/reply_threads.py
+      # Threads Auto-Reply temporarily paused (2026-12-07): Meta OAuthException code 190
+      # Re-enable after completing account verification/appeal on www.threads.com and updating THREADS_ACCESS_TOKEN.
+      # - name: Auto-reply on Threads (zh-TW, casual Taiwanese voice)
+      #   continue-on-error: true
+      #   env:
+      #     THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+      #     GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      #     GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      #     OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      #     OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      #     DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+      #   run: python automation/reply_threads.py
 
       - name: Check Dev.to comments & open reply draft Issues
         continue-on-error: true

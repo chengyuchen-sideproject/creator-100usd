@@ -76,6 +76,30 @@
     "text": "between $100-$200 AI tiers and credit meters, solo dev bills are getting wild\n\nso I zipped my de-AI prompts + $0 GitHub Actions auto-poster into a $12 one-time kit—9 sales/mo pays the bill\n\nfree starter pack 👇\n{{SITE_URL}}"
   },
   {
+    "id": "post-dec08-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "text": "最近看獨立開發者圈風向整個大反轉\n\n去年大家都在炫耀自己串了十幾個 AI 工具\n這週大家都在炫耀自己剛退訂了十個 SaaS\n然後花一個下午用一百行 Python 自己重寫\n\n原來所謂的 AI 時代\n就是拿 AI 幫自己省下每個月亂繳的智商稅 😂"
+  },
+  {
+    "id": "post-dec08-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "indie dev feeds flipped overnight\n\nlast year everyone bragged about stacking 12 AI SaaS tools\nthis week everyone's bragging about canceling 10 of them and rebuilding the stack in 120 lines of Python\n\nturns out \"AI rebuild\" just means firing your $29/mo dashboards"
+  },
+  {
+    "id": "post-dec08-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "現在每個月光主力 AI 訂閱就要噴掉一兩千塊\n真的沒人想再多背一個 $19/月 的小工具月租費了\n\n所以我乾脆把自己在跑的去 AI 味 Prompt 跟 $0 GitHub Actions 自動腳本包成 $12 買斷小包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec08-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "nobody wants another $19/mo AI wrapper when coding plans already cost $100+\n\npeople will gladly pay $12 once for working prompts + $0 GitHub Actions scripts—9 sales/mo covers your AI bill\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
     "id": "post-dec05-zh-01",
     "lang": "zh-TW",
     "type": "irony-no-link",
