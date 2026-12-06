@@ -136,12 +136,22 @@ def main():
                 continue
             creation_id = create_resp.json().get("id")
 
-            # Step B: Publish reply container
+            # Wait briefly so Meta's container is ready before publishing (avoids 4279009 Media Not Found)
+            time.sleep(2)
+
+            # Step B: Publish reply container (with 1 retry if container is still propagating)
             pub_resp = requests.post(
                 f"{GRAPH_BASE}/{user_id}/threads_publish",
                 data={"creation_id": creation_id, "access_token": token},
                 timeout=25,
             )
+            if pub_resp.status_code != 200 and "4279009" in pub_resp.text:
+                time.sleep(4)
+                pub_resp = requests.post(
+                    f"{GRAPH_BASE}/{user_id}/threads_publish",
+                    data={"creation_id": creation_id, "access_token": token},
+                    timeout=25,
+                )
             if pub_resp.status_code == 200:
                 print(f"[Threads Reply] Replied to @{r_user} ({rid}): {reply_text}")
                 state["threads"].append(rid)
