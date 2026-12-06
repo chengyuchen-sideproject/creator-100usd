@@ -1,4 +1,4 @@
-"""Shared human-like reply generator using GitHub Models (free) or Gemini API.
+"""Shared human-like reply generator supporting Gemini, Groq, OpenRouter, or OpenAI APIs.
 
 Strictly enforces platform voice rules:
 - Threads: Natural Taiwanese casual Threads voice (zh-TW), 1-2 short lines, no corporate/bot tone.
@@ -125,53 +125,35 @@ def _call_gemini(system: str, user: str) -> Optional[str]:
     return None
 
 
-def _call_github_models(system: str, user: str) -> Optional[str]:
-    token = os.getenv("GITHUB_TOKEN", "").strip()
-    if not token:
+def _call_openai_compat(provider: str, url: str, api_key: str, model: str, system: str, user: str) -> Optional[str]:
+    if not api_key:
         return None
-    env_model = os.getenv("LLM_MODEL", "").strip()
-    models = [env_model] if env_model else [
-        "openai/gpt-4.1-mini",
-        "openai/gpt-4o-mini",
-        "meta/meta-llama-3.3-70b-instruct",
-    ]
-    url = "https://models.github.ai/inference/chat/completions"
     headers = {
-        "Authorization": f"Bearer {token}",
-        "Accept": "application/json",
+        "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
-        "X-GitHub-Api-Version": "2022-11-28",
     }
-    for model in models:
-        payload = {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": system},
-                {"role": "user", "content": user},
-            ],
-            "temperature": 0.75,
-            "max_tokens": 220,
-        }
-        try:
-            resp = requests.post(url, headers=headers, json=payload, timeout=25)
-            if resp.status_code == 200:
-                try:
-                    data = resp.json()
-                except Exception as jexc:
-                    print(
-                        f"[LLM:GitHubModels:{model}] Non-JSON 200 ({resp.headers.get('Content-Type')}): "
-                        f"{resp.text[:200]!r} ({jexc})"
-                    )
-                    continue
-                choices = data.get("choices", [])
-                if choices:
-                    text = (choices[0].get("message", {}).get("content") or "").strip()
-                    if text:
-                        return text
-            else:
-                print(f"[LLM:GitHubModels:{model}] Failed ({resp.status_code}): {resp.text[:200]}")
-        except Exception as exc:
-            print(f"[LLM:GitHubModels:{model}] Error: {exc}")
+    payload = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system},
+            {"role": "user", "content": user},
+        ],
+        "temperature": 0.75,
+        "max_tokens": 220,
+    }
+    try:
+        resp = requests.post(url, headers=headers, json=payload, timeout=25)
+        if resp.status_code == 200:
+            data = resp.json()
+            choices = data.get("choices", [])
+            if choices:
+                text = (choices[0].get("message", {}).get("content") or "").strip()
+                if text:
+                    return text
+        else:
+            print(f"[LLM:{provider}] Failed ({resp.status_code}): {resp.text[:200]}")
+    except Exception as exc:
+        print(f"[LLM:{provider}] Error: {exc}")
     return None
 
 
@@ -188,10 +170,39 @@ def generate_reply(
 
     system, user = _build_prompts(platform, original_post, comment_clean, commenter)
 
-    # Prefer Gemini API if configured; otherwise fall back to free GitHub Models
-    reply = _call_gemini(system, user) or _call_github_models(system, user)
+    # Try available providers in order: Gemini (free) -> Groq (free) -> OpenRouter (free) -> OpenAI
+    reply = (
+        _call_gemini(system, user)
+        or _call_openai_compat(
+            "Groq",
+            "https://api.groq.com/openai/v1/chat/completions",
+            os.getenv("GROQ_API_KEY", "").strip(),
+            os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile").strip(),
+            system,
+            user,
+        )
+        or _call_openai_compat(
+            "OpenRouter",
+            "https://openrouter.ai/api/v1/chat/completions",
+            os.getenv("OPENROUTER_API_KEY", "").strip(),
+            os.getenv("OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free").strip(),
+            system,
+            user,
+        )
+        or _call_openai_compat(
+            "OpenAI",
+            "https://api.openai.com/v1/chat/completions",
+            os.getenv("OPENAI_API_KEY", "").strip(),
+            os.getenv("OPENAI_MODEL", "gpt-4o-mini").strip(),
+            system,
+            user,
+        )
+    )
     if not reply:
-        print(f"[LLM] No reply generated for {platform} (missing GEMINI_API_KEY/GITHUB_TOKEN or API error).")
+        print(
+            f"[LLM] No reply generated for {platform}. "
+            "Set one free API key in GitHub Secrets: GEMINI_API_KEY (recommended), GROQ_API_KEY, OPENROUTER_API_KEY, or OPENAI_API_KEY."
+        )
         return None
 
     # Clean stray wrapping quotes
