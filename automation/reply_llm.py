@@ -101,27 +101,31 @@ def _call_gemini(system: str, user: str) -> Optional[str]:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         return None
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    env_model = os.getenv("GEMINI_MODEL", "").strip()
+    models = [env_model] if env_model else ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
     payload = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
-        "generationConfig": {"temperature": 0.75, "maxOutputTokens": 220},
+        "generationConfig": {"temperature": 0.75, "maxOutputTokens": 300},
     }
-    try:
-        resp = requests.post(url, json=payload, timeout=25)
-        if resp.status_code == 200:
-            data = resp.json()
-            candidates = data.get("candidates", [])
-            if candidates:
-                parts = candidates[0].get("content", {}).get("parts", [])
-                text = "".join(p.get("text", "") for p in parts).strip()
-                if text:
-                    return text
-        else:
-            print(f"[LLM:Gemini] Failed ({resp.status_code}): {resp.text[:200]}")
-    except Exception as exc:
-        print(f"[LLM:Gemini] Error: {exc}")
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        try:
+            resp = requests.post(url, json=payload, timeout=25)
+            if resp.status_code == 200:
+                data = resp.json()
+                candidates = data.get("candidates", [])
+                if candidates:
+                    parts = candidates[0].get("content", {}).get("parts", [])
+                    text = "".join(
+                        p.get("text", "") for p in parts if not p.get("thought")
+                    ).strip()
+                    if text:
+                        return text
+            else:
+                print(f"[LLM:Gemini:{model}] Failed ({resp.status_code}): {resp.text[:200]}")
+        except Exception as exc:
+            print(f"[LLM:Gemini:{model}] Error: {exc}")
     return None
 
 
