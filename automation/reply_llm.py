@@ -129,35 +129,49 @@ def _call_github_models(system: str, user: str) -> Optional[str]:
     token = os.getenv("GITHUB_TOKEN", "").strip()
     if not token:
         return None
-    model = os.getenv("LLM_MODEL", "openai/gpt-4o-mini").strip()
+    env_model = os.getenv("LLM_MODEL", "").strip()
+    models = [env_model] if env_model else [
+        "openai/gpt-4.1-mini",
+        "openai/gpt-4o-mini",
+        "meta/meta-llama-3.3-70b-instruct",
+    ]
     url = "https://models.github.ai/inference/chat/completions"
     headers = {
         "Authorization": f"Bearer {token}",
-        "Accept": "application/vnd.github+json",
+        "Accept": "application/json",
         "Content-Type": "application/json",
+        "X-GitHub-Api-Version": "2022-11-28",
     }
-    payload = {
-        "model": model,
-        "messages": [
-            {"role": "system", "content": system},
-            {"role": "user", "content": user},
-        ],
-        "temperature": 0.75,
-        "max_tokens": 220,
-    }
-    try:
-        resp = requests.post(url, headers=headers, json=payload, timeout=25)
-        if resp.status_code == 200:
-            data = resp.json()
-            choices = data.get("choices", [])
-            if choices:
-                text = (choices[0].get("message", {}).get("content") or "").strip()
-                if text:
-                    return text
-        else:
-            print(f"[LLM:GitHubModels] Failed ({resp.status_code}): {resp.text[:200]}")
-    except Exception as exc:
-        print(f"[LLM:GitHubModels] Error: {exc}")
+    for model in models:
+        payload = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": system},
+                {"role": "user", "content": user},
+            ],
+            "temperature": 0.75,
+            "max_tokens": 220,
+        }
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=25)
+            if resp.status_code == 200:
+                try:
+                    data = resp.json()
+                except Exception as jexc:
+                    print(
+                        f"[LLM:GitHubModels:{model}] Non-JSON 200 ({resp.headers.get('Content-Type')}): "
+                        f"{resp.text[:200]!r} ({jexc})"
+                    )
+                    continue
+                choices = data.get("choices", [])
+                if choices:
+                    text = (choices[0].get("message", {}).get("content") or "").strip()
+                    if text:
+                        return text
+            else:
+                print(f"[LLM:GitHubModels:{model}] Failed ({resp.status_code}): {resp.text[:200]}")
+        except Exception as exc:
+            print(f"[LLM:GitHubModels:{model}] Error: {exc}")
     return None
 
 
