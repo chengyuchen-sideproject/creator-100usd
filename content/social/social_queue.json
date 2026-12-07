@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec09-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-pqc-bill-panic.jpg",
+    "text": "這週看到 OpenAI 跟 Anthropic 居然罕見聯手 宣布提前升級抗量子加密\n新聞寫得超像科幻大片\n\n結果我低頭看自己每個月的 AI 訂閱帳單\n哈佛數據說一堆人撐不到一年就退訂\n\n比起量子電腦破解密碼\n我比較怕下個月信用卡帳單先破解我的存款餘額 😂"
+  },
+  {
+    "id": "post-dec09-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "OpenAI and Anthropic actually teamed up this week to rush post-quantum encryption before 2027\n\nmeanwhile Harvard data says 55-80% of users cancel their AI subs within a year\n\nforget quantum hackers cracking my keys, my $200/mo AI stack is cracking my bank account first"
+  },
+  {
+    "id": "post-dec09-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-gemini4-live-voice.jpg",
+    "text": "Google 剛推 Gemini 4 Live 語音延遲壓到 0.39 秒以下 講話幾乎零卡頓\n實測完覺得超猛\n\n但下一秒看到 Anthropic 上市財報半年燒掉快 90 億美金算力\n突然清醒 這些錢最後還不都是從我們訂閱費裡收回來\n\n果然 $0 免費 GitHub Actions 腳本才是永遠的神 🫠"
+  },
+  {
+    "id": "post-dec09-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "Anthropic's IPO filings showed ~$9B burned on compute in 6 months—no wonder AI plans keep creeping toward $100-$200/mo\n\nI zipped my de-AI prompts + $0 GitHub Actions auto-poster into a $12 one-time kit so 9 sales/mo pays the bill 👇\n{{SITE_URL}}"
+  },
+  {
     "id": "post-dec06-zh-01",
     "lang": "zh-TW",
     "type": "irony-no-link",
