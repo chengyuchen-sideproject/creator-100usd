@@ -10,7 +10,7 @@ Yet most indie devs still hardcode one mid-tier or flagship model for every sing
 
 ## The 3 Numbers That Actually Blow Up Your API Bill
 
-When I mapped out all 19 major models into a single live calculator ([TokenCostLab](https://chengyuchen-sideproject.github.io/token-cost-lab/)), three patterns jumped off the screen:
+When I mapped out all 19 major models into a single live calculator ([TokenCostLab](https://sysadminplaybook.com/)), three patterns jumped off the screen:
 
 1. **Output tokens are a 3x–5x hidden tax.**
    Anthropic, OpenAI, and Google all price output tokens at roughly 5x input rates—and reasoning/thinking tokens bill as output. One verbose JSON prompt can silently quadruple your COGS.
@@ -36,7 +36,7 @@ That's a **75% cost drop** with zero noticeable quality loss on routine endpoint
 
 I built a free, browser-only 2026 LLM API pricing calculator covering all 19 models—with prompt caching sliders, Batch API 50% toggles, head-to-head model comparisons, and a live EN/CJK token counter:
 
-👉 **Free Live Tool**: [TokenCostLab — 2026 LLM API Pricing Calculator](https://chengyuchen-sideproject.github.io/token-cost-lab/)
+👉 **Free Live Tool**: [TokenCostLab — 2026 LLM API Pricing Calculator](https://sysadminplaybook.com/)
 
 And if you want the exact cost-cutting playbook, drop-in Node.js multi-model router code, and monthly FinOps COGS tracker CSV I use across my own projects, I packaged it into a $15 one-time kit:
 

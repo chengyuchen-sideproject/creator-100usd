@@ -4,26 +4,26 @@
     "lang": "zh-TW",
     "type": "conversion",
     "image_url": "{{SITE_URL}}memes/meme-tokencostlab-finops.jpg",
-    "text": "最近發現一堆開發者寫 side project 都在裸奔燒 API 帳單\n輸出 token 貴到輸入的 5 倍還沒開 Prompt Caching\n\n我直接做了一個免費免登入的 2026 AI API 費用計算機（19 款模型一次比價＋中英文 Token 計數）\nhttps://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/\n\n順手把分層路由省錢程式碼跟 FinOps 追蹤表包成 $15 買斷工具包 省一次帳單就回本 👇\nhttps://chengyu5.gumroad.com/l/utjgr"
+    "text": "最近發現一堆開發者寫 side project 都在裸奔燒 API 帳單\n輸出 token 貴到輸入的 5 倍還沒開 Prompt Caching\n\n我直接做了一個免費免登入的 2026 AI API 費用計算機（19 款模型一次比價＋中英文 Token 計數）\nhttps://sysadminplaybook.com/zh-tw/\n\n順手把分層路由省錢程式碼跟 FinOps 追蹤表包成 $15 買斷工具包 省一次帳單就回本 👇\nhttps://chengyu5.gumroad.com/l/utjgr"
   },
   {
     "id": "post-dec10-en-01",
     "lang": "en",
     "type": "conversion",
-    "text": "most solo devs overpay 70% on LLM APIs by skipping prompt caching & tiered routing\n\nfree 19-model 2026 calculator (no login):\nhttps://chengyuchen-sideproject.github.io/token-cost-lab/\n\nwant the Node.js router + FinOps CSV kit ($15)?\nhttps://chengyu5.gumroad.com/l/utjgr"
+    "text": "most solo devs overpay 70% on LLM APIs by skipping prompt caching & tiered routing\n\nfree 19-model 2026 calculator (no login):\nhttps://sysadminplaybook.com/\n\nwant the Node.js router + FinOps CSV kit ($15)?\nhttps://chengyu5.gumroad.com/l/utjgr"
   },
   {
     "id": "post-dec10-zh-02",
     "lang": "zh-TW",
     "type": "conversion",
     "image_url": "{{SITE_URL}}memes/meme-pseo-engine-122pages.jpg",
-    "text": "其實做被動收入 SEO 站真的不用碰複雜框架\n我用零依賴 Node.js 寫了一套腳本 2 秒直接生出 122 頁英中雙語靜態頁 掛 GitHub Pages 主機費 $0\n\n線上範例長這樣：\nhttps://chengyuchen-sideproject.github.io/token-cost-lab/\n\n把這套一鍵生成引擎（含 sitemap/JSON-LD/廣告與導購槽）打包成 $24 模板 換掉 JSON 就能開任何賽道 👇\nhttps://chengyu5.gumroad.com/l/ozvgvz"
+    "text": "其實做被動收入 SEO 站真的不用碰複雜框架\n我用零依賴 Node.js 寫了一套腳本 2 秒直接生出 122 頁英中雙語靜態頁 掛 GitHub Pages 主機費 $0\n\n線上範例長這樣：\nhttps://sysadminplaybook.com/\n\n把這套一鍵生成引擎（含 sitemap/JSON-LD/廣告與導購槽）打包成 $24 模板 換掉 JSON 就能開任何賽道 👇\nhttps://chengyu5.gumroad.com/l/ozvgvz"
   },
   {
     "id": "post-dec10-en-02",
     "lang": "en",
     "type": "conversion",
-    "text": "zero npm deps, 1 Node script -> 122 bilingual static SEO pages in 2s on $0 GitHub Pages\n\nlive demo:\nhttps://chengyuchen-sideproject.github.io/token-cost-lab/\n\ngrab the reusable pSEO engine (JSON-LD, hreflang, AdSense/Gumroad slots) for $24:\nhttps://chengyu5.gumroad.com/l/ozvgvz"
+    "text": "zero npm deps, 1 Node script -> 122 bilingual static SEO pages in 2s on $0 GitHub Pages\n\nlive demo:\nhttps://sysadminplaybook.com/\n\ngrab the reusable pSEO engine (JSON-LD, hreflang, AdSense/Gumroad slots) for $24:\nhttps://chengyu5.gumroad.com/l/ozvgvz"
   },
   {
     "id": "post-dec09-zh-01",

@@ -28,7 +28,7 @@ Every page ships with `canonical`, `hreflang` (`en` ↔ `zh-Hant`), Open Graph t
 ## See It Live (or Grab the Starter Engine)
 
 You can inspect the live generated site here:
-👉 **Live Demo**: [TokenCostLab (122 Bilingual SEO Pages)](https://chengyuchen-sideproject.github.io/token-cost-lab/)
+👉 **Live Demo**: [TokenCostLab (122 Bilingual SEO Pages)](https://sysadminplaybook.com/)
 
 And if you want to skip writing the generator, templates, `hreflang` sitemap builder, and GitHub Actions deploy pipeline from scratch—just swap the JSON files for your own niche (cloud GPUs, hosting, VPNs, SaaS tools, credit cards)—I zipped up the exact zero-dependency engine as a $24 starter kit:
 
