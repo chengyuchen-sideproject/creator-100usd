@@ -1,5 +1,30 @@
 [
   {
+    "id": "post-dec09b-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-agentic-overage-250.jpg",
+    "text": "現在每家 AI 寫碼工具官網都寫每月只要 $20 美金\n看起來超親民\n\n結果跑一輪 50 步 Agent 除錯\n把 lockfile 跟兩百行測試 log 全部塞進對話裡反覆燒\n月底帳單直接變成 $250\n\n小機器人還很開心跟我說「老闆我幫你修好一個 typo 了」\n我謝謝你喔 😭"
+  },
+  {
+    "id": "post-dec09b-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "every AI coding tool in Dec 2026: \"$20/mo!\"\n\nalso my credit card statement after one stubborn 40-turn agent debugging loop: \"$248\"\n\nturns out letting an agent re-read package-lock.json and 200 lines of passing pytest logs is basically setting money on fire"
+  },
+  {
+    "id": "post-dec09b-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "最近整理了一下自己怎麼把 AI 寫碼的 token 帳單砍掉六成\n\n其實就是三件事\n1. 自動生成 .claudeignore / .cursorignore 擋掉地雷檔\n2. 測試輸出先壓縮 只留報錯那幾行給 AI 看\n3. 算清楚各家 2026 模型價差 不要什麼都叫旗艦模型寫\n\n免費 19 款模型比價計算機放這 不用登入直接算 👇\nhttps://tokens.sysadminplaybook.com/zh-tw/"
+  },
+  {
+    "id": "post-dec09b-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "AI made building an MVP take 4 days. marketing is still the real boss fight.\n\nripped out my $99/mo martech stack and moved to $0 GitHub Actions + static pSEO.\n\nlive 19-model cost calculator:\nhttps://tokens.sysadminplaybook.com/\n\n$12 starter kit:\n{{GUMROAD_URL}}"
+  },
+  {
     "id": "post-dec10-zh-01",
     "lang": "zh-TW",
     "type": "conversion",
