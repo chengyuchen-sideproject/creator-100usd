@@ -1,5 +1,30 @@
 [
   {
+    "id": "post-dec11-reasoning-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-reasoning-tax-bill.jpg",
+    "text": "剛看上週 AI API 帳單差點把咖啡噴在螢幕上\n\n我只是請它幫忙改一行分號\n畫面上只回了 7 個字\n結果後台隱藏的思考 token 默默燒了 8,400 顆\n\n改一個分號收我 15 塊台幣\n這已經不是 AI 寫扣 這是 AI 在跟我收精神賠償費吧笑死\n\n後來乖乖寫了三層自動分流\n簡單任務丟小模型 難的才叫旗艦出來扛 帳單直接砍掉 7 成\n\n免費算一下你每個月被收了多少隱藏思考稅：\nhttps://tokens.sysadminplaybook.com/zh-tw/"
+  },
+  {
+    "id": "post-dec11-spec-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "text": "最近跟幾個工程師朋友聊天 大家症狀一模一樣\n\n用 AI 寫扣產量變三倍\n結果每天 review AI 寫出來的 800 行垃圾測試比自己寫還累\n\n半夜線上炸掉的時候盯著螢幕想\n這段扣到底是誰寫的\n喔 是昨天半夜三點我自己叫 Agent 瞎改的\n\n現在學乖了 不寫規格書直接叫 AI 改 repo\n根本是在幫未來的自己埋地雷"
+  },
+  {
+    "id": "post-dec11-reasoning-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "my AI coding bill just taught me about the hidden reasoning tax\n\nvisible reply: 7 tokens (a 1-line fix)\nhidden thinking tokens: 8,400\n\nrouted routine tasks to cheap Flash tiers + capped frontier reasoning and cut spend 72%\n\nfree 19-model math:\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec11-spec-en-02",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "everyone on HN complaining about AI code review fatigue this week\n\nwhat actually fixed it for me:\nwrite a 15-line SPEC.md first and lock the agent to 3 files max\n\nyou keep your architecture brain sharp and stop reviewing 900-line AI diffs at midnight"
+  },
+  {
     "id": "post-dec11-stack-en-02",
     "lang": "en",
     "type": "timely",
