@@ -111,58 +111,64 @@
     "id": "post-dec11-life-zh-01",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "冬天真的太難離開被窩了\n鬧鐘響了三次 每次按掉都覺得自己今天應該直接請特休\n\n結果最後還是乖乖爬起來買了一杯熱美式\n成年人的自律大概就是靠咖啡因在撐 ☕"
+    "text": "冬天真的太難離開被窩了\n鬧鐘響了三次 最後還是乖乖爬起來買熱美式\n成年人的自律大概都是靠咖啡因在撐 ☕\n\nWinter mornings hit different. Snoozed my alarm 3 times, still dragged myself out for a hot Americano. Adult discipline is 90% caffeine.",
+    "image_url": "{{SITE_URL}}memes/life-winter-coffee.jpg"
   },
   {
     "id": "post-dec11-life-zh-02",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "有人跟我一樣嗎\n半夜躺床滑手機突然冒出一個超神的 side project 點子\n趕快打開備忘錄記下來覺得自己要發財了\n\n隔天早上醒來重看那兩行字\n「靠北我昨晚到底在寫什麼」 笑死"
+    "text": "半夜躺床滑手機突然冒出超神 side project 點子 趕快記進備忘錄覺得要發財了\n隔天早上重看那兩行字「我昨晚到底在寫什麼」笑死\n\nMe at 2 AM: typing a billion-dollar app idea into Notes.\nMe at 9 AM: staring at 2 lines of complete gibberish.",
+    "image_url": "{{SITE_URL}}memes/meme-auto-bliss.jpg"
   },
   {
     "id": "post-dec11-stack-zh-02",
     "lang": "zh-TW",
     "type": "timely",
     "image_url": "{{SITE_URL}}memes/meme-500-pro-tier-stack.jpg",
-    "text": "2026 獨立開發者的真實訂閱現況\nIDE 月付 $30 ＋ 終端機 Agent $100 ＋ 網頁版 Pro $200\n甚至現在還出到 $500/月 的旗艦方案\n\n每個月還沒賺到錢 光訂閱費就先噴掉一萬台幣 還要邊吃泡麵邊 debug 自己的 prompt 笑死\n\n後來改用 BYOK 搭 Prompt Caching 跟預算上限直接省 68% 順手用這張表算一下你每個月到底燒多少\nhttps://tokens.sysadminplaybook.com/"
+    "text": "2026 獨立開發者訂閱現況：IDE $30 ＋ Agent $100 ＋ Pro $200，還沒賺錢先噴快一萬台幣 邊吃泡麵邊 debug 笑死\n改用 BYOK 搭 Prompt Caching 直接省 68% 👇\n\n2026 indie dev math: $330/mo in stacked AI subs just to debug my own prompts. Switched to BYOK + prompt caching and cut it 68%:\nhttps://tokens.sysadminplaybook.com/"
   },
   {
     "id": "post-dec11-life-zh-03",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "剛點外送猶豫了二十分鐘\n想說省一點不要亂花錢\n最後點了一碗麵加滷蛋還順手帶了一杯無糖綠\n\n工程師的日常大概就是\n買幾千塊鍵盤不眨眼 但免運門檻差 15 塊可以想半小時"
+    "text": "點外送猶豫二十分鐘 最後點了乾麵加滷蛋順手帶杯無糖綠\n買幾千塊機械鍵盤不眨眼 但免運差 15 塊可以想半小時\n\nDev logic: buys a $150 mechanical keyboard without blinking, spends 20 minutes debating a $0.50 delivery fee for noodles.",
+    "image_url": "{{SITE_URL}}memes/life-delivery-noodles.jpg"
   },
   {
     "id": "post-dec11-life-zh-04",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "今天下班路過常去的那間麵攤\n老闆娘直接問「今天一樣乾麵加大不要豆芽嗎」\n突然覺得這種被記住的小瞬間其實蠻療癒的\n\n整天都在跟螢幕跟終端機講話\n偶爾還是需要一點真實世界的煙火氣"
+    "text": "下班路過常去的麵攤 老闆娘直接問「今天一樣乾麵加大不要豆芽嗎」\n整天對著終端機講話 這種被記住的小瞬間其實蠻療癒的\n\nAfter staring at a terminal all day, having the neighborhood noodle stall auntie remember my exact order hits way harder than it should.",
+    "image_url": "{{SITE_URL}}memes/life-noodle-stall.jpg"
   },
   {
     "id": "post-dec10-slop-zh-01",
     "lang": "zh-TW",
     "type": "timely",
     "image_url": "{{SITE_URL}}memes/meme-test-slop-pr.jpg",
-    "text": "叫 AI 幫忙寫個重構\n10 分鐘後它很得意地開了一個 2400 行的 PR 還附帶 42 個全綠測試\n\n我打開測試檔一看\n裡面把金流跟資料庫全部 MagicMock 掉 最後 assert True 還包 try except pass\n\n現在寫扣快 10 倍 但審這種灌水 Test Slop 慢 3 倍\n乾脆寫了個零依賴腳本掛在 CI 直接幫我擋假測試\nhttps://chengyu5.gumroad.com/l/ai-pr-test-slop-guard"
+    "text": "叫 AI 重構 10 分鐘就開了 2400 行 PR 加 42 個全綠測試\n打開一看全是 MagicMock 配 assert True 笑死 寫扣快 10 倍審假測試慢 3 倍\n\nMy agent opened a 2,400-line PR with 42 green tests — half just mocked everything and asserted True. Built a zero-dep CI guard for AI test slop:\nhttps://chengyu5.gumroad.com/l/ai-pr-test-slop-guard"
   },
   {
     "id": "post-dec11-life-zh-05",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "整理電腦桌面的時候發現資料夾叫做\n「整理完」「真的整理完」「最終整理_2026」\n\n算了 我今天還是先去泡杯茶好了\n有些事情明天再面對比較健康 🍵"
+    "text": "整理電腦桌面發現三個資料夾：「整理完」「真的整理完」「最終整理_2026」\n算了先去泡杯茶 有些事明天再面對 🍵\n\nFound three folders on my desktop: Sorted, Really_Sorted, and FINAL_2026. Closed the lid and went to make tea instead.",
+    "image_url": "{{SITE_URL}}memes/life-desktop-folders.jpg"
   },
   {
     "id": "post-dec11-life-zh-06",
     "lang": "zh-TW",
     "type": "lifestyle-no-link",
-    "text": "週末最幸福的行程就是沒有行程\n睡到自然醒 吃一頓慢悠悠的早午餐\n下午找間安靜咖啡廳放空滑手機或看兩頁書\n\n以前總覺得放假不衝點進度很焦慮\n現在發現充飽電反而走得比較遠"
+    "text": "週末最幸福的行程就是沒有行程\n睡到自然醒 吃早午餐 去咖啡廳放空滑手機 充飽電反而走得更遠\n\nBest weekend plan: zero plans. Slow brunch, iced latte, quiet cafe corner. Used to feel guilty not shipping on Sundays — now I know rest is part of the stack.",
+    "image_url": "{{SITE_URL}}memes/life-weekend-cafe.jpg"
   },
   {
     "id": "post-dec10-cache-zh-02",
     "lang": "zh-TW",
     "type": "timely",
     "image_url": "{{SITE_URL}}memes/meme-prompt-cache-timestamp.jpg",
-    "text": "週末很認真幫自己的 AI Agent 接了 Prompt Caching\n心想這下 API 帳單可以現省 90% 了超爽\n\n結果今天打開後台看快取命中率\n0.4%\n\n查了半小時才發現我自己在 System Prompt 第 2 行塞了現在時間\nPrefix Cache 只要前面改一個字 後面一萬多個 token 全部重算全額計費\n\n真的謝了自己 順手用免費試算表重算一次帳單\nhttps://tokens.sysadminplaybook.com/"
+    "text": "週末幫 AI Agent 接 Prompt Caching 想省 90% 帳單\n結果命中率 0.4% 原來我自己第 2 行塞了現在時間 前綴一變全部重算\n\nWired up prompt caching for 90% savings -> got 0.4% hit rate because I put a live UTC timestamp on line 2. Sanity-check your burn:\nhttps://tokens.sysadminplaybook.com/"
   },
   {
     "id": "post-dec09c-mcp-zh-01",
