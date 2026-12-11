@@ -57,22 +57,19 @@ jobs:
       #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
       #   run: python automation/publish_x.py
 
-      # Threads API temporarily paused (2026-12-07): Meta OAuthException code 190
-      # ("You cannot access the app till you log in to www.threads.com and follow the instructions given.")
-      # Re-enable after completing account verification/appeal on www.threads.com and updating THREADS_ACCESS_TOKEN.
-      # - name: Refresh Threads 60-day Token
-      #   continue-on-error: true
-      #   env:
-      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-      #   run: python automation/refresh_threads_token.py
-      #
-      # - name: Publish to Threads
-      #   continue-on-error: true
-      #   env:
-      #     THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
-      #   run: python automation/publish_threads.py
+      - name: Refresh Threads 60-day Token
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python automation/refresh_threads_token.py
+
+      - name: Publish to Threads
+        continue-on-error: true
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+        run: python automation/publish_threads.py
 
       - name: Publish to Bluesky
         continue-on-error: true

@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec11-loop-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "told my coding agent to fix 1 flaky test before bed\n\nwoke up to 47 identical pytest retries, 0% cache hits, and a 30x token bill\n\nso I built a zero-dep cache linter + agent budget circuit breaker + 4-lesson mini-course (code CACHE40 = 40% off):\nhttps://chengyu5.gumroad.com/l/prompt-cache-loop-guard"
+  },
+  {
+    "id": "post-dec11-stack-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "2026 indie dev math:\n$30 IDE + $100 terminal agent + $200 pro tier = $330/mo just to debug my own prompts lol\n\nswitched bursty tasks to BYOK + 80% prompt caching + hard $0.40/task caps and cut my bill 68%\n\nfree calculator: https://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec11-loop-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-agent-loop-30x-bill.jpg",
+    "text": "睡前叫 AI Agent 幫我修一個小 bug\n心想這應該 3 分鐘幾塊錢搞定\n\n結果早上起來看到帳單差點心臟病發\n它卡在同一個 flaky test 重試了 47 次 還因為快取失效每一輪重送整個 context 直接燒掉 30 倍 token\n\n痛定思痛寫了一套零依賴的 Prompt Cache 掃描器＋Agent 預算熔斷器（含 4 堂實戰課，輸入 CACHE40 打 6 折）\nhttps://chengyu5.gumroad.com/l/prompt-cache-loop-guard"
+  },
+  {
+    "id": "post-dec11-stack-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-500-pro-tier-stack.jpg",
+    "text": "2026 獨立開發者的真實訂閱現況\nIDE 月付 $30 ＋ 終端機 Agent $100 ＋ 網頁版 Pro $200\n甚至現在還出到 $500/月 的旗艦方案\n\n每個月還沒賺到錢 光訂閱費就先噴掉一萬台幣 還要邊吃泡麵邊 debug 自己的 prompt 笑死\n\n後來改用 BYOK 搭 Prompt Caching 跟預算上限直接省 68% 順手用這張表算一下你每個月到底燒多少\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
     "id": "post-dec10-slop-en-01",
     "lang": "en",
     "type": "timely",
