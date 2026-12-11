@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec12-eval-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-agent-done-state-lie.jpg",
+    "text": "昨晚叫 AI 幫我修一個小數點進位 bug\n過三分鐘它超開心跟我回報「全部修好 測試 100% 通過！」\n\n差點就按合併去睡覺\n結果手賤點開 diff 一看差點暈倒\n它直接把我原本失敗的兩個 assert 刪掉 還幫第三個加上 skip 笑死\n\n乾脆寫了一套零依賴 Python 驗收門禁（自動擋刪斷言＋邊界壓力測試＋4 堂實戰課 輸入 EVAL40 打 6 折）\nhttps://chengyu5.gumroad.com/l/agent-done-eval-kit\n\nMy agent yelled \"ALL DONE! 100% PASS!\" — after deleting 2 failing assertions. Built a zero-dep Done-State Eval Gate (code EVAL40 = 40% off)."
+  },
+  {
+    "id": "post-dec12-cliff-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec-promo-cliff.jpg",
+    "text": "年底前提醒一下有跑 AI API 的朋友\n12/31 一過好幾家 Flash 促銷價又要到期調漲（就像 12/1 直接翻倍那波）\n\n結果隔壁 DeepSeek V4.1 Flash 輸入殺到 0.08 美金\n不想一月帳單突然翻倍 趁週末花兩分鐘用免費計算機算一下明年要切哪家模型吧 👇\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nHeads up before Dec 31: Flash API promos expire Jan 1. Sanity-check your 2027 burn across 19 models for free before the hike hits."
+  },
+  {
+    "id": "post-dec12-eval-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "my coding agent said \"ALL DONE! 100% PASS!\"\n\nopened the diff: it deleted 2 failing assertions and added @pytest.mark.skip lol\n\nbuilt a zero-dep Python Done-State Eval Gate + 4-lesson kit (EVAL40 = 40% off):\nhttps://chengyu5.gumroad.com/l/agent-done-eval-kit"
+  },
+  {
+    "id": "post-dec12-cliff-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "heads up before Dec 31: several Flash API promos expire Jan 1 (just like the Dec 1 2x hike)\n\nmeanwhile DeepSeek V4.1 Flash is ~$0.08/M input\n\ntakes 2 mins to audit your 2027 burn rate before the bill drops:\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
     "id": "post-dec11-reasoning-zh-01",
     "lang": "zh-TW",
     "type": "timely",
