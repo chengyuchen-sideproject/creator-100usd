@@ -2,13 +2,15 @@ name: Auto Publish Content (3x Daily)
 
 on:
   schedule:
-    # 每天 3 個黃金時段各自動發布 1 篇（避開整點 00 分以降低 GitHub Actions 排隊延遲）：
-    # 1) 台灣 08:07 (UTC 00:07) — 早上通勤
-    # 2) 台灣 12:07 (UTC 04:07) — 午休滑手機
-    # 3) 台灣 20:07 (UTC 12:07) — 晚間黃金時段 + 美東早盤
-    - cron: '7 0 * * *'
-    - cron: '7 4 * * *'
-    - cron: '7 12 * * *'
+    # 每天 4 次、固定間隔 6 小時，搭配不同基準分鐘 + 步驟內 1~18 分鐘隨機延遲，避免每次在同一個時間點發文：
+    # 1) 台灣 ~08:14–08:31 (UTC 00:13 + jitter)
+    # 2) 台灣 ~14:28–14:45 (UTC 06:27 + jitter)
+    # 3) 台灣 ~20:42–20:59 (UTC 12:41 + jitter)
+    # 4) 台灣 ~02:20–02:37 (UTC 18:19 + jitter)
+    - cron: '13 0 * * *'
+    - cron: '27 6 * * *'
+    - cron: '41 12 * * *'
+    - cron: '19 18 * * *'
   workflow_dispatch:
     inputs:
       flush_devto:
@@ -37,6 +39,13 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r automation/requirements.txt
+
+      - name: Human-like random publish jitter (1-18 min on schedule only)
+        if: github.event_name == 'schedule'
+        run: |
+          DELAY=$(( (RANDOM % 1020) + 60 ))
+          echo "Sleeping ${DELAY}s so publish minute varies naturally each run..."
+          sleep "$DELAY"
 
       - name: Publish to Dev.to (EN only, 1 article per slot)
         continue-on-error: true
