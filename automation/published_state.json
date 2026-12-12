@@ -38,7 +38,8 @@
     "37-en-ai-coding-agents-test-slop-pr-review-bottleneck-dec-2026.md",
     "38-en-one-timestamp-killed-90-pct-prompt-cache-ollama-cloud-dec-2026.md",
     "39-en-agent-retry-loops-30x-token-bill-circuit-breaker-dec-2026.md",
-    "40-en-500-dollar-ai-pro-tiers-subscription-stacking-math-dec-2026.md"
+    "40-en-500-dollar-ai-pro-tiers-subscription-stacking-math-dec-2026.md",
+    "41-en-hidden-reasoning-token-tax-multi-model-routing-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -64,7 +65,8 @@
     "post-dec06-zh-01",
     "post-dec06-zh-02",
     "post-dec11-loop-zh-01",
-    "post-dec12-eval-zh-01"
+    "post-dec12-eval-zh-01",
+    "post-dec12-cliff-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -95,6 +97,7 @@
     "post-dec10-cache-en-02",
     "post-dec09-vault-en-01",
     "post-dec11-loop-en-01",
-    "post-dec12-eval-en-01"
+    "post-dec12-eval-en-01",
+    "post-dec12-cliff-en-02"
   ]
 }
