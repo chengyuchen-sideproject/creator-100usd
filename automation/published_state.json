@@ -72,7 +72,8 @@
     "post-dec12-cliff-zh-02",
     "post-dec11-reasoning-zh-01",
     "post-dec11-spec-zh-02",
-    "post-dec11-life-zh-01"
+    "post-dec11-life-zh-01",
+    "post-dec11-life-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -107,6 +108,7 @@
     "post-dec12-cliff-en-02",
     "post-dec11-reasoning-en-01",
     "post-dec11-spec-en-02",
-    "post-dec11-stack-en-02"
+    "post-dec11-stack-en-02",
+    "post-dec09-sysadmin-en-01"
   ]
 }
