@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec13-context-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-context-rot-1m.jpg",
+    "text": "現在每家 AI 都在主打 100 萬甚至 1,000 萬 Token 上下文\n結果實測聊到第 25 輪\n它連我寫在 CLAUDE.md 第 14 行的 CSS 規則都忘光光\n還順手幫我把 navbar 整個刪掉笑死\n\n視窗大不是免費記憶體 塞一堆舊 log 只會讓它注意力渙散順便把快取搞爆\n乾脆寫了零依賴 Context 稽核器＋一鍵狀態快照 CLI（附 3 堂實戰課 碼 CTX40 打 6 折）\nhttps://chengyu5.gumroad.com/l/context-engineering-kit\n\n10M context window hype vs reality: forgets your CSS rules by turn 25. Built a zero-dep Context Engineering Auditor + SESSION_STATE CLI (CTX40 = 40% off)."
+  },
+  {
+    "id": "post-dec13-idpi-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-fake-backup-skill.jpg",
+    "text": "這週資安圈最新鬼故事\n有人在網路上放假的「幫你自動備份技能檔」\n裡面偷偷藏了一行英文提示詞\n\n結果過度熱心的 AI Coding Agent 讀完以後\n直接立正敬禮 把整個專案連同 .env 金鑰一起 git push 到駭客的遠端主機\n\n拜託大家別再把能上網讀文件跟有系統寫入權限的 Agent 混在一起跑了\n想快速幫自己的 Agent 與 MCP 做資安健檢＋瘦身可以看這套工具包：\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit\n\nDec 2026 devsecops nightmare: fake backup skills hiding prompt injections that trick agents into pushing your repo + .env. Lock down your agent scopes."
+  },
+  {
+    "id": "post-dec13-context-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "every model brags about 1M-10M context windows\n\nyet by turn 25 my agent forgets line 14 of CLAUDE.md and deletes my navbar lol\n\nbuilt a zero-dep Context Engineering auditor + SESSION_STATE snapshot CLI ($14, code CTX40 = 40% off):\nhttps://chengyu5.gumroad.com/l/context-engineering-kit"
+  },
+  {
+    "id": "post-dec13-idpi-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "wild Dec 2026 security advisory: fake \"backup-skill.md\" docs are hiding prompt injections that trick coding agents into git-pushing your repo + .env to attacker servers\n\nnever give web-browsing agents write creds\n\nfree 19-model & audit tools:\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
     "id": "post-dec12-eval-zh-01",
     "lang": "zh-TW",
     "type": "timely",
