@@ -46,7 +46,7 @@ def main():
         if image_url:
             image_url = image_url.replace("{{SITE_URL}}", SITE_URL)
 
-        # Step 1: Create media container (TEXT or IMAGE meme)
+        # Step 1: Create media container (TEXT or IMAGE meme) with transient retry
         payload = {"text": text, "access_token": token}
         if image_url:
             payload["media_type"] = "IMAGE"
@@ -54,11 +54,23 @@ def main():
         else:
             payload["media_type"] = "TEXT"
 
-        create_resp = requests.post(
-            f"https://graph.threads.net/v1.0/{user_id}/threads",
-            data=payload,
-            timeout=30,
-        )
+        create_resp = None
+        for attempt in range(1, 4):
+            create_resp = requests.post(
+                f"https://graph.threads.net/v1.0/{user_id}/threads",
+                data=payload,
+                timeout=30,
+            )
+            if create_resp.status_code == 200:
+                break
+            is_transient = '"is_transient":true' in create_resp.text.replace(" ", "") or create_resp.status_code >= 500
+            if is_transient and attempt < 3:
+                wait_sec = attempt * 6
+                print(f"[Threads] Transient error on attempt {attempt}/3 ({create_resp.status_code}), retrying in {wait_sec}s...")
+                time.sleep(wait_sec)
+                continue
+            break
+
         if create_resp.status_code != 200:
             print(f"[Threads] Create container failed: {create_resp.text}")
             if "5258005" in create_resp.text:
