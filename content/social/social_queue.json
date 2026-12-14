@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec14-cache-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec14-cache-shatter.jpg",
+    "text": "最近 Coding Agent 跑分前三名幾乎打成平手\n很多工程師開始自作聰明：同一個對話視窗裡一下切旗艦模型、一下切小模型想省 2 塊錢\n\n結果每切一次模型 90% Prompt Cache 就直接碎成玻璃\n45,000 顆歷史 token 重新用原價計費 帳單瞬間比不切還貴笑死\n\n正確省法是「單一主模型顧好快取＋無狀態子任務才丟小模型」\n免費算一下你切換模型的真實快取帳單：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nHot-swapping models mid-chat to save $0.02 just shattered your 90% prompt cache. Run the real cache math for free across 19 models."
+  },
+  {
+    "id": "post-dec14-crypto-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec14-crypto-cert.jpg",
+    "text": "週一早上最提神的新聞\nOpenAI 跟 Anthropic 罕見發聯合聲明說前沿模型發現傳統網路加密的數學弱點\nChrome 跟 Edge 也宣布 2027/3/15 起陸續淘汰部分舊 ECDSA P-256 CA 憑證\n\n嘴上說還早 結果打開公司那台貼著「請勿重開機」的 2018 老 Linux 主機\n上面的憑證跟排程根本三年沒人碰過 笑死\n\n年底順手健檢一下主機憑證與硬碟空間吧（零依賴 Linux 維運工具包）：\nhttps://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack\n\nOpenAI & Anthropic joint crypto disclosure + Chrome dropping legacy ECDSA P-256 CAs by March 2027. Time to audit those dusty Linux boxes."
+  },
+  {
+    "id": "post-dec14-cache-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "top coding agents are in a photo finish right now, so devs tried hot-swapping models mid-chat to save $0.02\n\ncongrats, you just shattered your 90% prompt cache and paid full price on 45k tokens lol\n\nkeep 1 root model per thread. check real cache math free:\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec14-crypto-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "OpenAI + Anthropic dropped a joint crypto disclosure and Chrome/Edge will drop legacy ECDSA P-256 CAs by March 2027\n\nmeanwhile half our VPS boxes haven't touched TLS since 2023 lol\n\nzero-dep Linux ops & audit pack ($24):\nhttps://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack"
+  },
+  {
     "id": "post-dec13-context-zh-01",
     "lang": "zh-TW",
     "type": "timely",
