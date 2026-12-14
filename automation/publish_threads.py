@@ -32,15 +32,20 @@ def main():
     published = set(state.get("threads", []))
     queue = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))
 
-    # Prioritize Traditional Chinese posts on Threads first, then English
-    ordered = [q for q in queue if q.get("lang") == "zh-TW"] + [q for q in queue if q.get("lang") != "zh-TW"]
-    target = next((item for item in ordered if item["id"] not in published), None)
-    if not target:
-        print("[Threads] Completed full 30-day cycle! Resetting queue for Evergreen loop.")
-        state["threads"] = []
-        target = ordered[0]
+    batch_count = max(1, min(10, int(os.getenv("THREADS_BATCH_COUNT", "1").strip() or "1")))
+    published_now = 0
 
-    for item in [target]:
+    for idx in range(batch_count):
+        published = set(state.get("threads", []))
+        # Prioritize Traditional Chinese posts on Threads first, then English
+        ordered = [q for q in queue if q.get("lang") == "zh-TW"] + [q for q in queue if q.get("lang") != "zh-TW"]
+        target = next((item for item in ordered if item["id"] not in published), None)
+        if not target:
+            print("[Threads] Completed full 30-day cycle! Resetting queue for Evergreen loop.")
+            state["threads"] = []
+            target = ordered[0]
+
+        item = target
         text = item["text"].replace("{{SITE_URL}}", SITE_URL).replace("{{GUMROAD_URL}}", GUMROAD_URL)
         image_url = item.get("image_url", "").strip()
         if image_url:
@@ -92,15 +97,19 @@ def main():
             timeout=30,
         )
         if pub_resp.status_code == 200:
-            print(f"[Threads] Published {item['id']} -> {pub_resp.json().get('id')}")
+            print(f"[Threads] Published ({idx + 1}/{batch_count}) {item['id']} -> {pub_resp.json().get('id')}")
             state.setdefault("threads", []).append(item["id"])
             save_state(state)
+            published_now += 1
         else:
             print(f"[Threads] Publish failed: {pub_resp.text}")
             sys.exit(1)
-        return
 
-    print("[Threads] All queued posts already published.")
+        if idx < batch_count - 1:
+            time.sleep(8)
+
+    if published_now == 0:
+        print("[Threads] All queued posts already published.")
 
 
 if __name__ == "__main__":

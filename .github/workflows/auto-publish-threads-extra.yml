@@ -12,6 +12,12 @@ on:
     - cron: '48 14 * * *'
     - cron: '8 21 * * *'
   workflow_dispatch:
+    inputs:
+      count:
+        description: 'Number of Threads posts to publish in this run (1-10)'
+        required: false
+        default: '1'
+        type: string
 
 permissions:
   contents: write
@@ -50,6 +56,7 @@ jobs:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+          THREADS_BATCH_COUNT: ${{ github.event.inputs.count || '1' }}
         run: python automation/publish_threads.py
 
       - name: Commit updated published_state.json
