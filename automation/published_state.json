@@ -45,7 +45,8 @@
     "44-en-dec-31-api-pricing-cliff-flash-promos-routing-audit-2026.md",
     "45-en-1m-context-window-trap-context-engineering-kit-dec-2026.md",
     "46-en-indirect-prompt-injection-backup-skill-supply-chain-dec-2026.md",
-    "47-en-mid-session-model-switching-prompt-cache-math-dec-2026.md"
+    "47-en-mid-session-model-switching-prompt-cache-math-dec-2026.md",
+    "48-en-openai-anthropic-crypto-disclosure-sysadmin-cert-audit-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -78,7 +79,8 @@
     "post-dec11-life-zh-01",
     "post-dec11-life-zh-02",
     "post-dec13-context-zh-01",
-    "post-dec13-idpi-zh-02"
+    "post-dec13-idpi-zh-02",
+    "post-dec14-cache-zh-01"
   ],
   "bluesky": [
     "post-02",
@@ -117,6 +119,7 @@
     "post-dec09-sysadmin-en-01",
     "post-dec13-context-en-01",
     "post-dec13-idpi-en-02",
-    "post-dec14-cache-en-01"
+    "post-dec14-cache-en-01",
+    "post-dec14-crypto-en-02"
   ]
 }
