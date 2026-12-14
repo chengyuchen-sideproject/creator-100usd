@@ -1,0 +1,60 @@
+name: Auto Publish Threads Extra (+4x Daily Random)
+
+on:
+  schedule:
+    # 每天額外 4 篇 Threads（與主排程 4 篇交錯，總計一天 8 篇），搭配 2~47 分鐘大範圍隨機延遲：
+    # 1) 台灣 ~10:35–11:20 (UTC 02:33 + 2-47m jitter)
+    # 2) 台灣 ~17:15–18:00 (UTC 09:13 + 2-47m jitter)
+    # 3) 台灣 ~22:50–23:35 (UTC 14:48 + 2-47m jitter)
+    # 4) 台灣 ~05:10–05:55 (UTC 21:08 + 2-47m jitter)
+    - cron: '33 2 * * *'
+    - cron: '13 9 * * *'
+    - cron: '48 14 * * *'
+    - cron: '8 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-publish-state
+  cancel-in-progress: false
+
+jobs:
+  publish-threads-extra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r automation/requirements.txt
+
+      - name: Wide human-like random publish jitter (2-47 min on schedule only)
+        if: github.event_name == 'schedule'
+        run: |
+          DELAY=$(( (RANDOM % 2700) + 120 ))
+          echo "Sleeping ${DELAY}s (~$((DELAY / 60))m) for natural random Threads timing..."
+          sleep "$DELAY"
+
+      - name: Sync latest published_state.json before publishing
+        run: git pull --rebase origin main
+
+      - name: Publish to Threads
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+        run: python automation/publish_threads.py
+
+      - name: Commit updated published_state.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automation/published_state.json
+          git diff --staged --quiet || (git commit -m "chore: update threads extra publish state" && git pull --rebase origin main && git push)
