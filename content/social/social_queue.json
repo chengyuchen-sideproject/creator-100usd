@@ -1,5 +1,43 @@
 [
   {
+    "id": "post-dec15-margin-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec15-saas-margin-broke.jpg",
+    "text": "2026 年底獨立開發者最痛的笑話\n以前做 SaaS 收 19 美金吃到飽 重度用戶頂多吃你 8 分錢資料庫\n\n現在做 AI 工具收 19 美金吃到飽\n只要遇到 1 個開 Agent 迴圈的超級用戶 你的 API 帳單直接噴 412 美金\n恭喜你成為別人的慈善機構笑死\n\n現在聰明的 indie devs 都改成 Credit Wallet ＋ 80% 警告 ＋ 超額自動降級小模型\n直接把毛利鎖死在 70% 以上（含 Python/TS 程式碼＋轉制信模板）：\nhttps://chengyu5.gumroad.com/l/ai-saas-margin-credit-kit\n\nFlat-rate $19/mo AI plans broke in late 2026. Lock in 70%+ margins with drop-in credit metering & fair-use downgrade guardrails."
+  },
+  {
+    "id": "post-dec15-tooltax-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec15-api-tool-tax.jpg",
+    "text": "每次各家 AI 發表新模型大家都在看 $0.10 input token 覺得好便宜\n結果月底打開帳單長得像信義區無菜單料理\n\n隱藏推理 Token +$40\nWeb Search 工具呼叫 +$25\nContainer 沙盒分鐘數 +$18\n開了美國機房合規再乘 1.1 倍\n然後再過 16 天 Gemini Flash 促銷結束還要漲 2 倍笑死\n\n趁跨年前花 1 分鐘免費算一下你的真實帳單：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nStop staring at $0.10 input tokens while reasoning, web search, container mins, and 1.1x geo multipliers eat your invoice."
+  },
+  {
+    "id": "post-dec15-margin-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "2026 indie hacker rite of passage:\n\nlaunch a $19/mo unlimited AI tool\nfeel like a genius\n1 power user runs an agent loop overnight and burns $412 on your OpenAI card\n\ncongrats you built a charity\n\ncredit wallets + graceful model downgrade kit:\nhttps://chengyu5.gumroad.com/l/ai-saas-margin-credit-kit"
+  },
+  {
+    "id": "post-dec15-tooltax-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "everyone arguing over $0.10 input tokens\n\nmeanwhile the dec 2026 invoice:\n- hidden reasoning tokens ($20-$40/1M)\n- web search tool ($10-$25/1k calls)\n- container mins\n- anthropic 1.1x US geo tax\n\naudit the real numbers free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec15-cliff-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "friendly reminder: 16 days until jan 2027 when gemini flash promo rates ($0.75/$3.75) normalize to 2x ($1.50/$7.50)\n\nif your free tier runs on flash your COGS is about to double on new years day\n\nstress-test your margins before midnight:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec15-dist-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "funny how late-2026 flipped the 80/20 rule\n\nbuilding a working SaaS now takes a weekend with terminal coding agents\ngetting 10 strangers to actually care still takes months\n\nless tinkering with your 4th agent harness\nmore shipping boring workflows people pay for"
+  },
+  {
     "id": "post-dec14-cache-zh-01",
     "lang": "zh-TW",
     "type": "timely",
