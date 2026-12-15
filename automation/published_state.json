@@ -48,7 +48,8 @@
     "47-en-mid-session-model-switching-prompt-cache-math-dec-2026.md",
     "48-en-openai-anthropic-crypto-disclosure-sysadmin-cert-audit-dec-2026.md",
     "49-en-headless-coding-agents-pr-backpressure-dec-2026.md",
-    "50-en-why-flat-rate-ai-saas-margins-broke-credit-metering-dec-2026.md"
+    "50-en-why-flat-rate-ai-saas-margins-broke-credit-metering-dec-2026.md",
+    "51-en-openai-tool-calls-anthropic-geo-tax-gemini-jan-2027-cliff.md"
   ],
   "x": [],
   "threads": [
@@ -92,7 +93,8 @@
     "post-dec11-life-zh-06",
     "post-dec15-margin-zh-01",
     "post-dec15-tooltax-zh-02",
-    "post-dec10-cache-zh-02"
+    "post-dec10-cache-zh-02",
+    "post-dec09c-mcp-zh-01"
   ],
   "bluesky": [
     "post-02",
@@ -136,6 +138,7 @@
     "post-dec09b-en-02",
     "post-dec07-en-03",
     "post-dec08-en-01",
-    "post-dec15-margin-en-01"
+    "post-dec15-margin-en-01",
+    "post-dec15-tooltax-en-02"
   ]
 }
