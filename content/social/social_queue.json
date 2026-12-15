@@ -1,5 +1,37 @@
 [
   {
+    "id": "post-dec16-tokenizer-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec16-tokenizer-tax.jpg",
+    "text": "2026 年底最謎的 API 漲價術\n帳面價目表大喊沒漲價 還是 $2 / $10\n結果打開十二月帳單默默多噴快 30% 笑死\n\n查完才發現新版 Tokenizer 把繁體中文跟縮排 JSON 切得更碎\n流量沒變 Prompt 沒改 只是廠商偷偷把尺縮短了\n\n把重複 JSON 壓成 Compact TSV 再配 50% Batch API 直接砍掉四成帳單\n我把 5 堂實戰講義＋零依賴 Python 審計/壓縮腳本整理成工具包：\nhttps://chengyu5.gumroad.com/l/llm-tokenizer-batch-kit\n\nSame $2/$10 list price, ~30% more tokens on CJK and pretty JSON. Audit the silent Tokenizer Tax and cut bills 30-50% with compact payloads + 50% Batch APIs."
+  },
+  {
+    "id": "post-dec16-finetune-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec16-finetune-paused.jpg",
+    "text": "昨天 OpenAI 正式暫停自助式 Fine-Tuning 任務提交\n一堆工程師哀號慘了我的專有格式怎麼辦\n\n講句大實話 90% 獨立開發者根本不需要 Fine-Tuning\n把 10 組黃金範例鎖死在靜態 System Prompt 吃 90% Prompt Cache\n非即時排程全部丟 50% Batch API\n不但換模型只要改一行設定 帳單還直接對半砍笑死\n\n免費先來比價 19 款年底模型真實單價：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nOpenAI paused self-serve fine-tuning on Dec 15. Honestly, Frozen Few-Shot Prompt Cache + 50% Batch API is cheaper and easier to maintain anyway."
+  },
+  {
+    "id": "post-dec16-tokenizer-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "nothing more gaslighting than an AI invoice jumping 28% while the pricing page says 0% hike\n\nnewer tokenizers slice CJK + pretty JSON into ~30% more tokens\n\naudit & slim payloads + 50% batch kit:\nhttps://chengyu5.gumroad.com/l/llm-tokenizer-batch-kit"
+  },
+  {
+    "id": "post-dec16-finetune-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "openai paused self-serve fine-tuning yesterday (dec 15)\n\nhonestly most indie devs never needed it anyway\n\nfrozen few-shot prefix (90% cache hit) + 50% batch API beats custom weights on cost and portability\n\ncompare 19 models free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec16-stack-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "wild dec 2026 dev reality check:\n\nstacked AI coding subs now hit $200-$600/dev/mo\nmedian PR throughput gain in telemetry? 5%-15%\n\nkeep the 15% boost. kill the 3 duplicate flat-rate seats and route by task.\n\nfree 19-model calc:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
     "id": "post-dec15-margin-zh-01",
     "lang": "zh-TW",
     "type": "timely",
