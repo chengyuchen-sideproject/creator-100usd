@@ -86,7 +86,8 @@
     "post-dec11-stack-zh-02",
     "post-dec11-life-zh-03",
     "post-dec11-life-zh-04",
-    "post-dec10-slop-zh-01"
+    "post-dec10-slop-zh-01",
+    "post-dec11-life-zh-05"
   ],
   "bluesky": [
     "post-02",
@@ -127,6 +128,7 @@
     "post-dec13-idpi-en-02",
     "post-dec14-cache-en-01",
     "post-dec14-crypto-en-02",
-    "post-dec09b-en-02"
+    "post-dec09b-en-02",
+    "post-dec07-en-03"
   ]
 }
