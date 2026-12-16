@@ -54,7 +54,8 @@
     "53-en-openai-paused-self-serve-finetuning-dec-15-batch-cache-playbook.md",
     "54-en-600-dollar-dev-ai-stack-for-10-pct-pr-gain-finops-audit-dec-2026.md",
     "55-en-apm-says-200-ok-agent-ran-14x-rag-loop-otel-dec-2026.md",
-    "56-en-vector-db-is-not-agent-memory-poisoning-guard-dec-2026.md"
+    "56-en-vector-db-is-not-agent-memory-poisoning-guard-dec-2026.md",
+    "57-en-15-days-before-jan-2027-gemini-flash-2x-price-cliff.md"
   ],
   "x": [],
   "threads": [
@@ -159,6 +160,7 @@
     "post-dec16-finetune-en-02",
     "post-dec16-stack-en-03",
     "post-dec16b-ragloop-en-01",
-    "post-dec16b-mempoison-en-02"
+    "post-dec16b-mempoison-en-02",
+    "post-dec16c-oss-free-en-01"
   ]
 }
