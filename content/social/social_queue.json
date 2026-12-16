@@ -1,5 +1,80 @@
 [
   {
+    "id": "post-dec16b-ragloop-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec16-rag-loop-14x.jpg",
+    "text": "這週看 AI Agent 監控最荒謬的畫面\n傳統 APM 儀表板一片綠油油寫著 200 OK 零報錯\n結果打開底層 log 差點吐血\n\n同一個使用者問題 Agent 在裡面瘋狂重搜 RAG 14 次\n每次都撈回一模一樣的三段文件 燒掉快一塊美金才甘願回一句好的\n\n現在沒上 OpenTelemetry 軌跡追蹤跟 RAG 重複檢索熔斷真的不敢把 Agent 放上線\n我把零依賴 Python OTel 追蹤器＋RAG 煞車＋長期記憶防毒寫成套件跟 5 堂實戰課：\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit\n\nAPM says 200 OK while your agent silently runs the exact same RAG query 14x. Ship zero-dep OTel GenAI tracing + RAG loop breakers before your bill explodes."
+  },
+  {
+    "id": "post-dec16b-mempoison-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec16-memory-poison.jpg",
+    "text": "年初大家寫 Agent 教學都說 Vector DB 等於長期記憶\n年底上線半年後每個人都笑不出來\n\n以前 Prompt Injection 關掉視窗就沒事\n現在 Agent 爬到一篇藏了惡意指令的網頁或 MCP 工具\n直接乖乖幫你存進向量資料庫 下週二換別的使用者問問題才發作\n這就是最新的持久化記憶中毒 笑死\n\n長期記憶一定要做來源信任分級跟寫入前掃描＋TTL 衰減\n把零依賴記憶准入閘門＋OTel 追蹤包整理好了（含攻擊演練腳本）：\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit\n\nVector DB != Agent Memory. Stop persistent memory poisoning with provenance trust tiers, pre-write scanning, and TTL decay."
+  },
+  {
+    "id": "post-dec16b-vibereview-zh-03",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec16-vibe-review-pain.jpg",
+    "text": "剛滑 Hacker News 看到一堆資深工程師在取暖真的太有感\n\n週五晚上開 Coding Agent 十分鐘生出三千行新功能 覺得自己是十倍工程師\n週一早上出 bug 打開自己完全看不懂的架構圖 邊修邊懷疑人生\n\n現在寫程式的快樂變成每天都在幫一個自信爆棚但記憶力只有三分鐘的實習生 Review PR\n有人也是覺得改別人寫的 AI 扣比自己寫還累嗎 舉個手\n\nFriday night vibe-coding a 3k-line feature feels like magic. Monday morning debugging an architecture nobody actually understands is the real late-2026 boss fight."
+  },
+  {
+    "id": "post-dec16b-flashcliff-zh-04",
+    "lang": "zh-TW",
+    "type": "timely",
+    "text": "溫馨提醒 距離 2027 跨年只剩 15 天\n如果你產品的免費版或背景排程綁死 Gemini Flash 促銷價\n一月一號零點一過 單價直接從 $0.75/$3.75 翻倍變 $1.50/$7.50\n\n跨年煙火還沒放完 你的 API 成本就先炸給你看笑死\n趁這週還有空 把非即時任務塞進 50% Batch API 或切去 Flash-Lite / Luna\n\n先免費按一下 19 款年底模型真實單價算算看：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\n15 days left until Jan 1, 2027 when Gemini Flash promo rates double to 2x. Stress-test your API margins across 19 models for free before NYE."
+  },
+  {
+    "id": "post-dec16b-life-zh-05",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "獨立開發者年底的真實寫照\n\n花三小時研究怎麼把一個月 12 塊美金的 API 帳單省成 4 塊\n然後轉頭點了一杯 160 塊的手搖飲加外送費慰勞自己\n\n沒事 FinOps 省的是尊嚴 喝的是續命水\n\nSolo dev math: spending 3 hours optimizing a $12 API bill down to $4, then immediately rewarding yourself with an overpriced coffee delivery."
+  },
+  {
+    "id": "post-dec16b-byok-zh-06",
+    "lang": "zh-TW",
+    "type": "timely",
+    "text": "今年做 AI Micro-SaaS 最大的體悟\n賣一般用戶要靠 Credit 點數錢包防超級用戶把你刷爆\n賣工程師工具乾脆直接開 BYOK 讓大家插自己的 API Key\n\n收一次買斷費或低月費 你完全不用扛 token 浮動成本\n半夜睡覺也不會夢到 OpenAI 信用卡扣款通知\n\n想看各家模型單價跟快取折扣差異這邊免費查：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nFor dev-focused AI tools in late 2026, BYOK removes your variable token liability completely so you can actually sleep at night."
+  },
+  {
+    "id": "post-dec16b-ragloop-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "your APM dashboard: 200 OK, 99.98% uptime, all green\n\ninside that single trace: your agent ran the exact same RAG query 14 times and burned $0.92\n\nshipped a zero-dep Python OTel tracer + RAG loop breaker + memory guard ($19):\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit"
+  },
+  {
+    "id": "post-dec16b-mempoison-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "classic prompt injection dies when you close the chat\n\npersistent memory poisoning gets saved to your vector DB today and hijacks a totally different session next Tuesday\n\nstop treating a vector DB like memory. zero-dep admission guard + OTel kit:\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit"
+  },
+  {
+    "id": "post-dec16b-flashcliff-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "15 days until jan 1, 2027 when gemini flash promo rates double ($0.75/$3.75 -> $1.50/$7.50)\n\nif your free tier runs on flash your COGS doubles while you are watching fireworks\n\nrun the 2027 math across 19 models free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec16b-vibereview-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "late-2026 dev workflow in two acts:\n\nfriday 11pm: vibe-code 3,000 lines with a terminal agent in 10 mins, feel like a god\n\nmonday 9am: stare at an alien architecture trying to debug one race condition\n\nwe traded writing code for reviewing an overconfident intern 8 hours a day"
+  },
+  {
+    "id": "post-dec16b-byok-en-05",
+    "lang": "en",
+    "type": "timely",
+    "text": "two ways solo AI founders survive late-2026 margins:\n\n1. consumer apps: credit wallets + auto-downgrade to cheap models\n2. dev tools: BYOK so you never hold token liability\n\nflat-rate unlimited AI plans are just accidental charities.\n\ncompare 19 model costs:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec16b-solo-en-06",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "indie dev math:\n\nspend 3 hours optimizing a $14/mo LLM workflow down to $3/mo\n\nimmediately celebrate by ordering $18 of delivery coffee\n\nfinops is about principle, not logic"
+  },
+  {
     "id": "post-dec16-tokenizer-zh-01",
     "lang": "zh-TW",
     "type": "timely",
