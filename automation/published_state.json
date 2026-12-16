@@ -106,7 +106,8 @@
     "post-dec09-zh-01",
     "post-dec09-zh-02",
     "post-dec09-vault-zh-01",
-    "post-dec16b-ragloop-zh-01"
+    "post-dec16b-ragloop-zh-01",
+    "post-dec16b-mempoison-zh-02"
   ],
   "bluesky": [
     "post-02",
