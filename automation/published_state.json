@@ -103,7 +103,8 @@
     "post-dec16-finetune-zh-02",
     "post-dec09c-mcp-zh-02",
     "post-dec09-zh-01",
-    "post-dec09-zh-02"
+    "post-dec09-zh-02",
+    "post-dec09-vault-zh-01"
   ],
   "bluesky": [
     "post-02",
