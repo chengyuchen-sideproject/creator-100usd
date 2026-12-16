@@ -1,5 +1,17 @@
 [
   {
+    "id": "post-dec16c-oss-free-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "text": "免費開源送給正在跑 AI Agent 的工程師\n\n剛把抓「Agent 沉默重複 14 次 RAG 檢索」跟「長期記憶中毒」的核心掃描器抽出來\n做成 MIT 授權、零外部依賴的 Python CLI，clone 下來 5 秒就能掃自己的 JSONL log：\nhttps://github.com/chengyuchen-sideproject/agent-loop-guard\n\n也順手包了一份 $0 免費領取的 2026/2027 LLM 省錢速查表（內附完整套件限時 5 折碼 LAUNCH50，變 $9.50）：\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter\n\nOpen-sourced a free zero-dep Python CLI (agent-loop-guard) to catch silent RAG loops & memory poisoning + a $0 LLM FinOps Cheat Sheet (includes 50% off code LAUNCH50)."
+  },
+  {
+    "id": "post-dec16c-oss-free-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "open-sourced a free zero-dep Python CLI (MIT) to catch silent 14x RAG loops & memory poisoning in JSONL traces:\nhttps://github.com/chengyuchen-sideproject/agent-loop-guard\n\nfree $0 2026 LLM cost cheat sheet + 50% off code (LAUNCH50):\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter"
+  },
+  {
     "id": "post-dec16b-ragloop-zh-01",
     "lang": "zh-TW",
     "type": "timely",
