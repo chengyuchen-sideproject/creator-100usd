@@ -97,7 +97,8 @@
     "post-dec10-cache-zh-02",
     "post-dec09c-mcp-zh-01",
     "post-dec09b-zh-01",
-    "post-dec16-tokenizer-zh-01"
+    "post-dec16-tokenizer-zh-01",
+    "post-dec16-finetune-zh-02"
   ],
   "bluesky": [
     "post-02",
