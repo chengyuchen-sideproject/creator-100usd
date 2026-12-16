@@ -51,7 +51,8 @@
     "50-en-why-flat-rate-ai-saas-margins-broke-credit-metering-dec-2026.md",
     "51-en-openai-tool-calls-anthropic-geo-tax-gemini-jan-2027-cliff.md",
     "52-en-anthropic-30-pct-tokenizer-tax-non-english-json-dec-2026.md",
-    "53-en-openai-paused-self-serve-finetuning-dec-15-batch-cache-playbook.md"
+    "53-en-openai-paused-self-serve-finetuning-dec-15-batch-cache-playbook.md",
+    "54-en-600-dollar-dev-ai-stack-for-10-pct-pr-gain-finops-audit-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -101,7 +102,8 @@
     "post-dec16-tokenizer-zh-01",
     "post-dec16-finetune-zh-02",
     "post-dec09c-mcp-zh-02",
-    "post-dec09-zh-01"
+    "post-dec09-zh-01",
+    "post-dec09-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -148,6 +150,7 @@
     "post-dec15-margin-en-01",
     "post-dec15-tooltax-en-02",
     "post-dec16-tokenizer-en-01",
-    "post-dec16-finetune-en-02"
+    "post-dec16-finetune-en-02",
+    "post-dec16-stack-en-03"
   ]
 }
