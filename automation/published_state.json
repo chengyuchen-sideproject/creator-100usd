@@ -162,6 +162,7 @@
     "post-dec16-stack-en-03",
     "post-dec16b-ragloop-en-01",
     "post-dec16b-mempoison-en-02",
-    "post-dec16c-oss-free-en-01"
+    "post-dec16c-oss-free-en-01",
+    "post-dec16b-flashcliff-en-03"
   ]
 }
