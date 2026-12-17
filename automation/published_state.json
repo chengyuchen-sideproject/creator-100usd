@@ -55,7 +55,8 @@
     "54-en-600-dollar-dev-ai-stack-for-10-pct-pr-gain-finops-audit-dec-2026.md",
     "55-en-apm-says-200-ok-agent-ran-14x-rag-loop-otel-dec-2026.md",
     "56-en-vector-db-is-not-agent-memory-poisoning-guard-dec-2026.md",
-    "57-en-15-days-before-jan-2027-gemini-flash-2x-price-cliff.md"
+    "57-en-15-days-before-jan-2027-gemini-flash-2x-price-cliff.md",
+    "58-en-272k-context-cliff-cost-per-task-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -172,6 +173,7 @@
     "post-dec16b-flashcliff-en-03",
     "post-dec16b-vibereview-en-04",
     "post-dec16b-byok-en-05",
-    "post-dec16b-solo-en-06"
+    "post-dec16b-solo-en-06",
+    "post-dec17-cliff-en-01"
   ]
 }
