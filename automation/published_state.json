@@ -114,7 +114,8 @@
     "post-dec16c-oss-free-zh-01",
     "post-dec16b-flashcliff-zh-04",
     "post-dec16b-life-zh-05",
-    "post-dec16b-byok-zh-06"
+    "post-dec16b-byok-zh-06",
+    "post-dec06-zh-03"
   ],
   "bluesky": [
     "post-02",
@@ -167,6 +168,7 @@
     "post-dec16b-mempoison-en-02",
     "post-dec16c-oss-free-en-01",
     "post-dec16b-flashcliff-en-03",
-    "post-dec16b-vibereview-en-04"
+    "post-dec16b-vibereview-en-04",
+    "post-dec16b-byok-en-05"
   ]
 }
