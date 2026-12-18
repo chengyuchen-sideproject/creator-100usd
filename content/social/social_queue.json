@@ -4,7 +4,7 @@
     "lang": "zh-TW",
     "type": "timely",
     "image_url": "https://chengyuchen-sideproject.github.io/creator-100usd/memes/meme-dec17-272k-cliff.jpg",
-    "text": "剛剛對帳差點把咖啡噴在螢幕上\n\n跑個 AI coding agent 重構 auth\n結果塞了一坨 test log 剛好跨過 272K token 門檻\n整筆請求直接觸發 2 倍斷崖計費\n再加上 output token 本來就貴 3 到 6 倍\n一個任務直接燒掉快四美金 😂\n\n現在看官網每百萬 token 定價根本沒意義\n重點是算清楚每個任務實際花多少（Cost-Per-Task）\n我把抓 272K 斷崖跟砍 60% 冗長輸出的 Python CLI 跟迷你實戰課包成一包放上去了（結帳輸入 LAUNCH50 半價 $9.50）：\nhttps://chengyu5.gumroad.com/l/cost-per-task-cliff-guard\n\nOne bloated test log pushed my coding agent past the 272K context cliff and doubled the whole request. Built a zero-dep CLI + mini-course to cap real Cost-Per-Task (50% off w/ LAUNCH50)."
+    "text": "剛剛對帳差點把咖啡噴在螢幕上\n\n跑個 AI coding agent 重構 auth\n塞了一坨 test log 剛好跨過 272K token 門檻\n整筆請求直接觸發 2 倍斷崖計費\n加 output 貴 3-6 倍 一個任務燒掉快四美金 😂\n\n看官網單價沒意義 要算 Cost-Per-Task\n把抓 272K 斷崖＋砍輸出廢話的 Python CLI 跟迷你課包成一包了（碼 LAUNCH50 半價 $9.50）：\nhttps://chengyu5.gumroad.com/l/cost-per-task-cliff-guard\n\nOne bloated test log pushed my agent past the 272K cliff & doubled the bill. Built a zero-dep CLI + mini-course ($9.50 w/ LAUNCH50)."
   },
   {
     "id": "post-dec17-cliff-en-01",
