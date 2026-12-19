@@ -121,7 +121,8 @@
     "post-dec07-zh-01",
     "post-dec09b-zh-02",
     "post-dec17-cliff-zh-01",
-    "post-dec17-prtax-zh-02"
+    "post-dec17-prtax-zh-02",
+    "post-dec07-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -182,6 +183,7 @@
     "post-dec15-cliff-en-03",
     "post-dec15-dist-en-04",
     "post-dec08-en-02",
-    "post-dec05-en-03"
+    "post-dec05-en-03",
+    "post-dec04-en-03"
   ]
 }
