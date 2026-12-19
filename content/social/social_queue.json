@@ -1,5 +1,56 @@
 [
   {
+    "id": "post-dec19-jan14-sunset-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec19-jan14-gpt4o-sunset.jpg",
+    "text": "剛剛巡自己的舊 repo 差點心臟停一拍\n\n一月一號 Gemini Flash 促銷結束單價直接翻倍\n一月十四號 OpenAI 正式把 gpt-4o、gpt-4o-mini、gpt-4.1 跟 tts-1 拔插頭\n到時候忘記改的 cron 跟 GitHub Actions 直接噴 404 笑死\n\n我把 5 秒掃全專案停服模型＋算 1/12 1.25x 快取損平＋4 堂遷移課包成一包（碼 LAUNCH50 半價 $9.50）：\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50\n\nJan 1: Gemini Flash 2x cliff. Jan 14: gpt-4o/4.1 hard shutdown. Audit repos in 5s ($9.50 w/ LAUNCH50)."
+  },
+  {
+    "id": "post-dec19-posthog-keys-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec19-posthog-mcp-keys.jpg",
+    "text": "十二月最讓人背脊發涼的資安事故\n\nPostHog 的 MCP Server 漏洞被串起來\n駭客翻了 14 天的 AI trace log\n直接撈走 329 把大家自己貼進 prompt 除錯的 OpenAI / Claude / Gemini 明文 API Key 💀\n\n拜託進 log 前一定先用 regex 遮罩金鑰\n剛把明文 Key 掃描器也塞進 2027 遷移工具包了（碼 LAUNCH50 享 $9.50）：\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50\n\n329 live AI keys stolen straight from LLM traces in the Dec 2026 PostHog MCP breach. Redact before logging."
+  },
+  {
+    "id": "post-dec19-substack-zh-03",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec19-subscription-stacking.jpg",
+    "text": "年底對信用卡帳單真的不要太老實\n\nCursor $20、Claude Max $100、Copilot $19、v0 $20 再加莫名其妙的 API 加值\n一個月默默噴掉快兩百五十美金\n結果側專案這個月都還沒賺到兩百五 笑死\n\n把重複訂閱退掉 改一組主力編輯器＋三層 BYOK 路由直接砍到 $42/月\n先免費按一下 19 款年底模型真實帳單：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nSolo dev reality check: accidentally stacking $250/mo in overlapping AI subs for a side project. Compare 19 models free."
+  },
+  {
+    "id": "post-dec19-cache125-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "講一個年底超冷門但一月會默默扣錢的坑\n\n一月十二號起 Gemini 4 的 Prompt Cache 寫入要收 1.25 倍基本費\n外加最低 5 分鐘 TTL 計費\n如果你的機器人十分鐘才有人問一次\n開快取反而比不開還貴快三成 😂\n\n好奇大家最近有認真對過 AI API 明細嗎 還是帳單沒爆就不敢點開來看\n\nHeads up: Jan 12 Gemini 4 cache writes jump to 1.25x input with a 5-min min TTL. Low-reuse routes will actually lose money with caching on."
+  },
+  {
+    "id": "post-dec19-jan14-sunset-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "13 days until gemini 3.8 flash doubles to 2x\n26 days until openai pulls the plug on gpt-4o, gpt-4o-mini & gpt-4.1\n\ncheck your cron jobs & github actions before jan 14.\n\nzero-dep scanner + 4-module kit ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50"
+  },
+  {
+    "id": "post-dec19-posthog-keys-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "scariest part of the dec 2026 posthog MCP breach:\n\n329 live openai/anthropic/google keys weren't stolen from a vault. devs pasted them into prompts & traces.\n\nredact BEFORE logging. zero-dep scanner + jan 2027 kit:\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50"
+  },
+  {
+    "id": "post-dec19-substack-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "audited my dec credit card bill:\n\nIDE $20 + Claude Max $100 + Copilot $19 + v0 $20 + API overage $65 = $224/mo to build side projects.\n\ncut it to $42/mo with 1 editor + tiered BYOK routing.\n\ncompare 19 late-2026 APIs free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec19-cache125-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "quiet billing trap coming jan 12, 2027:\n\ngemini 4 cache writes move to 1.25x input with a 5-min min TTL.\n\nif your route gets 1 hit every 10 mins, explicit prompt caching costs ~30% MORE than uncached.\n\nonly cache prefixes with >=2 hits per 5-min window."
+  },
+  {
     "id": "post-dec17-cliff-zh-01",
     "lang": "zh-TW",
     "type": "timely",
