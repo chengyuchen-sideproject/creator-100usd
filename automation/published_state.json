@@ -61,7 +61,8 @@
     "60-en-jan-14-gpt4o-shutdown-jan-1-gemini-2x-cliff-audit-dec-2026.md",
     "61-en-posthog-mcp-breach-329-leaked-ai-keys-trace-redaction-dec-2026.md",
     "62-en-150-to-250-dev-ai-subscription-stacking-byok-math-dec-2026.md",
-    "63-en-subsidy-ratio-when-100-dollar-ai-plan-beats-byok-dec-2026.md"
+    "63-en-subsidy-ratio-when-100-dollar-ai-plan-beats-byok-dec-2026.md",
+    "64-en-cached-read-prices-not-headline-rates-coding-agents-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -134,7 +135,8 @@
     "post-dec07-zh-03",
     "post-dec10-zh-01",
     "post-dec20-sub-stack-zh-01",
-    "post-dec20-cache-90pct-zh-02"
+    "post-dec20-cache-90pct-zh-02",
+    "post-dec20-vibe-dist-zh-03"
   ],
   "bluesky": [
     "post-02",
@@ -200,6 +202,7 @@
     "post-dec19-jan14-sunset-en-01",
     "post-dec19-posthog-keys-en-02",
     "post-dec19-substack-en-03",
-    "post-dec20-subsidy-en-01"
+    "post-dec20-subsidy-en-01",
+    "post-dec20-cache90-en-02"
   ]
 }
