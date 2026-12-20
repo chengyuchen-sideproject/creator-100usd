@@ -140,7 +140,8 @@
     "post-dec20-vibe-dist-zh-03",
     "post-dec20-subsidy-q-zh-04",
     "post-dec08-zh-01",
-    "post-dec08-zh-02"
+    "post-dec08-zh-02",
+    "post-dec10-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -208,6 +209,7 @@
     "post-dec19-substack-en-03",
     "post-dec20-subsidy-en-01",
     "post-dec20-cache90-en-02",
-    "post-dec20-distribution-en-03"
+    "post-dec20-distribution-en-03",
+    "post-dec20-breakeven-en-04"
   ]
 }
