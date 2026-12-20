@@ -86,16 +86,49 @@ def main():
             sys.exit(1)
         creation_id = create_resp.json().get("id")
 
-        # Give Meta a few seconds to fetch & process the image container before publishing
+        # Give Meta time to fetch & process the image container before publishing
         if image_url:
-            time.sleep(5)
+            for poll in range(1, 7):
+                time.sleep(5)
+                try:
+                    status_resp = requests.get(
+                        f"https://graph.threads.net/v1.0/{creation_id}",
+                        params={"fields": "status,error_message", "access_token": token},
+                        timeout=15,
+                    )
+                    if status_resp.status_code == 200:
+                        st = status_resp.json().get("status", "")
+                        if st == "FINISHED":
+                            break
+                        if st == "ERROR":
+                            print(f"[Threads] Container processing error: {status_resp.text}")
+                            break
+                        print(f"[Threads] Container status={st} (poll {poll}/6), waiting...")
+                except Exception as exc:
+                    print(f"[Threads] Status poll warning: {exc}")
 
-        # Step 2: Publish container
-        pub_resp = requests.post(
-            f"https://graph.threads.net/v1.0/{user_id}/threads_publish",
-            data={"creation_id": creation_id, "access_token": token},
-            timeout=30,
-        )
+        # Step 2: Publish container with retry for transient/4279009 propagation delays
+        pub_resp = None
+        for attempt in range(1, 4):
+            pub_resp = requests.post(
+                f"https://graph.threads.net/v1.0/{user_id}/threads_publish",
+                data={"creation_id": creation_id, "access_token": token},
+                timeout=30,
+            )
+            if pub_resp.status_code == 200:
+                break
+            retryable = (
+                "4279009" in pub_resp.text
+                or '"is_transient":true' in pub_resp.text.replace(" ", "")
+                or pub_resp.status_code >= 500
+            )
+            if retryable and attempt < 3:
+                wait_sec = attempt * 8
+                print(f"[Threads] Publish attempt {attempt}/3 failed ({pub_resp.status_code}), retrying in {wait_sec}s...")
+                time.sleep(wait_sec)
+                continue
+            break
+
         if pub_resp.status_code == 200:
             print(f"[Threads] Published ({idx + 1}/{batch_count}) {item['id']} -> {pub_resp.json().get('id')}")
             state.setdefault("threads", []).append(item["id"])

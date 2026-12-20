@@ -1,5 +1,56 @@
 [
   {
+    "id": "post-dec20-sub-stack-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec20-sub-stack-receipt.jpg",
+    "text": "滑 Reddit 看到一堆工程師年底對帳才驚覺\n\nCursor $20、Claude Max $100、Copilot Pro+ $39、ChatGPT $20 再加 OpenRouter $40\n一個月默默疊到 $219 美金\n啊不是說 AI 幫我們省時間省錢 結果是在幫 AI 公司繳房租 😂\n\n但別亂全退！重度寫扣其實有吃到補貼，重點是先算「補貼率 (Subsidy Ratio)」\n我寫了 3 支零依賴 Python CLI＋4 堂實戰課，5 分鐘幫你抓出該留哪個、砍哪個（碼 LAUNCH50 半價 $9.50）：\nhttps://chengyu5.gumroad.com/l/ai-sub-vs-byok-audit-kit/LAUNCH50\n\nAccidentally stacking $219/mo in AI dev subs? Audit your exact Subsidy Ratio & BYOK break-even in 5m ($9.50 w/ LAUNCH50)."
+  },
+  {
+    "id": "post-dec20-cache-90pct-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec20-cache-90pct.jpg",
+    "text": "2026 年底還在看官網「每百萬 Token 單價」挑模型真的會被騙慘\n\nCoding Agent 每一輪都在重送整個 repo 上下文\n一天跑 45 輪、每輪 18K input 實測：\n沒開快取全額燒：$71/月\n開了 85% Cache Read：$30/月\n再加 75% 切去 DeepSeek V4 雙層路由：直接剩 $9.26/月 🫠\n\n先免費按一下 19 款模型真實帳單：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nHeadline $/1M rates are dead for coding agents. 85% cached reads + DeepSeek V4 two-tier routing drops $71/mo to $9.26/mo."
+  },
+  {
+    "id": "post-dec20-vibe-dist-zh-03",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec20-vibe-vs-distribution.jpg",
+    "text": "週末實話時間\n\n現在 AI 寫出一個能動的 MVP 只要兩小時\n但寫完上線之後打開後台：0 訪客、0 轉換 笑死\n\n2026 年底「有接 AI」早就不是賣點了\n真正賣得動的是解決一個超痛小問題的買斷工具包＋每天穩定曝光的零成本自動化導流\n\n免費領我整理好的 FinOps 入門包跟零成本導流手冊：\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter\n\nAI cut time-to-MVP to 2 hours. Distribution & solving sharp micro-pains is the real boss fight now."
+  },
+  {
+    "id": "post-dec20-subsidy-q-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "好奇問一下大家年底都怎麼付 AI 寫扣的錢\n\nA. 乖乖付一個月 $100-$200 的 Max / Ultra 吃到飽\nB. $20 月費頂著用，爆額度再切 BYOK API\nC. 全部走 OpenRouter / DeepSeek / Qwen3 Coder 自己控預算\nD. 其實我根本不敢算我總共訂了幾個 😂\n\n我先自首，上個月對帳前我根本是 D\n\nQuick poll: Are you on $100-$200 flat-rate AI plans, pure BYOK + DeepSeek/Qwen, or afraid to check your credit card statement?"
+  },
+  {
+    "id": "post-dec20-subsidy-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "two devs fighting on HN again:\n\"cancel all AI subs, go BYOK\" vs \"my $100 plan gives me $600 of tokens\"\n\nboth are right. calculate your Subsidy Ratio first.\n\n3 zero-dep Python CLIs + 4-module audit kit ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/ai-sub-vs-byok-audit-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec20-cache90-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "headline $/1M token tables are dead for coding agents.\n\n45 turns/day (18k in, 1.2k out):\n- uncached frontier: $71/mo\n- 85% cached reads: $30/mo\n- 75% DeepSeek V4 + 25% frontier: $9.26/mo\n\ncompare 19 late-2026 APIs free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec20-distribution-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "AI dropped time-to-MVP to 2 hours on a Saturday.\n\nthat also killed \"built with AI\" as a moat.\nnobody pays for another generic chat wrapper. they pay $9-$19 one-time for boring CLIs that save $150/mo.\n\nfree FinOps starter pack:\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter"
+  },
+  {
+    "id": "post-dec20-breakeven-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "quick late-2026 coding-agent break-even math (18k in, 85% cached):\n\n- $20 flat plan beats frontier BYOK at ~30 turns/day\n- $100 Max plan beats frontier BYOK at ~148 turns/day\n\nkeep ONE subsidized flat plan. cut the other three overlapping seats."
+  },
+  {
     "id": "post-dec19-jan14-sunset-zh-01",
     "lang": "zh-TW",
     "type": "timely",
