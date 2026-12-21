@@ -65,7 +65,8 @@
     "64-en-cached-read-prices-not-headline-rates-coding-agents-dec-2026.md",
     "65-en-ai-killed-time-to-mvp-distribution-is-the-only-boss-dec-2026.md",
     "66-en-mcp-vs-skill-md-curl-token-bloat-proxy-dec-2026.md",
-    "67-en-tokenmaxxing-fatigue-background-coding-agents-budget-cap-dec-2026.md"
+    "67-en-tokenmaxxing-fatigue-background-coding-agents-budget-cap-dec-2026.md",
+    "68-en-zero-trust-inline-proxy-for-mcp-stop-prompt-injection-exfil-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -148,7 +149,8 @@
     "post-dec21-tokenmaxxing-zh-02",
     "post-dec21-inline-proxy-zh-03",
     "post-dec21-mcp-poll-zh-04",
-    "post-dec05-zh-03"
+    "post-dec05-zh-03",
+    "post-dec04-zh-03"
   ],
   "bluesky": [
     "post-02",
@@ -219,6 +221,7 @@
     "post-dec20-distribution-en-03",
     "post-dec20-breakeven-en-04",
     "post-dec21-mcp-skill-en-01",
-    "post-dec21-tokenmaxxing-en-02"
+    "post-dec21-tokenmaxxing-en-02",
+    "post-dec21-inline-proxy-en-03"
   ]
 }
