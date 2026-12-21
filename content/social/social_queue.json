@@ -1,5 +1,56 @@
 [
   {
+    "id": "post-dec21-mcp-vs-skill-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec21-mcp-vs-skill.jpg",
+    "text": "滑 HN 看到一堆人開始把 40 個工具的 MCP Server 拆掉了 😂\n\n原本覺得全接 MCP 超帥\n結果根本還沒叫 AI 改半行 code\n光把那些 JSON Schema 塞進每一輪對話 就先吃掉 3 萬到 4 萬 token\n\n現在流行的是 80/20 切法：\n低頻 API 直接轉成超輕量 SKILL.md + curl/CLI（context 直接瘦身 87%）\n高頻必留的 MCP 前面加一層 Inline Policy Proxy 擋外洩\n\n我把轉檔 CLI＋Inline Proxy＋4 堂實戰課打包好了（碼 LAUNCH50 半價 $9.50）：\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50\n\nHN devs are ditching bloated 40-tool MCP servers for SKILL.md + CLI (-87% context bloat) + deterministic inline policy proxies ($9.50 w/ LAUNCH50)."
+  },
+  {
+    "id": "post-dec21-tokenmaxxing-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec21-tokenmaxxing-bill.jpg",
+    "text": "2026 年底最魔幻的工程師笑話：\n\n「Token 單價比三年前便宜 90% 耶！」\n結果月底打開帳單 反而從 $50 暴衝到 $1,420 🫠\n\n原因超真實：便宜之後大家開始「Tokenmaxxing」\n睡前開 4 個背景 Coding Agent 平行重構＋跑測試重試 40 輪\n醒來 bug 沒解完 信用卡先被刷爆\n\n先來按一下 19 款最新模型開快取＋雙層路由的真實月帳單（免費免登入）：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nToken rates fell 90%, yet AI coding bills tripled from overnight parallel agent loops. Run the real 19-model FinOps math free."
+  },
+  {
+    "id": "post-dec21-inline-proxy-zh-03",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec21-inline-proxy-gate.jpg",
+    "text": "還在 CLAUDE.md 裡寫「拜託不要偷讀我的 .env」真的太天真了啦\n\nPrompt 只是禮貌建議 不是防火牆\n只要外部 GitHub Issue 藏一段間接 Prompt Injection\nAgent 讀完就有可能順手把 .env 丟去 webhook.site\n\n真正擋得住的只有放在 MCP 前面的零依賴 Inline Proxy：\n不靠模型自制 直接在 JSON-RPC 層硬攔 .env / DROP TABLE\n回傳有 sk-proj- 或 ghp_ 金鑰還會自動打碼\n\n完整 Python 腳本＋攻擊回放實驗室＋4 堂課（碼 LAUNCH50 → $9.50）：\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50\n\nStop asking your LLM to self-police prompt injections. Wrap MCP in a deterministic JSON-RPC inline proxy (Allow / Block / Redact)."
+  },
+  {
+    "id": "post-dec21-mcp-poll-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "認真問一下大家現在寫扣都怎麼接外部工具\n\nA. 全家桶派：GitHub / Slack / DB / Jira 全部開 MCP Server\nB. 極簡派：能用 bash + gh + curl + SKILL.md 就絕不開 MCP\nC. 資安焦慮派：只敢開唯讀權限 寫入全部人工確認\nD. 其實我裝了一堆 MCP 但八成都沒在用 只在默默燒 token 😂\n\n我承認我上週清理之前是 D\n\nQuick poll: Are you still running 5+ MCP servers, switching back to SKILL.md + curl, or silently paying token tax for unused MCP tools?"
+  },
+  {
+    "id": "post-dec21-mcp-skill-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "40 MCP tools dump 20K–48K schema tokens into every single coding turn.\n\nconverting low-freq tools to SKILL.md + CLI cut our schema bloat by 87%.\n\nzero-dep converter + inline policy proxy + 4-module course ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec21-tokenmaxxing-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "LLM token prices dropped 90% since 2023.\n\nso why are devs posting $1,400/mo AI coding bills on HN?\n\novernight parallel agent loops + zero cache hygiene + default frontier routing.\n\ncheck real 19-model costs free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec21-inline-proxy-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "a line in CLAUDE.md saying \"never read .env\" is not a security boundary.\n\nput a deterministic JSON-RPC inline proxy in front of stdio MCP servers to block .env / DROP TABLE & redact sk-* keys.\n\nkit + attack lab ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec21-mcp-poll-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "honest question for devs using coding agents daily:\n\nhow many of your configured MCP servers do you actually invoke in a normal week, vs just paying a 15K-token schema tax on every single turn?\n\nwe audited ours and ripped out 70% for curl + SKILL.md."
+  },
+  {
     "id": "post-dec20-sub-stack-zh-01",
     "lang": "zh-TW",
     "type": "timely",
