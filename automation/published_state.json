@@ -66,7 +66,8 @@
     "65-en-ai-killed-time-to-mvp-distribution-is-the-only-boss-dec-2026.md",
     "66-en-mcp-vs-skill-md-curl-token-bloat-proxy-dec-2026.md",
     "67-en-tokenmaxxing-fatigue-background-coding-agents-budget-cap-dec-2026.md",
-    "68-en-zero-trust-inline-proxy-for-mcp-stop-prompt-injection-exfil-dec-2026.md"
+    "68-en-zero-trust-inline-proxy-for-mcp-stop-prompt-injection-exfil-dec-2026.md",
+    "69-en-10-days-to-jan-2027-llm-pricing-cliffs-context-surcharges.md"
   ],
   "x": [],
   "threads": [
@@ -155,7 +156,8 @@
     "post-life-05",
     "post-life-06",
     "post-07",
-    "post-11"
+    "post-11",
+    "post-dec22-context-cliff-zh-01"
   ],
   "bluesky": [
     "post-02",
@@ -229,6 +231,7 @@
     "post-dec21-tokenmaxxing-en-02",
     "post-dec21-inline-proxy-en-03",
     "post-dec21-mcp-poll-en-04",
-    "post-dec19-cache125-en-04"
+    "post-dec19-cache125-en-04",
+    "post-dec22-context-cliff-en-01"
   ]
 }
