@@ -68,7 +68,8 @@
     "67-en-tokenmaxxing-fatigue-background-coding-agents-budget-cap-dec-2026.md",
     "68-en-zero-trust-inline-proxy-for-mcp-stop-prompt-injection-exfil-dec-2026.md",
     "69-en-10-days-to-jan-2027-llm-pricing-cliffs-context-surcharges.md",
-    "70-en-100x-llm-price-spread-local-ollama-hybrid-routing-dec-2026.md"
+    "70-en-100x-llm-price-spread-local-ollama-hybrid-routing-dec-2026.md",
+    "71-en-http-200-means-nothing-self-hosted-agent-tracing-otel-dec-2026.md"
   ],
   "x": [],
   "threads": [
@@ -161,7 +162,8 @@
     "post-dec22-context-cliff-zh-01",
     "post-dec22-100x-spread-zh-02",
     "post-dec22-agent-trace-zh-03",
-    "post-dec22-local-hybrid-poll-zh-04"
+    "post-dec22-local-hybrid-poll-zh-04",
+    "post-13"
   ],
   "bluesky": [
     "post-02",
@@ -237,6 +239,7 @@
     "post-dec21-mcp-poll-en-04",
     "post-dec19-cache125-en-04",
     "post-dec22-context-cliff-en-01",
-    "post-dec22-100x-spread-en-02"
+    "post-dec22-100x-spread-en-02",
+    "post-dec22-agent-trace-en-03"
   ]
 }
