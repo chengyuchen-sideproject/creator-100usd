@@ -1,5 +1,56 @@
 [
   {
+    "id": "post-dec22-context-cliff-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec22-context-cliff-2x.jpg",
+    "text": "倒數 10 天就要跨進 2027 了\n一堆團隊年底封版放假 但你的 LLM API 帳單沒有要放假的意思 😂\n\n很多人以為長上下文計費跟所得稅一樣 只加收超過的部分\n錯！\n只要你的 Coding Agent 多塞一個 git diff 超過 272K（或 100K）門檻\n是「整包請求」直接翻倍計費\n再加 1/1 部分 Flash 促銷價翻倍 跨年回來帳單真的會哭出來\n\n趁休假前花 5 分鐘掃完專案裡的地雷模型與門檻（碼 LAUNCH50 → $9.50）：\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50\n\n10 days until Jan 1, 2027: promo Flash rates double & crossing 272K/100K context cliffs doubles your entire request. Run the 5m audit before PTO."
+  },
+  {
+    "id": "post-dec22-100x-spread-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec22-100x-price-spread.jpg",
+    "text": "2026 年底同一份 10 萬 Token 的工作量\n價差已經拉到整整 100 倍了 🫠\n\nGemini Flash-Lite / DeepSeek Flash：$0.02\n旗艦推理模型：$2.00\n\n結果看一堆 side project 還在用旗艦模型解析 JSON、分類客服工單\n根本是開法拉利去巷口買豆漿還卡在紅燈\n\n簡單資料清理先丟本機 Ollama＋便宜 Flash 跑 80%\n真的卡關再升級旗艦模型 省下來的錢拿去吃火鍋不香嗎\n\n免費試算 19 款最新模型真實價差（免登入）：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nSame 100K-token workload in late 2026: $0.02 on Flash-Lite vs $2.00 on flagship reasoning. Stop using a Ferrari to parse JSON."
+  },
+  {
+    "id": "post-dec22-agent-trace-zh-03",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec22-agent-trace-200ok.jpg",
+    "text": "做 AI Agent 最靠北的監控畫面：\n\n後台一片綠油油 全都是 HTTP 200 OK\n結果點開 log 才發現 Agent 在裡面自己鬼打牆跑了 14 輪 RAG＋2,000 個 span\n默默燒掉 $4.80 還給用戶回了一個超有禮貌的錯誤答案 😂\n\n但買雲端 Observability SaaS 按 span 收費又貴到爆\n現在獨立開發者都改自架 Langfuse / 本地 OTel JSONL 追蹤＋迴圈熔斷\n\n我打包好的零依賴 OTel 追蹤＋記憶投毒防護套件（碼 LAUNCH50 → $9.50）：\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit/LAUNCH50\n\nHTTP 200 OK means nothing when your agent looped 14 times across 2,000 spans. Self-hosted OTel tracing + loop guards without the $99/mo SaaS tax."
+  },
+  {
+    "id": "post-dec22-local-hybrid-poll-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "年底小調查 大家現在開發測 Agent 都會怎麼省 API 錢\n\nA. 本機先跑 Ollama / LM Studio 測完邏輯 上線才接雲端 API\nB. 全走便宜模型（DeepSeek / Gemini Flash / Groq 免費額度）頂著用\nC. 靠公司報帳所以全部無腦開最強模型 財富自由 😎\nD. 反正先寫再說 月底看到信用卡帳單再來後悔\n\n獨立開發者沒公司報帳的應該幾乎都是 A+B 吧\n\nQuick poll: Do you test agent loops locally with Ollama first, route through $0.02 Flash APIs, or let the credit card bill surprise you on the 1st?"
+  },
+  {
+    "id": "post-dec22-context-cliff-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "10 days until Jan 1, 2027:\n- promo Flash rates double\n- crossing 272K/100K context cliffs doubles your ENTIRE request (not just overflow tokens)\n\nrun a 5m repo & cache audit before holiday PTO ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50"
+  },
+  {
+    "id": "post-dec22-100x-spread-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "the late-2026 LLM price spread for the exact same 100K-token job is now 100x:\n- Flash-Lite / DeepSeek Flash: ~$0.02\n- Flagship reasoning: ~$2.00\n\nstop taking a Ferrari through a drive-thru to parse JSON.\n\ncompare 19 models free:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec22-agent-trace-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "APM says HTTP 200 OK.\nmeanwhile your agent ran 14 RAG retries across 2,000 spans and returned a polite hallucination.\n\nskip the $99/mo tracing SaaS—use local OTel JSONL + loop circuit breakers ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/agent-memory-otel-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec22-ollama-hybrid-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "unpopular indie dev opinion:\n\n80% of your local dev & scraping agent loops should run on $0 local Ollama or $0.02 Flash APIs.\n\nif your micro-SaaS only works on a $15/1M frontier model, you don't have a margin problem—you have a routing problem."
+  },
+  {
     "id": "post-dec21-mcp-vs-skill-zh-01",
     "lang": "zh-TW",
     "type": "timely",
