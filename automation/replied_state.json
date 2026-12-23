@@ -13,7 +13,8 @@
     "at://did:plc:ieh2ogar2da32mnamgw4gvdz/app.bsky.feed.post/3n4wiycjsk22d",
     "at://did:plc:ln3l2zsdthj574nskgfatuwn/app.bsky.feed.post/3n4wc5na6r72n",
     "at://did:plc:ln3l2zsdthj574nskgfatuwn/app.bsky.feed.post/3n4x2u7dkvo2n",
-    "at://did:plc:ndrdnv3bnqg2rz72a7wm2jpo/app.bsky.feed.post/3n4j2upwo7s2x"
+    "at://did:plc:ndrdnv3bnqg2rz72a7wm2jpo/app.bsky.feed.post/3n4j2upwo7s2x",
+    "at://did:plc:gbcttobx46dnhz5rycmf7f3h/app.bsky.feed.post/3n5d7tnddan2v"
   ],
   "threads": [
     "18148103422594743",
@@ -51,6 +52,7 @@
     "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4umdgidci2h:did:plc:nyglzeqiijg7jpqipym34yfm": 1,
     "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4pa6twbmx2x:did:plc:ieh2ogar2da32mnamgw4gvdz": 1,
     "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4i6laypx52y:did:plc:ndrdnv3bnqg2rz72a7wm2jpo": 1,
-    "threads:18117230033231088:ultralab.tw": 1
+    "threads:18117230033231088:ultralab.tw": 1,
+    "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4pnkmeih72j:did:plc:gbcttobx46dnhz5rycmf7f3h": 1
   }
 }
