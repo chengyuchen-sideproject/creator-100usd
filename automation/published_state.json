@@ -163,7 +163,8 @@
     "post-dec22-100x-spread-zh-02",
     "post-dec22-agent-trace-zh-03",
     "post-dec22-local-hybrid-poll-zh-04",
-    "post-13"
+    "post-13",
+    "post-dec23-claudecode-opencode-zh-01"
   ],
   "bluesky": [
     "post-02",
