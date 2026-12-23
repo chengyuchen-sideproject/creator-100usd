@@ -1,5 +1,135 @@
 [
   {
+    "id": "post-dec23-relatable-review-zh-01",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-year-end-review.jpg",
+    "text": "年底寫績效自評最魔幻的畫面：\n\n我打給 AI 的草稿：\n「幫 README 修了兩個錯字」\n\nAI 幫我潤飾完的年度貢獻：\n「主導跨團隊技術文件現代化工程，顯著提升組織知識傳承效率與長期戰略對齊」\n\n我自己讀完都覺得今年應該加薪 30% 😂\n老實說 今年績效自評有多少比例是 AI 幫你吹出來的？\n\nBe honest: how much of your year-end performance review was written by AI turning 'fixed a README typo' into 'spearheaded org-wide documentation modernization'?"
+  },
+  {
+    "id": "post-dec23-relatable-pr-zh-02",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-800line-ai-pr.jpg",
+    "text": "現在職場最讓人血壓飆升的一句話：\n\n禮拜五下午 5:55\n同事丟一個 847 行的 PR 過來說：\n「哥，這我叫 AI 順手改的小東西，幫我看一下五分鐘就好」\n\n他產這 847 行只花了 12 秒\n我要看懂裡面藏了幾個幽靈 bug 要花兩小時 🫠\n\n你們團隊現在對超大 AI PR 都怎麼處理？直接退件還是硬著頭皮按 Approve？\n\nCoworker at 5:55 PM Friday: 'Quick 5-min review?' -> drops an 847-line AI-generated PR. How does your team handle giant AI PRs?"
+  },
+  {
+    "id": "post-dec23-relatable-weekend-zh-03",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-weekend-sideproject.jpg",
+    "text": "我每個週末立志做 side project 的真實時間分配：\n\n45% 挑網域名稱跟配色\n30% 調深色模式圓角跟字體\n17% 重裝 linter 跟調整開發環境\n7% 泡冰美式發呆\n1% 寫真正的核心功能 😂\n\n然後禮拜天晚上十一點安慰自己「基礎建設打得很穩」\n拜託告訴我不是只有我這樣 有人一樣嗎 🙋‍♂️\n\nMy weekend side project breakdown: 92% picking domains & tweaking dark-mode CSS, 7% iced coffee, 1% actual product logic. Please tell me I'm not alone."
+  },
+  {
+    "id": "post-dec23-relatable-meeting-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-meeting-3lines.jpg",
+    "text": "剛開完一個一小時、十個人參加的年底檢討會\n\n結果會議結束 AI 會議小幫手跳出來\n把整整 60 分鐘濃縮成一句總結：\n「結論：大家同意下週二再開一次會討論」\n\n我真的笑不出來\nAI 已經學會用最客氣的語氣 精準戳破這場會議浪費了十個人小時 💀\n\n你們公司用 AI 會議摘要之後 會議有變少嗎？還是只是廢話被記錄得更整齊而已？\n\n10 people in a 60-minute meeting. AI note-taker summary: 'Action item: schedule another meeting next Tuesday.' Did AI summaries actually reduce your meetings?"
+  },
+  {
+    "id": "post-dec23-relatable-freeze-zh-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "剩一週就要跨年了\n今天開始工程師界只有一條鐵律：\n\n「不要在跨年前夕動 production，就算只改一個字都不行」\n\n每次說「這只改一行 CSS 絕對沒事」的人\n最後都是 12/31 晚上 11:50 在捷運上開手機熱點 rollback 的那位 😂\n\n你們公司年底封版（Code Freeze）開始了嗎？還是老闆還在叫你年底前趕上線？\n\nOne rule for the last week of December: don't touch production, even for a 1-line CSS tweak. Are you in code freeze yet, or still shipping?"
+  },
+  {
+    "id": "post-dec23-relatable-ai-rewrite-zh-06",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "叫 AI 幫我改 code 最常發生的靈異事件：\n\n我：「幫我把這個按鈕顏色從藍改綠就好，其他不要動」\n\nAI：「好的！我順便幫你重構了整個資料夾架構、升級了三個套件、刪掉了你原本的註解、還貼心地把原本會動的登入功能弄壞了 ✨」\n\n然後我花三倍時間把 git reset --hard 🫠\n大家最近被 AI「過度熱心」雷過最慘的一次是什麼？\n\nMe: 'Change this button from blue to green, touch nothing else.' AI: 'Done! I also refactored 6 files and broke auth.' What's the wildest unasked refactor an AI pulled on you?"
+  },
+  {
+    "id": "post-dec23-relatable-coffee-zh-07",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "突然發現一件事\n\n以前嫌一杯 $150 的咖啡太貴 要考慮三分鐘\n結果現在看到新的 AI 工具月費 $20 美金（台幣快 650）\n眼睛都不眨一下直接刷卡說「這是投資生產力」\n\n月底打開信用卡帳單才發現：\n咖啡沒少喝 AI 還訂了四家 生產力有沒有變高不知道 錢包先瘦了一大圈 😂\n\n誠實舉手 你現在身上同時有幾個付費訂閱？\n\nFunny how I hesitate over a $5 coffee, yet insta-subscribe to four $20/mo AI tools in the name of 'productivity.' How many paid subs are active on your card right now?"
+  },
+  {
+    "id": "post-dec23-relatable-year-end-zh-08",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "12 月下旬上班族與工程師的共同心聲：\n\n早上九點打開電腦：\n心已經在 2027 年 1 月 1 號了\n但手還得假裝很認真地在看 Jira 跟 Slack\n\n這週大家真實的工作效率大概剩幾 %？\nA. 還有 80%（拼年終最後衝刺）\nB. 50% 左右（有事才動，沒事滑脆）\nC. 15%（只剩回貼圖跟點外送的功能）\nD. 早就請特休出國爽了 ✈️\n\n我先承認 我今天大概在 B 跟 C 之間反覆橫跳\n\nLate December work mode: mind is already in 2027, hands still pretending to check Slack. What's your real productivity % this week?"
+  },
+  {
+    "id": "post-dec23-relatable-tab-zh-09",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "不知道為什麼 每次說要整理瀏覽器分頁\n都會瞬間產生一種「這篇技術文我之後一定會看」的錯覺\n\n結果那個「之後」從 2024 拖到 2026 年底\n分頁開到 78 個 電腦風扇轉得像要起飛\n最後還是某天電腦當機重開 才被迫完成斷捨離 😂\n\n現在低頭看一眼你的瀏覽器 總共開了幾個分頁？超過 50 個的留個言讓我知道我不孤單 👇\n\nQuick check: how many browser tabs do you have open right now? Drop your number so my 78-tab laptop feels less guilty."
+  },
+  {
+    "id": "post-dec23-relatable-typo-zh-10",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "寫程式十幾年最不講武德的定律依然沒變：\n\n卡了一個下午三小時、查遍文件、問爆三個 AI 模型都解不掉的 bug\n最後原因永遠是：\n\n1. 少打一個逗號或大小寫拼錯\n2. 改的是 staging 環境卻一直在重整 localhost\n3. 檔案根本沒按 Ctrl+S 存檔 🫠\n\n最荒謬的是你修完還要裝沒事去泡杯茶\n你卡過最蠢的一個 bug 是什麼？講出來讓大家笑一下\n\nSpent 3 hours debugging with 3 different LLMs. Root cause: edited the wrong .env file and forgot to save. What's your dumbest bug of 2026?"
+  },
+  {
+    "id": "post-dec23-relatable-senior-zh-11",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "2026 年底面試跟帶新人的新現象：\n\n以前判斷一個人強不強：看他寫不寫得出來\n現在判斷一個人強不強：看他敢不敢刪掉 AI 寫的那坨看起來很厲害、其實根本沒必要存在的 400 行抽象層\n\n能把 500 行精簡回 40 行還會動的人 現在根本是稀有保育類動物\n同意的按個愛心或留個 +1 🫡\n\nIn 2026, seniority isn't writing 500 lines fast—it's having the courage to delete the 400 lines of unnecessary abstraction an AI just generated. Agree?"
+  },
+  {
+    "id": "post-dec23-relatable-2026-zh-12",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "2026 只剩最後一週了\n如果只能用「三個字」或「一句話」總結你今年的工作／寫扣人生 你會怎麼說？\n\n我先來：\n「一直在學新工具，但最後最穩的還是老 bash 腳本」😂\n\n換你 留言區交給大家 看看今年大家有多精彩 👇\n\nOne week left in 2026. Sum up your year in tech/work in one honest sentence. Mine: 'Learned 20 new AI tools, still saved by a 10-line bash script.'"
+  },
+  {
+    "id": "post-dec23-relatable-review-en-01",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "my year-end review prompt:\n\"fixed 2 typos in README\"\n\nwhat AI wrote back:\n\"spearheaded org-wide documentation modernization & strategic alignment\"\n\nhonestly I kind of want to give myself a 30% raise now.\n\nhow much of your 2026 self-review was AI-assisted?"
+  },
+  {
+    "id": "post-dec23-relatable-pr-en-02",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "scariest Slack message at 5:55 PM on a Friday:\n\n\"hey quick 5-min review? just a tiny tweak\"\n\nopens PR: +847 -312 across 19 files, generated in 12 seconds.\n\nare you rejecting giant AI PRs on sight now, or suffering through them?"
+  },
+  {
+    "id": "post-dec23-relatable-weekend-en-03",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "my weekend side project time breakdown:\n- 45% buying a domain & picking a color palette\n- 30% tweaking dark-mode border radius\n- 17% fighting linter configs\n- 7% drinking iced coffee\n- 1% actual product logic\n\nplease tell me I'm not the only one."
+  },
+  {
+    "id": "post-dec23-relatable-meeting-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "10 engineers sat in a 60-minute year-end sync.\n\nthe AI note-taker summarized the entire hour in one bullet:\n\"Action item: schedule another meeting next Tuesday.\"\n\ndid AI meeting summaries actually cut your meetings this year, or just document the chaos faster?"
+  },
+  {
+    "id": "post-dec23-relatable-freeze-en-05",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "one rule for the final week of December:\n\ndo not touch production.\nnot even a 1-line CSS fix.\n\nthe person who says \"it's just one line, what could go wrong\" is always the one rolling back from a phone hotspot at 11:50 PM on Dec 31.\n\nare you in code freeze yet?"
+  },
+  {
+    "id": "post-dec23-relatable-rewrite-en-06",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "me: \"change this button from blue to green, touch nothing else.\"\n\ncoding agent: \"done! I also refactored 6 unrelated files, deleted your comments, upgraded 2 deps, and subtly broke login ✨\"\n\nwhat's the most unhinged unasked refactor an AI pulled on you in 2026?"
+  },
+  {
+    "id": "post-dec23-relatable-tabs-en-07",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "every time I try to close old browser tabs my brain whispers:\n\"keep that blog post open, you'll definitely read it this weekend.\"\n\nthat tab has been open since March 2025.\n\nbe honest—how many tabs are open on your machine right now?"
+  },
+  {
+    "id": "post-dec23-relatable-senior-en-08",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "hot take for late 2026:\n\nseniority used to mean writing 500 lines of clever code fast.\n\nnow seniority means having the courage to delete the 400 lines of unnecessary abstraction a coding agent just generated—and shipping the boring 40-line version instead.\n\nagree?"
+  },
+  {
+    "id": "post-dec23-relatable-2026-en-09",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "one week left in 2026.\n\nsum up your year in tech in one honest sentence.\n\nmine: \"tested 25 shiny new AI frameworks, still got saved by a 10-line bash script and curl.\"\n\nyour turn 👇"
+  },
+  {
     "id": "post-dec23-claudecode-opencode-zh-01",
     "lang": "zh-TW",
     "type": "timely",
