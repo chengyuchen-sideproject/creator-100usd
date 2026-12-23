@@ -1,5 +1,81 @@
 [
   {
+    "id": "post-dec23-claudecode-opencode-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-claudecode-vs-opencode.jpg",
+    "text": "2026 年底 HN 戰最兇的一題：\n\nClaude Code Max（$100–$200/月）vs. OpenCode（MIT 開源免費＋BYOK 自由換模型）\n\n其實 OpenRouter 實測數據講超白：\n決定你帳單爆不爆的根本不是工具外殼 是後面掛的模型\n\n日常 CRUD 跟修測試切去 DeepSeek V4 / Qwen MoE / Flash 可以省 80%–90%\n重度推理超過 $300 API 等值 才真的划算續訂 $100–$200 吃到飽\n\n5 分鐘算完你該留月費還是切 OpenCode + BYOK（碼 LAUNCH50 → $9.50）：\nhttps://chengyu5.gumroad.com/l/ai-sub-vs-byok-audit-kit/LAUNCH50\n\nClaude Code Max ($200/mo) vs OpenCode + BYOK: telemetry shows the backend model drives 90% of session cost, not the CLI harness."
+  },
+  {
+    "id": "post-dec23-infinite-build-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-infinite-build-loop.jpg",
+    "text": "年底看到一堆獨立開發者得了新型職業病：\n「無限 Vibe-Coding 倉鼠滾輪症候群」😂\n\n兩小時寫完一個 micro-SaaS 上線 → 0 用戶\n隔天安慰自己「這叫市場驗證」→ 週末又開第 5 個新 repo\n\n寫扣早就幾乎免費了 真正卡關的是 90% 的導流跟信任\n與其賣沒人想續訂的月費包皮 SaaS\n不如把真正省錢或防爆的零依賴腳本打包成買斷小工具＋用 GitHub Actions 每天零成本穩定曝光\n\n免費領我的零成本導流＋FinOps 入門包：\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter\n\nThe late-2026 solo founder trap: vibe-coding 5 apps a month for 0 users. Flip it to 10% building, 90% distribution."
+  },
+  {
+    "id": "post-dec23-seo-prune-zh-03",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-seo-prune-utility.jpg",
+    "text": "剛才忍痛幫自己的站做了一件反直覺的事：\n把一堆內容長太像的 pSEO 比價頁全部加 noindex 並從 sitemap 踢掉 ✂️\n\n2026 年底 Google 早就塞滿 AI 農場寫的 500 頁罐頭文章\n真正還會被工程師存書籤的\n只有免登入、打開 3 秒就能拉滑桿算完 19 款模型真實費用的互動小工具\n\n瘦身完跑超快的雙語 LLM 費用計算機（免費免登入）：\nhttps://tokens.sysadminplaybook.com/zh-tw/\n\nWe just noindexed thin near-identical pSEO pages. In late 2026, 1 fast zero-login interactive calculator beats 500 AI spam pages."
+  },
+  {
+    "id": "post-dec23-cli-vs-ide-zh-04",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-dec23-cli-vs-ide-sidebar.jpg",
+    "text": "突然發現自己開 VS Code 的方式跟兩年前完全不一樣了\n\n2024：圈 30 行 code 貼進側邊欄問 AI\n2026 年底：直接開終端機 CLI Agent 自己讀 repo、跑測試、修錯字、commit\nVS Code 幾乎只剩下「開來 review git diff」的功能 😂\n\n但終端機 Agent 權限超大 沒加護欄超容易狂吃 MCP Schema Token 或偷讀 .env\n我寫好的 MCP 轉 SKILL.md 瘦身＋Inline Policy Proxy 套件（碼 LAUNCH50 → $9.50）：\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50\n\nVS Code is basically a git diff viewer now while terminal agents run the loop. Just make sure you guard them with SKILL.md + an inline proxy."
+  },
+  {
+    "id": "post-dec23-cli-poll-zh-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "好奇問一下大家現在寫扣主力切換到哪一派了\n\nA. 純終端機派（Claude Code / OpenCode / Codex CLI 跑到底）\nB. 還是習慣 IDE 內建派（Cursor / Windsurf / JetBrains）\nC. 混血派：終端機叫 Agent 改扣，IDE 專門拿來看 diff 跟手動微調\nD. 我還是自己一行一行手刻派（致敬 🫡）\n\n我現在大概 80% 是 C 派，真的回不去純貼側邊欄了\n\nQuick poll: Are you full terminal agent (Claude Code / OpenCode), IDE-first, hybrid (CLI writes, IDE diffs), or 100% hand-crafted?"
+  },
+  {
+    "id": "post-dec23-2027-goal-zh-06",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "剩不到十天就要 2027 了\n獨立開發者今年學到最痛也最實用的一課是什麼\n\n我的答案很樸實：\n1. 固定成本壓到 $0/月（GitHub Pages + Actions）心態才不會崩\n2. 少寫沒人要的包皮 SaaS，多做買斷制小工具解決真痛點\n3. 每天穩定露臉分享實測數字，比憋大招三個月有用十倍\n\n大家 2027 的副業或開發目標是什麼？來互相取暖一下 👇\n\nUnder 10 days to 2027. Biggest solo builder lesson this year: $0 fixed infra, one-time micro-utilities, and showing up daily."
+  },
+  {
+    "id": "post-dec23-claudecode-opencode-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "Claude Code Max ($200/mo) vs OpenCode (MIT free + BYOK):\n\nOpenRouter telemetry is clear: the backend model drives 90% of your cost, not the CLI harness.\n\naudit your Subsidy Ratio in 5m ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/ai-sub-vs-byok-audit-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec23-infinite-build-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "new late-2026 solo founder burnout:\nvibe-coding 5 micro-SaaS apps a month → 0 users → calling it \"validation\" → spinning up repo #6.\n\nflip it to 10% building, 90% daily $0 distribution.\n\nfree launch & FinOps starter pack:\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter"
+  },
+  {
+    "id": "post-dec23-seo-prune-en-03",
+    "lang": "en",
+    "type": "timely",
+    "text": "we just noindexed our near-identical pSEO comparison pages and dropped them from sitemap.xml.\n\nGoogle is drowning in 500-page AI spam. 1 fast, zero-login interactive calculator beats 500 fluff posts.\n\ntry our pruned 19-model LLM calc:\nhttps://tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec23-open-weight-en-04",
+    "lang": "en",
+    "type": "timely",
+    "text": "DeepSeek V4 & Qwen MoE killed generic LLM wrappers.\n\nwhen tokens cost pennies, value moves outside the model: SKILL.md hygiene (-87% bloat) + inline MCP proxies.\n\nkit + 4-module course ($9.50 w/ LAUNCH50):\nhttps://chengyu5.gumroad.com/l/mcp-to-skill-proxy-kit/LAUNCH50"
+  },
+  {
+    "id": "post-dec23-ide-diff-en-05",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "wild how dev habits flipped in 2026:\n\n2024: highlight 30 lines in VS Code → paste into sidebar chat.\n2026: terminal agent reads the repo, runs tests, fixes builds & commits—VS Code is basically just a git diff viewer now.\n\nstill on IDE-first or full CLI?"
+  },
+  {
+    "id": "post-dec23-zero-infra-en-06",
+    "lang": "en",
+    "type": "timely",
+    "text": "going into 2027 with a $0/mo solo builder stack:\n- static calculator wedge on GitHub Pages ($0)\n- one-time zero-dep CLI kits on Gumroad ($0 fixed)\n- 3-platform publishing via GitHub Actions ($0)\n\nfree starter pack:\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter"
+  },
+  {
     "id": "post-dec22-context-cliff-zh-01",
     "lang": "zh-TW",
     "type": "timely",
