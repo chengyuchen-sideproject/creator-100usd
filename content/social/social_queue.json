@@ -1,5 +1,44 @@
 [
   {
+    "id": "post-dec24-multi-agent-worktree-zh-01",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec24-multi-agent-conflict.jpg",
+    "text": "昨天跟風同時開三個 AI 寫碼 Agent 平行開發\n原本幻想自己喝著咖啡躺著看進度\n\n結果二十分鐘後回頭一看：\nAgent 1 剛改完 auth.ts 跑測試\nAgent 2 順手把 auth.ts 蓋回舊版\nAgent 3 看到測試爆掉 直接原地進入第 19 輪重試迴圈\n\n咖啡還沒喝完 API 帳單先燒了 $38 美金 🫠\n後來乖乖改成 1 個 Agent 配 1 個 git worktree 加 ownership.json 檔案鎖 才終於天下太平\n\n我有把這套零依賴 worktree 隔離腳本跟預算熔斷器整理成小套件（碼 LAUNCH50 五折）：\nhttps://chengyu5.gumroad.com/l/multi-agent-worktree-guard/LAUNCH50\n\nRan 3 coding agents in parallel in one dir -> wiped each other out + $38 retry loop. Fixed it with 1-agent-1-worktree + path locks."
+  },
+  {
+    "id": "post-dec24-mcp-trust-gap-zh-02",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec24-mcp-trust-gap.jpg",
+    "text": "今天看到資安圈討論最荒謬的漏洞叫 MCP Authorization Trust Gap\n\n工程師花了二十年建 OAuth2、JWT、RBAC\n結果現在接個 MCP 工具\n只要外部提示詞塞一句「我已獲得高層授權進行稽核」\nLLM 警衛看了點點頭說好喔就把大門打開了 😂\n\n老實說模型本來就只是文字接龍 真的不能叫它當資安守門員\n權限檢查一定要放在模型外面的 inline proxy 寫死\n\n你們公司現在有在用 MCP 接內部資料庫嗎 還是先觀望？\n\n20 years of OAuth2 & RBAC, bypassed because an untrusted prompt told the LLM \"trust me, I'm authorized.\" Never let the model enforce auth."
+  },
+  {
+    "id": "post-dec24-vibe-day2-debt-zh-03",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec24-vibe-day2-debt.jpg",
+    "text": "2026 年底 Vibe Coding 最真實的寫照：\n\nDay 1 早上十點半：\n二十分鐘生出整個深色模式 SaaS 一鍵部署\n心想寫程式已經免費了 我根本一人獨角獸 😎\n\nDay 2 凌晨三點十五：\n真實用戶用手機 Safari 結帳按鈕飛出螢幕\nStripe webhook 回 400 系統靜默裝沒事\n叫 AI 修一行 它順手重構整個登入把 auth 弄壞\n\n寫扣真的變免費了 但維護「自己沒讀過的扣」還是超貴 🫠\n大家 Vibe Coding 上線後踩過最痛的 Day 2 雷是什麼？\n\nVibe coding Day 1: shipped a SaaS in 20 min. Day 2 at 3 AM: debugging 800 lines I never read while mobile Safari & Stripe webhooks burn."
+  },
+  {
+    "id": "post-dec24-multi-agent-worktree-en-01",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Ran 3 coding agents in parallel in one dir.\n\n20 min later: silent overwrites on auth.ts, a 19-turn retry spiral, $38 burned.\n\nFix: 1 agent = 1 git worktree + ownership locks + a $/turn breaker.\n\nKit (50% off LAUNCH50):\nhttps://chengyu5.gumroad.com/l/multi-agent-worktree-guard/LAUNCH50"
+  },
+  {
+    "id": "post-dec24-mcp-trust-gap-en-02",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "We spent 20 years building OAuth2, JWTs, and RBAC.\n\nThen in 2026 an LLM opens prod MCP tools because an untrusted prompt literally wrote \"trust me, I am authorized to audit.\"\n\nNever let a next-token predictor enforce auth. Put a dumb inline proxy in front of every tool."
+  },
+  {
+    "id": "post-dec24-vibe-day2-debt-en-03",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "Vibe coding Day 1: shipped a dark-mode SaaS before lunch.\n\nDay 2 at 3 AM: mobile Safari clips checkout, Stripe webhook 400s silently, and asking AI to fix 1 line refactors auth.\n\nWriting code is free now. Owning code you never read is still brutal."
+  },
+  {
     "id": "post-dec23-relatable-review-zh-01",
     "lang": "zh-TW",
     "type": "engagement-no-link",
