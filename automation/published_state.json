@@ -73,7 +73,8 @@
     "72-en-claude-code-vs-opencode-byok-terminal-agent-math-dec-2026.md",
     "73-en-solo-founder-infinite-build-loop-burnout-10-90-rule-dec-2026.md",
     "74-en-why-we-noindexed-thin-pseo-pages-interactive-tools-win-2026.md",
-    "75-en-open-weight-moe-killed-ai-wrappers-deterministic-tools-survived.md"
+    "75-en-open-weight-moe-killed-ai-wrappers-deterministic-tools-survived.md",
+    "76-en-ide-sidebar-became-a-diff-viewer-terminal-coding-agents-2026.md"
   ],
   "x": [],
   "threads": [
@@ -176,7 +177,8 @@
     "post-dec23-relatable-weekend-zh-03",
     "post-dec23-relatable-meeting-zh-04",
     "post-dec23-relatable-freeze-zh-05",
-    "post-dec23-relatable-ai-rewrite-zh-06"
+    "post-dec23-relatable-ai-rewrite-zh-06",
+    "post-dec23-relatable-coffee-zh-07"
   ],
   "bluesky": [
     "post-02",
@@ -257,6 +259,7 @@
     "post-dec23-claudecode-opencode-en-01",
     "post-dec23-relatable-review-en-01",
     "post-dec23-relatable-pr-en-02",
-    "post-dec23-relatable-weekend-en-03"
+    "post-dec23-relatable-weekend-en-03",
+    "post-dec23-relatable-meeting-en-04"
   ]
 }
