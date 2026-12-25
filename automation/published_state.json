@@ -193,7 +193,8 @@
     "post-dec23-relatable-2026-zh-12",
     "post-dec23-cli-vs-ide-zh-04",
     "post-dec23-cli-poll-zh-05",
-    "post-dec23-2027-goal-zh-06"
+    "post-dec23-2027-goal-zh-06",
+    "post-15"
   ],
   "bluesky": [
     "post-02",
@@ -280,6 +281,7 @@
     "post-dec24-multi-agent-worktree-en-01",
     "post-dec24-mcp-trust-gap-en-02",
     "post-dec24-vibe-day2-debt-en-03",
-    "post-dec23-relatable-rewrite-en-06"
+    "post-dec23-relatable-rewrite-en-06",
+    "post-dec23-relatable-tabs-en-07"
   ]
 }
