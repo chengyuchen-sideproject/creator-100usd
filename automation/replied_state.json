@@ -16,7 +16,8 @@
     "at://did:plc:ndrdnv3bnqg2rz72a7wm2jpo/app.bsky.feed.post/3n4j2upwo7s2x",
     "at://did:plc:gbcttobx46dnhz5rycmf7f3h/app.bsky.feed.post/3n5d7tnddan2v",
     "at://did:plc:3evpr5ixtx2fnlviiowocfrk/app.bsky.feed.post/3n5g75eisfs2i",
-    "at://did:plc:rgmmpro57i2woin4ggsrboky/app.bsky.feed.post/3n5h2ejljpu2d"
+    "at://did:plc:rgmmpro57i2woin4ggsrboky/app.bsky.feed.post/3n5h2ejljpu2d",
+    "at://did:plc:rgmmpro57i2woin4ggsrboky/app.bsky.feed.post/3n5hiuqgtsq2w"
   ],
   "threads": [
     "18148103422594743",
@@ -28,7 +29,9 @@
     "18123424139081680",
     "17888912268525358",
     "17884743837554687",
-    "18000540911842308"
+    "18000540911842308",
+    "17925747036244172",
+    "18132453013881601"
   ],
   "devto": [
     "3og99",
@@ -60,7 +63,9 @@
     "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4pnkmeih72j:did:plc:gbcttobx46dnhz5rycmf7f3h": 1,
     "threads:18394251418226736:admin.jie": 1,
     "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n4pnkmeih72j:did:plc:3evpr5ixtx2fnlviiowocfrk": 1,
-    "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n5gsxncgfy27:did:plc:rgmmpro57i2woin4ggsrboky": 1,
-    "threads:18207213193385052:businessmiller": 1
+    "bluesky:at://did:plc:5rjwim7cuxc7iwvhiwnd5fuv/app.bsky.feed.post/3n5gsxncgfy27:did:plc:rgmmpro57i2woin4ggsrboky": 2,
+    "threads:18207213193385052:businessmiller": 1,
+    "threads:18207213193385052:neo.ai.lab": 1,
+    "threads:18242291707322859:lucasfutures": 1
   }
 }
