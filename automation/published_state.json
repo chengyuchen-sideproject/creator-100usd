@@ -207,7 +207,8 @@
     "post-dec24-vibe-day2-debt-en-03",
     "post-dec23-relatable-review-en-01",
     "post-dec23-relatable-pr-en-02",
-    "post-dec23-relatable-weekend-en-03"
+    "post-dec23-relatable-weekend-en-03",
+    "post-dec23-relatable-meeting-en-04"
   ],
   "bluesky": [
     "post-02",
@@ -301,6 +302,7 @@
     "post-dec23-infinite-build-en-02",
     "post-dec23-seo-prune-en-03",
     "post-dec23-open-weight-en-04",
-    "post-dec23-ide-diff-en-05"
+    "post-dec23-ide-diff-en-05",
+    "post-dec23-zero-infra-en-06"
   ]
 }
