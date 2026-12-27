@@ -1,5 +1,139 @@
 [
   {
+    "id": "post-dec27-vibe-sec-footgun-zh-01",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "image_url": "{{SITE_URL}}memes/meme-vibe-sec-footgun.jpg",
+    "text": "這禮拜 HN 跟 Reddit 都在討論一個超痛的現象\n\n用 AI coding 寫完一個 MVP 測試全綠\n開開心心部署上線去吃晚餐\n結果隔天打開 diff 差點心臟停掉：\n\nCORS 直接開 * 配 credentials true\nJWT secret 寫了個 fallback 字串\nStripe webhook 簽名驗證為了過測試被 AI 註解掉\n\nAI 的目標是讓測試變綠 不是幫你扛資安鍋 🫠\n我把這套部署前自動煞車 CLI（抓 10 種 AI 資安地雷＋幻覺套件＋GitHub Actions 門禁）包成小套件了（碼 LAUNCH50 五折 $9.50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\nYour vibe-coded app passed every test—and still shipped CORS *, hardcoded JWT fallbacks, and unverified webhooks. Automate a pre-deploy security brake before prod."
+  },
+  {
+    "id": "post-dec27-token-10x-trap-zh-02",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "image_url": "{{SITE_URL}}memes/meme-token-10x-trap.jpg",
+    "text": "2026 年底開發者界最大的魔幻現實：\n\nLLM 每百萬 token 單價暴跌 80%\n結果大家月底收到的 API 帳單反而暴漲 10 倍 😂\n\n以前問一次是一次請求\n現在 coding agent 自己跑 12 輪工具呼叫＋重試測試\n系統提示詞不小心塞了個 timestamp 把 prompt cache 打爆\n一個週末隨便就燒掉上百美金\n\n付費前可以先丟進我做的免費計算機算一下真實開銷（免登入 19 個模型）：\nhttps://tokens.sysadminplaybook.com/\n\nToken prices dropped 80% in 2026 while autonomous agent retry loops made bills jump 10x. Run your real numbers before your next weekend build."
+  },
+  {
+    "id": "post-dec27-velocity-trap-zh-03",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "最近跟幾個資深工程師聊天發現大家都在累同一件事\n\n主管看 demo 覺得有 AI 寫碼應該產出變三倍\n結果工程師一個下午生出兩千行 PR\n接下來兩天全部拿去修「沒人記得是怎麼寫出來的微妙 bug」\n\n寫程式原本最好玩的是解謎\n現在變成同時顧三個終端機當 AI diff 清潔工 🫠\n\n大家現在團隊有強制限制 AI PR 最多幾行嗎 還是硬著頭皮 review？\n\nThe AI velocity trap: generating 2,000-line PRs in an afternoon, then spending 2 days debugging logic nobody remembers writing."
+  },
+  {
+    "id": "post-dec27-slopsquat-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "提醒一下有用 AI 寫碼的朋友\n最近 npm 跟 PyPI 上的 slopsquatting 越來越誇張\n\n模型半夜幻覺出一個聽起來很合理的套件名\n攻擊者早就搶先註冊好並在 postinstall 塞 curl 腳本\n你一按 Accept 幫它跑 npm install 直接中招\n\n現在合併任何 AI 改過 package.json 的 PR 前\n我都會先跑一次腳本檢查版本有沒有鎖死跟套件名有沒有拼錯字\n\n你們有遇過 AI 幫你裝不存在的套件嗎？\n\nSlopsquatting is real: AI hallucinates a plausible package name, attackers register it with a malicious postinstall script. Audit every dependency diff."
+  },
+  {
+    "id": "post-dec27-flat-vs-byok-zh-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "年底幫自己做訂閱大掃除\n\n發現今年最容易被坑的是同時疊加 $20 IDE 訂閱＋$100/$200 重度方案＋一堆忘了關的 BYOK API\n\n後來抓出一個很簡單的規則：\n日常狂開 agent 寫碼 → 固定月費封頂比較不心痛\n背景自動化腳本 → BYOK 配便宜模型＋Prompt Caching 省 90%\n\n你目前主力是固定月費方案還是純 BYOK 派？\n\nYear-end AI stack cleanup: fixed-fee plans win for heavy daily agent loops; BYOK + caching + routing wins for background automation."
+  },
+  {
+    "id": "post-dec27-cache-hit-zh-06",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "省 API 費最容易被忽略的一個小細節\n\n很多人以為開了 prompt caching 就自動省 90%\n結果系統提示詞第一行放了 Current time: 2026-12-27 22:35\n\n每一秒前綴都變動\n快取命中率直接歸零 每次都付全額輸入費 😂\n\n把動態時間戳記移到最後一條 user message 裡面\n帳單立刻少掉一大截\n\nOne dynamic timestamp at the top of your system prompt silently drops prompt cache hit rate to 0%. Move it to the last user turn."
+  },
+  {
+    "id": "post-dec27-sunday-deploy-zh-07",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "獨立開發者每週日晚上十點的經典內心戲：\n\n「這個小改動才三行 應該不用跑完整檢查 直接推 main 吧」\n\n（五分鐘後）\n\n「為什麼首頁變成一片白 剛剛只是改了一個按鈕顏色啊 😭」\n\n所以我現在連一人小專案都乖乖掛 GitHub Actions 門禁\n自動化不會在半夜十一點偷懶\n\nSunday 10 PM solo dev delusion: it is just a 3-line CSS tweak, push straight to main. 5 minutes later: blank white screen."
+  },
+  {
+    "id": "post-dec27-routing-math-zh-08",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "如果你還在用最貴的旗艦模型寫單元測試、改拼字跟產 JSON\n真的可以把 80% 的錢省下來喝咖啡 ☕\n\n架構設計跟解詭異 bug 給旗艦模型\n重複性修改跟格式化全部路由給 Flash / DeepSeek / 開源權重模型\n體感速度變快 帳單直接少 70% 以上\n\n順手分享我整理好的免費 LLM 模型單價與快取試算表：\nhttps://tokens.sysadminplaybook.com/\n\nStop paying frontier model prices for boilerplate and unit tests. Split architecture vs. mechanical edits and cut API spend by 70%+."
+  },
+  {
+    "id": "post-dec27-distribution-zh-09",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "做了一整年副業最大的心得：\n\n寫出產品現在只要一個週末\n但讓第一個陌生人願意點進來付 $12 還是硬仗\n\n很多人卡在一直加第 15 個功能\n卻連續三週沒發任何一篇文講這東西幫人省了什麼痛\n\n2027 給自己的規矩：寫扣 50% 曝光跟互動 50%\n大家目前行銷跟開發的時間比例大概幾比幾？\n\nShipping an MVP takes a weekend now. Getting the first stranger to pay $12 is still the real boss fight. 50% build, 50% distribute."
+  },
+  {
+    "id": "post-dec27-zero-dep-zh-10",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "今年做小工具越來越偏愛「零外部依賴」架構\n\nPython 標準庫直接跑 CLI\n靜態 HTML/CSS/JS 直接丟 GitHub Pages\n不用管 400 個 npm 套件每週跳 CVE 漏洞警告\n也不怕某個 SaaS 突然漲價把利潤吃光\n\n無聊的技術棧才能讓你睡得安穩 😴\n\nZero-dependency Python CLIs + static GitHub Pages = zero weekly CVE panic and $0/mo fixed overhead. Boring stacks let you sleep."
+  },
+  {
+    "id": "post-dec27-year-end-audit-zh-11",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "年底只剩四天 趁跨年前幫自己的專案做個三分鐘體檢：\n\n1. repo 裡有沒有硬編碼 API key 或 fallback secret\n2. package.json 有沒有寫死的 latest 或奇怪套件\n3. 明年一月漲價跟停服的模型清單換掉了沒\n\n想要一鍵自動跑完前兩項的零依賴腳本＋3 堂迷你課（限時 5 折碼 LAUNCH50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\n4 days left in 2026: quick 3-min repo check for hardcoded secrets, unpinned deps, and Jan 2027 model sunsets before the new year."
+  },
+  {
+    "id": "post-dec27-solo-income-zh-12",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "認真問一下在脆上的工程師跟創作者\n\n2027 年你們最想靠副業達成的第一個小目標是什麼？\n\nA. 每月多 $100 美金把 AI 訂閱費賺回來\nB. 做出第一個有人付費的數位商品或微 SaaS\nC. 累積 1000 個精準追蹤者\nD. 先把硬碟裡 12 個做一半的資料夾上線一個 😂\n\n留言選一個 明年年底回來對答案！\n\n2027 solo builder goal check: A) cover AI bills ($100/mo), B) first paid micro-product, C) 1k targeted followers, D) actually ship 1 of 12 unfinished repos."
+  },
+  {
+    "id": "post-dec27-vibe-sec-en-01",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Vibe coding in late 2026:\n\nEvery test is green. Shipped in 2 hours.\n\nThen you read the diff: CORS *, hardcoded JWT fallback, unverified Stripe webhook.\n\nBuilt a zero-dep pre-deploy security CLI + CI gate (50% off LAUNCH50):\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50"
+  },
+  {
+    "id": "post-dec27-token-10x-en-02",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Funny 2026 math:\n\nHeadline LLM token prices dropped 80%.\nCoding agent bills jumped 10x.\n\n12 retry turns x 40k context x broken prompt cache = surprise $180 weekend bill.\n\nCompare 19 models + caching math free (no login):\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec27-velocity-trap-en-03",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "The AI velocity trap is real.\n\nGenerate a 2,000-line PR in 20 minutes.\nSpend the next 2 days debugging subtle regressions in code nobody remembers writing.\n\nProgramming went from solving puzzles to being a full-time diff janitor.\n\nAnyone else capping AI PR sizes now?"
+  },
+  {
+    "id": "post-dec27-slopsquat-en-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "Friendly reminder before you hit Accept All on an AI diff:\n\nCheck package.json and requirements.txt.\n\nSlopsquatting is everywhere now—models hallucinate a plausible package name, attackers register it with a nasty postinstall script.\n\nPin versions and audit every new dep."
+  },
+  {
+    "id": "post-dec27-cache-timestamp-en-05",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "Easiest way to accidentally 5x your coding agent API bill:\n\nPut `Current time: ...` at the top of your system prompt.\n\nPrefix changes every second -> prompt cache hit rate drops to 0%.\n\nMove dynamic timestamps to the last user message and watch input spend plummet."
+  },
+  {
+    "id": "post-dec27-model-routing-en-06",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Stop sending typo fixes, JSON formatting, and boilerplate tests to frontier models.\n\nFrontier for architecture + gnarly bugs.\nFlash / DeepSeek / open-weight MoE for mechanical edits.\n\nCuts API spend 70%+.\n\nFree 19-model pricing calculator:\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec27-sub-vs-byok-en-07",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "My late-2026 rule for AI coding spend:\n\n• Heavy daily agent loops -> flat-rate plan so one bad retry loop does not wreck the credit card.\n• Background automation scripts -> BYOK + prompt caching + cheap model routing.\n\nAre you team flat-rate or team pure BYOK right now?"
+  },
+  {
+    "id": "post-dec27-predeploy-gate-en-08",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Tired devs merging 600-line AI diffs at midnight will always miss one open /api/admin route or leaked key.\n\nI packaged 2 zero-dep Python scanners + a $0 GitHub Actions pre-deploy gate + 3-lesson course (50% off LAUNCH50):\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50"
+  },
+  {
+    "id": "post-dec27-boring-stack-en-09",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "The older I get as a solo builder, the more I love zero-dependency Python CLIs and static GitHub Pages.\n\nNo 400-package node_modules CVE alerts on Sunday night.\nNo $80/mo SaaS bills eating margin.\n\nBoring stacks let you focus on shipping and distribution."
+  },
+  {
+    "id": "post-dec27-2027-goal-en-10",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "4 days left in 2026.\n\nWhat is your #1 solo builder goal for Q1 2027?\n\nA) Make $100/mo to cover AI subscriptions\nB) Ship your first paid micro-product\nC) Build a consistent daily distribution loop\nD) Actually finish 1 of the 12 half-built repos on disk"
+  },
+  {
     "id": "post-dec24-multi-agent-worktree-zh-01",
     "lang": "zh-TW",
     "type": "value-with-link",
