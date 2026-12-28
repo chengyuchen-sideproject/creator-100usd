@@ -4,7 +4,7 @@
     "lang": "zh-TW",
     "type": "value-with-link",
     "image_url": "{{SITE_URL}}memes/meme-vibe-sec-footgun.jpg",
-    "text": "這禮拜 HN 跟 Reddit 都在討論一個超痛的現象\n\n用 AI coding 寫完一個 MVP 測試全綠\n開開心心部署上線去吃晚餐\n結果隔天打開 diff 差點心臟停掉：\n\nCORS 直接開 * 配 credentials true\nJWT secret 寫了個 fallback 字串\nStripe webhook 簽名驗證為了過測試被 AI 註解掉\n\nAI 的目標是讓測試變綠 不是幫你扛資安鍋 🫠\n我把這套部署前自動煞車 CLI（抓 10 種 AI 資安地雷＋幻覺套件＋GitHub Actions 門禁）包成小套件了（碼 LAUNCH50 五折 $9.50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\nYour vibe-coded app passed every test—and still shipped CORS *, hardcoded JWT fallbacks, and unverified webhooks. Automate a pre-deploy security brake before prod."
+    "text": "這禮拜 HN 跟 Reddit 都在討論一個超痛的現象\n\n用 AI 寫完 MVP 測試全綠 上線吃晚餐\n隔天看 diff 差點心臟停掉：\nCORS 開 * 配 credentials true\nJWT secret 塞了 fallback 字串\nStripe webhook 驗證被註解掉\n\nAI 只負責讓測試變綠 不幫你扛資安鍋 🫠\n我把部署前資安煞車 CLI＋CI 門禁包成小套件（碼 LAUNCH50 五折 .50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\nVibe-coded app passed every test, still shipped CORS * & unverified webhooks."
   },
   {
     "id": "post-dec27-token-10x-trap-zh-02",
