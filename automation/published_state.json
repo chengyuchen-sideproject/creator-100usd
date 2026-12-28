@@ -82,7 +82,8 @@
     "81-en-vibe-coded-app-passed-tests-shipped-5-security-footguns.md",
     "82-en-llm-prices-dropped-80-pct-why-coding-agent-bill-10x.md",
     "83-en-ai-velocity-trap-senior-dev-burnout-reset.md",
-    "84-en-metered-billing-trap-recursive-context-drain-2026.md"
+    "84-en-metered-billing-trap-recursive-context-drain-2026.md",
+    "85-en-zero-dollar-local-coding-stack-backlash-ollama-hybrid.md"
   ],
   "x": [],
   "threads": [
@@ -215,7 +216,8 @@
     "post-dec23-relatable-meeting-en-04",
     "post-dec27-vibe-sec-footgun-zh-01",
     "post-dec27-token-10x-trap-zh-02",
-    "post-dec27-velocity-trap-zh-03"
+    "post-dec27-velocity-trap-zh-03",
+    "post-dec27-slopsquat-zh-04"
   ],
   "bluesky": [
     "post-02",
@@ -314,6 +316,7 @@
     "post-dec27-vibe-sec-en-01",
     "post-dec27-token-10x-en-02",
     "post-dec27-velocity-trap-en-03",
-    "post-dec27-slopsquat-en-04"
+    "post-dec27-slopsquat-en-04",
+    "post-dec27-cache-timestamp-en-05"
   ]
 }
