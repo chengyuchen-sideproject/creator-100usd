@@ -81,7 +81,8 @@
     "80-en-vibe-coding-day-two-debt-shepherd-engineering-dec-2026.md",
     "81-en-vibe-coded-app-passed-tests-shipped-5-security-footguns.md",
     "82-en-llm-prices-dropped-80-pct-why-coding-agent-bill-10x.md",
-    "83-en-ai-velocity-trap-senior-dev-burnout-reset.md"
+    "83-en-ai-velocity-trap-senior-dev-burnout-reset.md",
+    "84-en-metered-billing-trap-recursive-context-drain-2026.md"
   ],
   "x": [],
   "threads": [
@@ -212,7 +213,8 @@
     "post-dec23-relatable-pr-en-02",
     "post-dec23-relatable-weekend-en-03",
     "post-dec23-relatable-meeting-en-04",
-    "post-dec27-vibe-sec-footgun-zh-01"
+    "post-dec27-vibe-sec-footgun-zh-01",
+    "post-dec27-token-10x-trap-zh-02"
   ],
   "bluesky": [
     "post-02",
@@ -310,6 +312,7 @@
     "post-dec23-zero-infra-en-06",
     "post-dec27-vibe-sec-en-01",
     "post-dec27-token-10x-en-02",
-    "post-dec27-velocity-trap-en-03"
+    "post-dec27-velocity-trap-en-03",
+    "post-dec27-slopsquat-en-04"
   ]
 }
