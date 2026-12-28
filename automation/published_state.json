@@ -80,7 +80,8 @@
     "79-en-mcp-authorization-trust-gap-matg-dec-2026.md",
     "80-en-vibe-coding-day-two-debt-shepherd-engineering-dec-2026.md",
     "81-en-vibe-coded-app-passed-tests-shipped-5-security-footguns.md",
-    "82-en-llm-prices-dropped-80-pct-why-coding-agent-bill-10x.md"
+    "82-en-llm-prices-dropped-80-pct-why-coding-agent-bill-10x.md",
+    "83-en-ai-velocity-trap-senior-dev-burnout-reset.md"
   ],
   "x": [],
   "threads": [
@@ -307,6 +308,7 @@
     "post-dec23-ide-diff-en-05",
     "post-dec23-zero-infra-en-06",
     "post-dec27-vibe-sec-en-01",
-    "post-dec27-token-10x-en-02"
+    "post-dec27-token-10x-en-02",
+    "post-dec27-velocity-trap-en-03"
   ]
 }
