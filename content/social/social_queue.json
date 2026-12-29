@@ -1,5 +1,91 @@
 [
   {
+    "id": "post-dec29-2027-countdown-zh-01",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "image_url": "{{SITE_URL}}memes/meme-2027-countdown-deploy.jpg",
+    "text": "跨年倒數剩兩天了 🎆\n\n別人 12/31 晚上 23:59：\n3... 2... 1... 2027 新年快樂！看煙火乾杯 🥂\n\n獨立開發者 12/31 晚上 23:59：\n檢查 1/1 LLM 漲價清單、掃 repo 有沒有硬編碼 key、拜託 cron job 跨年不要報錯 😂\n\n跨年前 3 分鐘免費試算 2027 API 預算：\nhttps://tokens.sysadminplaybook.com/\n\nEveryone at 23:59: fireworks. Solo devs: checking Jan 1 LLM price hikes & prod alerts. Happy early 2027!"
+  },
+  {
+    "id": "post-dec29-2027-resolutions-zh-02",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-2027-new-year-resolutions.jpg",
+    "text": "2027 工程師新年新希望 vs 現實：\n\n1 月 1 日發誓：\n今年絕對不再亂訂閱 AI 工具\n先把硬碟裡做一半的專案做完\n絕不再開新坑 ✊\n\n1 月 2 日晚上 11:42：\ngit init brilliant-new-saas-idea-v14\n\n老實說 今年誰也中過這招 🙋‍♂️\n祝大家 2027 新坑少開一點 上線多一點！\n\nJan 1 resolution: finish old repos, no new side projects. Jan 2 at 11:42 PM: git init new-saas-v14."
+  },
+  {
+    "id": "post-dec29-2027-checklist-zh-03",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "跨年前最後 48 小時 幫自己做個 15 分鐘年度收尾：\n\n1. 退掉今年幾乎沒開的重複 AI 訂閱\n2. 確認 2027/1/1 模型調價與停服清單\n3. 掃一次今年 Vibe Coding 上線的專案有沒有漏關 CORS 或外洩金鑰\n\n清完這三件事就可以安心關電腦去跨年了 🥳\n部署前資安自動掃描套件（碼 LAUNCH50 五折 $9.50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\n15-min pre-2027 solo dev cleanup: trim AI subs, check Jan 1 pricing, audit vibe-coded repos."
+  },
+  {
+    "id": "post-dec29-2027-100usd-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "迎接 2027 不立什麼「今年賺一千萬」那種會讓我二月就放棄的 flag\n\n2027 給自己最務實的小目標：\n先讓副業穩定每月多賺 $100 美金\n把自己的 AI 訂閱費跟每天那杯美式咖啡全部賺回來 ☕\n\n打破網路賺到第一塊美金的心魔 比什麼都重要\n你 2027 最想先達成哪一個務實小目標？\n\nSkipping fantasy 2027 goals. First milestone: a steady $100/mo side project that pays for my AI tools and coffee."
+  },
+  {
+    "id": "post-dec29-2027-bye2026-zh-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "回頭看 2026 這一年寫程式真的變化超大\n\n年初還在跟自動補全按 Tab 按到手痠\n年底已經變成在終端機帶 Agent 跑測試、自己專心看 diff 跟做架構決策\n\n雖然踩了一堆帳單坑跟半夜修 bug 的雷\n但也真的用一人之力做出以前整個小團隊才做得到的東西\n\n如果用一個詞總結你的 2026 開發者年度關鍵字 你會選什麼？\n\nWhat a wild year in dev. From Tab autocomplete in Jan to terminal coding agents in Dec. What is your 1-word summary of 2026?"
+  },
+  {
+    "id": "post-dec29-2027-boring-stack-zh-06",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "送給 2027 想開始做副業的工程師一句真心話：\n\n不要還沒賺到 $1 塊錢 就先每個月付 $60 美金租資料庫跟一堆 SaaS\n\n靜態 GitHub Pages + GitHub Actions + Gumroad\n固定成本 $0 元 你才能無壓力一直留在場上迭代\n\n2027 一起當個「無聊但能賺錢」的精實開發者 💪\n\n2027 solo builder rule: keep fixed infra at $0/mo (GitHub Pages + Actions + Gumroad) until revenue proves demand."
+  },
+  {
+    "id": "post-dec29-2027-5050-zh-07",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "2026 學到最貴的一課：\n默默寫扣寫到完美 不會自動有人來買單 🫠\n\n2027 決定把時間切一半：\n50% 寫真正解決痛點的小工具\n50% 老實分享踩坑筆記跟大家聊天互動\n\n先預祝脆上所有還在敲鍵盤的開發者跟創作者\n2027 專案都綠燈、帳單都不爆、副業都開單 🎉\n\nBiggest 2026 lesson: silent coding does not sell. 2027 rule: 50% build, 50% honest distribution. Happy New Year builders!"
+  },
+  {
+    "id": "post-dec29-2027-free-gift-zh-08",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "迎接 2027 送給獨立開發者兩份免費新年小禮物 🎁\n\n1. 19 個主流 LLM API 價格＋Prompt Caching 免費試算工具（免登入）：\nhttps://tokens.sysadminplaybook.com/\n\n2. $0 免費版 AI Agent FinOps 入門工具包：\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter\n\n祝大家 2027 帳單省一半 產出翻兩倍 新年快樂！🥂\n\nTwo free New Year gifts for 2027 builders: 19-model LLM cost calculator + $0 FinOps starter kit. Happy 2027!"
+  },
+  {
+    "id": "post-dec29-2027-countdown-en-01",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "48 hours until 2027.\n\nEveryone else on Dec 31: fireworks and champagne.\nSolo devs: checking Jan 1 LLM pricing cliffs, cancelling duplicate AI subs, and praying cron jobs survive midnight.\n\nQuick 19-model cost check (free, no login):\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec29-2027-resolutions-en-02",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "Solo dev New Year resolutions:\n\nJan 1, 2027: \"No more stacked AI subscriptions. Finish existing repos. Zero new side projects.\"\n\nJan 2, 2027 (11:42 PM): `git init brilliant-new-saas-v14`\n\nBe honest—how many unfinished repos are sitting in your dev folder right now?"
+  },
+  {
+    "id": "post-dec29-2027-100usd-en-03",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "Skipping the \"hit $50k MRR by March\" New Year resolutions for 2027.\n\nGrounded 2027 goal:\n• Keep fixed infra at $0/mo\n• Ship tiny tools from real problems I hit this week\n• Earn a steady $100+/mo so my AI stack pays for itself\n\nWhat is your realistic Q1 2027 target?"
+  },
+  {
+    "id": "post-dec29-2027-checklist-en-04",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Before closing your laptop for New Year's Eve, take 5 minutes to audit anything you vibe-coded in 2026 for CORS *, leaked keys, and unpinned deps.\n\nZero-dep pre-deploy security CLI + CI gate (50% off LAUNCH50):\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50"
+  },
+  {
+    "id": "post-dec29-2027-boring-tools-en-05",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "2026 was the year of flashy weekend AI wrappers.\n\nHeading into 2027, boring deterministic tools are winning again: zero-dependency CLIs, clean CI guardrails, and $0 static sites you actually own.\n\nWishing every builder here green builds and 90% prompt cache hits in 2027!"
+  },
+  {
+    "id": "post-dec29-2027-gift-en-06",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Happy early 2027, builders!\n\nIf you are resetting your AI coding stack for the new year, here are two free resources I keep updated:\n• 19-model LLM cost calculator: https://tokens.sysadminplaybook.com/\n• $0 FinOps Starter Pack: https://chengyu5.gumroad.com/l/llm-agent-finops-free-starter"
+  },
+  {
     "id": "post-dec27-vibe-sec-footgun-zh-01",
     "lang": "zh-TW",
     "type": "value-with-link",
