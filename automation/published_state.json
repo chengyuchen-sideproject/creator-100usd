@@ -85,7 +85,8 @@
     "84-en-metered-billing-trap-recursive-context-drain-2026.md",
     "85-en-zero-dollar-local-coding-stack-backlash-ollama-hybrid.md",
     "86-en-slopsquatting-ai-coding-supply-chain-ci-guard.md",
-    "87-en-terminal-agents-vs-ide-autocomplete-diff-viewer-workflow.md"
+    "87-en-terminal-agents-vs-ide-autocomplete-diff-viewer-workflow.md",
+    "88-en-2027-solo-dev-reset-zero-fixed-infra-distribution.md"
   ],
   "x": [],
   "threads": [
@@ -224,7 +225,8 @@
     "post-dec29-2027-resolutions-zh-02",
     "post-dec29-2027-checklist-zh-03",
     "post-dec29-2027-100usd-zh-04",
-    "post-dec29-2027-bye2026-zh-05"
+    "post-dec29-2027-bye2026-zh-05",
+    "post-dec29-2027-boring-stack-zh-06"
   ],
   "bluesky": [
     "post-02",
@@ -326,6 +328,7 @@
     "post-dec27-slopsquat-en-04",
     "post-dec27-cache-timestamp-en-05",
     "post-dec29-2027-countdown-en-01",
-    "post-dec29-2027-resolutions-en-02"
+    "post-dec29-2027-resolutions-en-02",
+    "post-dec29-2027-100usd-en-03"
   ]
 }
