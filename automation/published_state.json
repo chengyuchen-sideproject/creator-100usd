@@ -87,7 +87,8 @@
     "86-en-slopsquatting-ai-coding-supply-chain-ci-guard.md",
     "87-en-terminal-agents-vs-ide-autocomplete-diff-viewer-workflow.md",
     "88-en-2027-solo-dev-reset-zero-fixed-infra-distribution.md",
-    "89-en-2027-new-year-countdown-15-min-solo-dev-checklist.md"
+    "89-en-2027-new-year-countdown-15-min-solo-dev-checklist.md",
+    "90-en-hello-2027-solo-builder-resolutions-that-actually-pay.md"
   ],
   "x": [],
   "threads": [
@@ -230,7 +231,8 @@
     "post-dec29-2027-boring-stack-zh-06",
     "post-dec29-2027-5050-zh-07",
     "post-dec29-2027-free-gift-zh-08",
-    "post-dec27-flat-vs-byok-zh-05"
+    "post-dec27-flat-vs-byok-zh-05",
+    "post-dec27-cache-hit-zh-06"
   ],
   "bluesky": [
     "post-02",
@@ -334,6 +336,7 @@
     "post-dec29-2027-countdown-en-01",
     "post-dec29-2027-resolutions-en-02",
     "post-dec29-2027-100usd-en-03",
-    "post-dec29-2027-checklist-en-04"
+    "post-dec29-2027-checklist-en-04",
+    "post-dec29-2027-boring-tools-en-05"
   ]
 }
