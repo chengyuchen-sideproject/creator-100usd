@@ -235,7 +235,8 @@
     "post-dec27-flat-vs-byok-zh-05",
     "post-dec27-cache-hit-zh-06",
     "post-dec27-sunday-deploy-zh-07",
-    "post-dec27-routing-math-zh-08"
+    "post-dec27-routing-math-zh-08",
+    "post-dec27-distribution-zh-09"
   ],
   "bluesky": [
     "post-02",
