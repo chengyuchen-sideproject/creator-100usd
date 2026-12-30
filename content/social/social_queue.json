@@ -1,5 +1,103 @@
 [
   {
+    "id": "post-dec31-nye-freeze-zh-01",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-dec31-ny-eve-deploy.jpg",
+    "text": "跨年夜給所有工程師的最後一次良心勸告：\n\n明天就是 12/31 晚上不要手癢按 Deploy 😭\n什麼「這只是改兩行設定檔」\n什麼「順手升一下套件版本就好」\n\n最後都會變成大家在倒數看煙火\n你在電腦前盯著 500 Internal Server Error 喝冷掉的咖啡 😂\n\n今晚乖乖封版 預祝大家 2027 新年快樂！\n\nNYE rule for devs: do NOT ship a 'harmless 2-line fix' before midnight unless you want fireworks + 500 errors."
+  },
+  {
+    "id": "post-jan1-price-cliff-zh-02",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "image_url": "{{SITE_URL}}memes/meme-jan1-2027-price-cliff.jpg",
+    "text": "2027 元旦第一天 先提醒各位有接 LLM API 的開發者 🚨\n\n好幾個 2026 年的促銷費率在 1/1 正式到期調回原價（直接 2x）\n而且背景 cron job 跟 coding agent 不會報錯 照樣繼續燒\n等 2/1 收到信用卡帳單才發現已經太晚 🫠\n\n花 30 秒用免費計算機對一下 19 個模型 2027 最新單價：\nhttps://tokens.sysadminplaybook.com/\n\nHappy Jan 1, 2027! Check your promo LLM rates before 2x price resets quietly double your January API bill."
+  },
+  {
+    "id": "post-dec31-bye2026-thanks-zh-03",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "2026 最後一天 滑到這篇的工程師辛苦了 👏\n\n這一年不管是被 AI 改版追著跑\n還是半夜修自己根本沒讀過的 diff\n或者默默在下班後敲出人生第一個小專案\n\n你都撐過來了！\n今晚把筆電蓋起來 好好吃頓飯看場跨年煙火 🎆\n你今晚打算在家躺平跨年 還是出門人擠人？\n\nLast day of 2026. Close the IDE, skip the late-night refactor, and enjoy New Year's Eve. You earned it!"
+  },
+  {
+    "id": "post-jan1-happy2027-zh-04",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "2027 新年快樂！！🥂🎆\n\n祝脆上每一位工程師跟獨立開發者今年：\n• Build 永遠全綠 沒有半夜告警\n• Prompt Cache 命中率天天 90%\n• AI 訂閱費通通靠副業賺回來\n• 硬碟裡至少有一個半成品真的上線開單 💪\n\n留言打個「2027 開單」互相加持一下！\n\nHappy New Year 2027! Wishing every builder green builds, 90% cache hits, and side projects that pay for themselves."
+  },
+  {
+    "id": "post-jan1-stop-git-init-zh-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "元旦第一天溫馨提醒：\n\n我知道你剛喝完新年第一杯咖啡 腦中又冒出一個「會改變世界的 SaaS 點子」\n手已經放在鍵盤上準備打 git init 了對不對 😂\n\n先冷靜三秒 看看資料夾裡去年 12 月寫好的那支小腳本\n把那個整理乾淨打包上架 賣出人生第一個 $12 美金\n比開第 14 個新坑爽一百倍！\n\nDay 1 of 2027: resist typing git init on idea #14. Polish and ship one script you already wrote last month."
+  },
+  {
+    "id": "post-jan1-vibe-sec-audit-zh-06",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "2027 開工前先幫去年 Vibe Coding 上線的專案做個 2 分鐘資安健檢：\n\n• 有沒有 CORS * 配 credentials\n• 有沒有硬編碼 JWT secret fallback\n• package.json 有沒有 latest 或奇怪的 postinstall\n\n懶得人工肉眼翻 diff？我包好零依賴 Python 掃描器＋GitHub Actions 免費門禁（碼 LAUNCH50 五折 $9.50）：\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50\n\nFirst 2027 repo check: audit your vibe-coded apps for CORS *, secret fallbacks, and slopsquatted deps."
+  },
+  {
+    "id": "post-jan1-under30-stack-zh-07",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "2027 獨立開發者「月花不到 $30 美金」的精實 AI 配置：\n\n1. 主力 $20 固定月費寫碼工具（重度 Agent 封頂不怕爆單）\n2. $10 以內 BYOK 路由（便宜模型＋Prompt Caching 跑背景自動化）\n3. 本機 Ollama 跑零成本雜活跟隱私程式碼\n\n想算算看你該選月費還是 BYOK，這裡有免費試算表：\nhttps://tokens.sysadminplaybook.com/\n\nKeep your 2027 AI coding stack under $30/mo: 1 flat-rate workhorse + routed BYOK with caching + local Ollama."
+  },
+  {
+    "id": "post-jan2-holiday-coding-zh-08",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "連假第二天最真實的狀態：\n\n原本計畫：把所有側專案文件補齊、寫兩篇技術文、早睡早起\n實際進度：配著咖啡重構了一個根本沒人看得到的按鈕動畫三小時 😂\n\n沒關係 連假本來就是拿來充電的\n大家這幾天連假有真的在寫扣 還是徹底放空模式？\n\nHoliday weekend plan: ship docs and two posts. Reality: refactored an invisible button animation for 3 hours."
+  },
+  {
+    "id": "post-jan2-cli-product-zh-09",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "2027 想做第一個數位商品的工程師 真的不用一上來就寫複雜 SaaS\n\n我最愛的形式還是「零依賴 Python CLI ＋ GitHub Actions 範本 ＋ 3 堂實戰講義」\n• 買家不用裝 300 個套件 打開就能跑\n• 程式碼乾淨透明 60 秒建立信任\n• 自己零伺服器維運成本 不用半夜被叫醒\n\n免費版 FinOps 入門工具包先拿去參考結構（$0）：\nhttps://chengyu5.gumroad.com/l/llm-agent-finops-free-starter\n\nSkip complex SaaS for your first 2027 product. Zero-dep Python CLIs + CI templates convert fast with $0 server ops."
+  },
+  {
+    "id": "post-jan2-jan14-sunset-zh-10",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "提醒一下 距離 1/14 舊版模型停服只剩不到兩週 ⏳\n\n趁連假收心前 grep 一下所有 repo 裡的舊 model ID\n別等到 1/15 上班日開會開到一半 線上工具集體回 404 才手忙腳亂 😂\n\n我有做一套自動掃描停服模型＋外洩 Key＋快取損平的遷移套件（碼 LAUNCH50 五折）：\nhttps://chengyu5.gumroad.com/l/jan2027-llm-sunset-migrator/LAUNCH50\n\nLess than 2 weeks before mid-Jan model sunsets. Grep your repos for legacy model IDs before prod returns 404."
+  },
+  {
+    "id": "post-jan3-first-week-plan-zh-11",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "明天就要迎接 2027 第一個完整上班週了\n\n給自己三個超小但做得到的本週規則：\n1. 每次 AI 產的 PR 超過 250 行就退回重切\n2. 寫完功能一定順手發一篇真實踩坑筆記\n3. 晚上十一點後禁止開新專案資料夾 😂\n\n2027 第一週 大家最想先搞定哪一件事？\n\nHeading into Week 1 of 2027: cap AI diffs at 250 lines, share honest dev notes, and no new repo folders after 11 PM."
+  },
+  {
+    "id": "post-jan3-free-calc-zh-12",
+    "lang": "zh-TW",
+    "type": "value-with-link",
+    "text": "新的一年如果團隊或個人專案要編 2027 AI API 預算\n不用再一家一家開官方定價表按計算機了\n\n我維護了一個免費開源風格的靜態計算機（免註冊、19 個主流模型、支援 Prompt Caching 命中率跟輸入輸出比例滑桿）：\nhttps://tokens.sysadminplaybook.com/\n\n歡迎直接加書籤 開工報價或算成本超省時間 👍\n\nPlanning your 2027 AI API budget? Compare 19 models with prompt caching sliders free (no login): tokens.sysadminplaybook.com"
+  },
+  {
+    "id": "post-dec31-nye-freeze-en-01",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "New Year's Eve reminder for solo devs:\n\nDo NOT push that 'harmless 2-line config tweak' at 11:45 PM.\n\nClose the IDE, leave your boring static site alone, and go watch the fireworks.\n\nHappy New Year's Eve 2026!"
+  },
+  {
+    "id": "post-jan1-price-cliff-en-02",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Happy Jan 1, 2027!\n\nQuick 5-min FinOps check before you write your first line of code this year:\nSeveral 2026 promo LLM rates just flipped to standard pricing (up to 2x).\n\nCompare 19 models + caching math free (no login):\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-jan1-stop-git-init-en-03",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "Day 1 of 2027.\n\nBefore you type `git init` on ambitious SaaS idea #14, look at the useful script you already wrote last month.\n\nClean it up, add tests + a 3-lesson guide, and ship your first $12-$19 micro-product this week.\n\nDollar #1 changes everything."
+  },
+  {
+    "id": "post-jan2-vibe-sec-en-04",
+    "lang": "en",
+    "type": "value-with-link",
+    "text": "Starting 2027 with one boring rule: every AI-generated PR passes an automated security & slopsquatting check before deploy.\n\nZero-dep Python CLIs + $0 GitHub Actions gate + 3-lesson course (50% off LAUNCH50):\nhttps://chengyu5.gumroad.com/l/vibe-security-deploy-guard/LAUNCH50"
+  },
+  {
     "id": "post-dec29-2027-countdown-zh-01",
     "lang": "zh-TW",
     "type": "value-with-link",
