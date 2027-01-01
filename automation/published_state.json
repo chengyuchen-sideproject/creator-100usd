@@ -98,7 +98,8 @@
     "100-en-40-mcp-servers-eating-50k-tokens-switch-to-cli-skill-md.md",
     "00-en-dev-new-year-challenge-2027-goals.md",
     "101-en-250-line-rule-fixing-ai-pr-review-fatigue-2027.md",
-    "102-en-weekend-script-to-15-dollar-micro-product-checklist-2027.md"
+    "102-en-weekend-script-to-15-dollar-micro-product-checklist-2027.md",
+    "103-en-zero-dollar-fixed-infra-unfair-advantage-solo-builders-2027.md"
   ],
   "x": [],
   "threads": [
@@ -261,7 +262,8 @@
     "post-jan1-under30-stack-zh-07",
     "post-dec30-life-ice-env-zh-07",
     "post-jan2-holiday-coding-zh-08",
-    "post-dec30-life-shower-404-zh-08"
+    "post-dec30-life-shower-404-zh-08",
+    "post-jan2-cli-product-zh-09"
   ],
   "bluesky": [
     "post-02",
@@ -376,6 +378,7 @@
     "post-dec30-life-gym-subs-en-05",
     "post-jan1-price-cliff-en-02",
     "post-dec30-life-shower-404-en-06",
-    "post-jan1-stop-git-init-en-03"
+    "post-jan1-stop-git-init-en-03",
+    "post-jan2-vibe-sec-en-04"
   ]
 }
