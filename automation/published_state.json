@@ -99,7 +99,8 @@
     "00-en-dev-new-year-challenge-2027-goals.md",
     "101-en-250-line-rule-fixing-ai-pr-review-fatigue-2027.md",
     "102-en-weekend-script-to-15-dollar-micro-product-checklist-2027.md",
-    "103-en-zero-dollar-fixed-infra-unfair-advantage-solo-builders-2027.md"
+    "103-en-zero-dollar-fixed-infra-unfair-advantage-solo-builders-2027.md",
+    "97-en-week-1-2027-why-zero-dependency-python-clis-win.md"
   ],
   "x": [],
   "threads": [
@@ -264,7 +265,8 @@
     "post-jan2-holiday-coding-zh-08",
     "post-dec30-life-shower-404-zh-08",
     "post-jan2-cli-product-zh-09",
-    "post-jan2-jan14-sunset-zh-10"
+    "post-jan2-jan14-sunset-zh-10",
+    "post-jan3-first-week-plan-zh-11"
   ],
   "bluesky": [
     "post-02",
@@ -380,6 +382,7 @@
     "post-jan1-price-cliff-en-02",
     "post-dec30-life-shower-404-en-06",
     "post-jan1-stop-git-init-en-03",
-    "post-jan2-vibe-sec-en-04"
+    "post-jan2-vibe-sec-en-04",
+    "post-dec27-model-routing-en-06"
   ]
 }
