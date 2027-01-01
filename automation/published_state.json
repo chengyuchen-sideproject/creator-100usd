@@ -101,7 +101,8 @@
     "102-en-weekend-script-to-15-dollar-micro-product-checklist-2027.md",
     "103-en-zero-dollar-fixed-infra-unfair-advantage-solo-builders-2027.md",
     "97-en-week-1-2027-why-zero-dependency-python-clis-win.md",
-    "98-en-14-days-left-audit-repos-before-jan-2027-llm-sunsets.md"
+    "98-en-14-days-left-audit-repos-before-jan-2027-llm-sunsets.md",
+    "99-en-why-your-2027-prompt-cache-hit-rate-is-probably-zero.md"
   ],
   "x": [],
   "threads": [
@@ -270,7 +271,8 @@
     "post-jan3-first-week-plan-zh-11",
     "post-jan3-free-calc-zh-12",
     "post-dec27-zero-dep-zh-10",
-    "post-dec27-year-end-audit-zh-11"
+    "post-dec27-year-end-audit-zh-11",
+    "post-dec27-solo-income-zh-12"
   ],
   "bluesky": [
     "post-02",
@@ -388,6 +390,7 @@
     "post-jan1-stop-git-init-en-03",
     "post-jan2-vibe-sec-en-04",
     "post-dec27-model-routing-en-06",
-    "post-dec27-sub-vs-byok-en-07"
+    "post-dec27-sub-vs-byok-en-07",
+    "post-dec27-predeploy-gate-en-08"
   ]
 }
