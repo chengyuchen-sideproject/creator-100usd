@@ -273,7 +273,8 @@
     "post-dec27-zero-dep-zh-10",
     "post-dec27-year-end-audit-zh-11",
     "post-dec27-solo-income-zh-12",
-    "post-dec30-life-ubereats-en-01"
+    "post-dec30-life-ubereats-en-01",
+    "post-dec30-life-coffee-cache-en-02"
   ],
   "bluesky": [
     "post-02",
@@ -392,6 +393,7 @@
     "post-jan2-vibe-sec-en-04",
     "post-dec27-model-routing-en-06",
     "post-dec27-sub-vs-byok-en-07",
-    "post-dec27-predeploy-gate-en-08"
+    "post-dec27-predeploy-gate-en-08",
+    "post-dec27-boring-stack-en-09"
   ]
 }
